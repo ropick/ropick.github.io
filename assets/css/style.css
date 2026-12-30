@@ -1597,6 +1597,17 @@ code {
   margin-bottom: 26px;
 }
 
+.guide-platform-label {
+  margin: 0 0 14px;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.windows-guide-card {
+  margin: -4px 0 26px;
+}
+
 .device-card {
   background: var(--surface);
   border: 1px solid var(--border);

@@ -3,7 +3,7 @@
     "name": "BC Store",
     "owner": "ropick",
     "url": "https://ropick.github.io/",
-    "tagline": "Katalog aplikasi Android resmi Ropick",
+    "tagline": "Katalog aplikasi Android & Windows resmi Ropick",
     "qrisImage": "assets/images/qris-donasi.png",
     "sociabuzzUrl": "https://sociabuzz.com/rofiqrpk"
   },
@@ -15,6 +15,7 @@
   "categoryOrder": [
     "Browser",
     "VPN",
+    "Windows",
     "Video",
     "Lainnya"
   ],
@@ -108,6 +109,58 @@
         "type": "qris"
       },
       "updateNote": "Update dari versi lama dapat dipasang langsung menimpa aplikasi sebelumnya tanpa uninstall dan tanpa kehilangan pengaturan server."
+    },
+    {
+      "id": "onekey-pro",
+      "name": "OneKey Pro",
+      "tagline": "Logbook QSO radio amatir untuk Windows — gratis & lengkap",
+      "category": "Windows",
+      "platform": "windows",
+      "assetExtensions": [
+        ".exe",
+        ".msi"
+      ],
+      "assetContains": "Setup",
+      "downloadLabel": "Download EXE",
+      "osName": "Windows",
+      "osShort": "Windows 10/11 64-bit",
+      "osMin": "Windows 7 / 10 / 11 (64-bit)",
+      "accent": "#1ABC9C",
+      "releaseRepos": [
+        "ropick/YD1KTP-OneKey-Pro-"
+      ],
+      "releasesPage": "https://github.com/ropick/YD1KTP-OneKey-Pro-/releases",
+      "icon": "assets/icons/onekey-pro.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/onekey-pro-1.png",
+          "alt": "Tampilan utama OneKey Pro v4.1 software logbook QSO radio amatir di Windows"
+        }
+      ],
+      "packageName": "",
+      "devices": "PC / Laptop Windows (64-bit)",
+      "shortDesc": "Software pencatatan QSO (logbook) radio amatir gratis untuk Windows. 19 bahasa termasuk Indonesia, pencarian callsign otomatis HamQTH, ekspor Excel & ADIF.",
+      "description": [
+        "OneKey Pro adalah aplikasi logbook QSO (pencatatan kontak radio) untuk para amatir radio, dikembangkan oleh YD1KTP – Ropika dari ORARI Lokal Kabupaten Bogor. Dibuat agar pencatatan kontak harian maupun kontes berjalan cepat, rapi, dan tidak merepotkan — cukup masukkan callsign, lalu band, mode, dan RST terisi otomatis.",
+        "Aplikasi ini mendukung 19 bahasa termasuk Bahasa Indonesia, terhubung ke layanan gratis HamQTH untuk mencari profil callsign (nama, alamat, negara, grid locator), serta memiliki pengaman data otomatis lewat backup database berkala. Semua hasil ekspor Excel, ADIF, maupun cadangan disimpan rapi di folder Documents/OneKey_Export agar aman dan mudah dicari.",
+        "Pengguna Windows tidak perlu menginstal Python — paket OneKeyPro_v4.1_Setup.exe sudah berisi program siap pakai. Bagi yang ingin memeriksa atau mengembangkan sendiri, kode sumber Python-nya terbuka gratis di repositori GitHub pengembang."
+      ],
+      "features": [
+        "Pencatatan QSO cepat dengan pengisian otomatis band, mode, dan RST untuk callsign.",
+        "Pencarian profil callsign otomatis via HamQTH (nama, alamat, negara, grid locator) lengkap dengan indikator status internet.",
+        "Tersedia dalam 19 bahasa termasuk Bahasa Indonesia, Inggris, Jepang, Tionghoa, hingga Jerman.",
+        "Manajemen Log Book dan sesi aktivitas / kontes radio agar catatan tiap kegiatan terpisah rapi.",
+        "Ekspor Excel (.xlsx) lengkap dengan format dan 2 sheet (Daftar QSO + Statistik), ekspor standar ADIF (.adi), dan cadangan CSV.",
+        "Pendeteksi QSO duplikat secara real-time (Dupe Checker) dan pengenalan negara otomatis (DXCC).",
+        "Backup database otomatis setiap 10 QSO dan saat aplikasi ditutup (simpan rolling 7 hari), plus backup & restore manual sekali klik.",
+        "Folder ekspor khusus di Documents/OneKey_Export sehingga data ekspor dan backup tidak ikut terhapus saat aplikasi dilepas.",
+        "Pintasan keyboard lengkap (F2, F5, Ctrl+S, Ctrl+E, Ctrl+L, Delete) dan tampilan layar lebar 1150x780 yang nyaman di monitor PC."
+      ],
+      "donation": {
+        "type": "sociabuzz",
+        "url": "https://sociabuzz.com/rofiqrpk"
+      },
+      "updateNote": "Pemasangan baru menimpa versi lama secara langsung; data logbook dan hasil ekspor di folder Documents/OneKey_Export tetap aman. Catatan: karena installer ini belum memakai sertifikat tanda tangan kode berbayar, jika muncul jendela biru Windows SmartScreen pilih More info lalu Run anyway. Pastikan mengunduh file .exe (bukan OneKey_Pro_v4.1.zip yang berisi kode sumber)."
     }
   ]
 }

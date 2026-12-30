@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Generator katalog BC Store.
 
-Mengambil rilis terbaru dari GitHub Releases untuk aplikasi yang terdaftar di apps.json,
+Mengambil rilis terbaru dari GitHub Releases untuk aplikasi yang terdaftar di apps.json
+(mendukung paket Android .apk maupun aplikasi Windows terkurasi seperti .exe / .msi),
 plus menemukan otomatis repo publik lain milik 'ropick' yang menerbitkan rilis .apk.
 Menghasilkan:
   - data/catalog.json (data katalog terstruktur)
@@ -209,30 +210,57 @@ def md_to_html(md: str) -> str:
 # Pengambilan rilis GitHub
 # ---------------------------------------------------------------------------
 
-def pick_apk_asset(rel: dict, app_cfg: dict) -> dict | None:
+def app_asset_extensions(app_cfg: dict | None) -> tuple[str, ...]:
+    exts = (app_cfg or {}).get("assetExtensions")
+    if exts:
+        norm = []
+        for e in exts:
+            e_l = str(e).strip().lower()
+            if e_l:
+                norm.append(e_l if e_l.startswith(".") else "." + e_l)
+        if norm:
+            return tuple(norm)
+    return (".apk",)
+
+
+def pick_package_asset(rel: dict, app_cfg: dict) -> dict | None:
+    exts = app_asset_extensions(app_cfg)
     assets = [
         a for a in rel.get("assets", [])
-        if a.get("name", "").lower().endswith(".apk") and a.get("state", "uploaded") != "starter"
+        if a.get("name", "").lower().endswith(exts) and a.get("state", "uploaded") != "starter"
     ]
     if not assets:
         return None
     non_debug = [a for a in assets if "debug" not in a["name"].lower()]
     pool = non_debug or assets
 
-    pattern = app_cfg.get("apkContains")
+    pattern = app_cfg.get("assetContains") or app_cfg.get("apkContains")
     if pattern:
         matched = [a for a in pool if pattern.lower() in a["name"].lower()]
         if matched:
             pool = matched
 
     app_key = (app_cfg.get("id") or "").lower()
-    if app_key:
-        named = [a for a in pool if app_key in a["name"].lower()]
+    key_variants = {k for k in (app_key, app_key.replace("-", "")) if k}
+    if key_variants:
+        named = [
+            a for a in pool
+            if any(k in a["name"].lower().replace("_", "").replace("-", "") for k in key_variants)
+        ]
         if named:
             pool = named
 
-    pool.sort(key=lambda a: (0 if "release" in a["name"].lower() else 1, len(a["name"])))
+    pool.sort(
+        key=lambda a: (
+            0 if any(k in a["name"].lower() for k in ("release", "setup", "installer")) else 1,
+            len(a["name"]),
+        )
+    )
     return pool[0]
+
+
+def pick_apk_asset(rel: dict, app_cfg: dict) -> dict | None:
+    return pick_package_asset(rel, app_cfg)
 
 
 def fetch_sha256(rel: dict, apk_asset: dict, body: str) -> str:
@@ -268,11 +296,13 @@ def fetch_sha256(rel: dict, apk_asset: dict, body: str) -> str:
     return ""
 
 
-def find_latest_release_with_apk(repo: str) -> dict | None:
-    """Ambil rilis non-draft terbaru yang punya lampiran .apk (utama: /releases/latest)."""
+def find_latest_release_with_pkg(repo: str, app_cfg: dict | None = None) -> dict | None:
+    """Ambil rilis non-draft terbaru yang punya lampiran paket sesuai app_cfg (default .apk)."""
+    app_cfg = app_cfg or {}
+    exts = app_asset_extensions(app_cfg)
     try:
         rel = api_json(f"/repos/{repo}/releases/latest")
-        if not rel.get("draft"):
+        if not rel.get("draft") and pick_package_asset(rel, app_cfg):
             return rel
     except urllib.error.HTTPError as exc:
         if exc.code not in (404, 403):
@@ -282,17 +312,22 @@ def find_latest_release_with_apk(repo: str) -> dict | None:
     for rel in releases:
         if rel.get("draft"):
             continue
-        if any(a.get("name", "").lower().endswith(".apk") for a in rel.get("assets", [])):
+        if any(a.get("name", "").lower().endswith(exts) for a in rel.get("assets", [])):
             return rel
     return None
 
 
+def find_latest_release_with_apk(repo: str) -> dict | None:
+    return find_latest_release_with_pkg(repo, {"assetExtensions": [".apk"]})
+
+
 def build_release_fields(rel: dict, repo: str, app_cfg: dict, releases_page: str) -> dict | None:
-    apk = pick_apk_asset(rel, app_cfg)
+    apk = pick_package_asset(rel, app_cfg)
     if not apk:
         return None
     body = rel.get("body") or ""
     sha = fetch_sha256(rel, apk, body)
+    file_ext = os.path.splitext(apk["name"])[1].lstrip(".").lower()
     published = parse_iso(rel.get("published_at") or rel.get("created_at") or "")
     tag = rel.get("tag_name") or ""
     version = re.sub(r"^[vV]", "", tag) or tag
@@ -316,6 +351,10 @@ def build_release_fields(rel: dict, repo: str, app_cfg: dict, releases_page: str
         "apkName": apk["name"],
         "apkUrl": apk["browser_download_url"],
         "apkSizeBytes": size_bytes,
+        "fileName": apk["name"],
+        "fileUrl": apk["browser_download_url"],
+        "fileSizeBytes": size_bytes,
+        "fileExt": file_ext,
         "sizeFormatted": format_size(size_bytes),
         "sha256": sha,
         "publishedIso": rel.get("published_at") or rel.get("created_at") or "",
@@ -344,10 +383,25 @@ def enrich_app(cfg: dict, rel_fields: dict) -> dict:
     merged["donation"] = merged.get("donation") or {"type": "qris"}
     merged["minAndroid"] = merged.get("minAndroid") or "7.0 (API 24)"
     merged["minAndroidShort"] = merged.get("minAndroidShort") or "Android 7.0+"
-    merged["devices"] = merged.get("devices") or "HP Android & Android TV"
+    merged["devices"] = merged.get("devices") or ("PC / Laptop Windows (64-bit)" if (merged.get("fileExt") or "apk").lower() in ("exe", "msi") else "HP Android & Android TV")
     merged["accent"] = merged.get("accent") or "#3B82F6"
     merged["packageName"] = merged.get("packageName") or ""
     merged["updateNote"] = merged.get("updateNote") or ""
+
+    # Informasi platform & label unduhan (Android default; Windows untuk paket EXE/MSI terkurasi)
+    file_ext = (merged.get("fileExt") or ("exe" if merged.get("platform") == "windows" else "apk")).lower()
+    platform = merged.get("platform") or ("windows" if file_ext in ("exe", "msi", "msix", "appx") else "android")
+    is_win = platform != "android"
+    merged["platform"] = platform
+    merged["fileExt"] = file_ext
+    merged["fileExtLabel"] = file_ext.upper()
+    merged["downloadLabel"] = merged.get("downloadLabel") or (f"Download {file_ext.upper()}" if is_win else "Download APK")
+    merged["osName"] = merged.get("osName") or ("Windows" if is_win else "Android")
+    merged["osShort"] = merged.get("osShort") or ("Windows 10/11 64-bit" if is_win else merged["minAndroidShort"])
+    merged["osMin"] = merged.get("osMin") or ("Windows 10 / 11 (64-bit)" if is_win else merged["minAndroid"])
+    merged["osVerShort"] = re.sub(r"^" + re.escape(merged["osName"]) + r"\s*", "", merged["osShort"], flags=re.IGNORECASE) or merged["osShort"]
+    merged["osRowLabel"] = "Sistem Operasi" if is_win else "Minimum Android"
+    merged["searchPlatformKw"] = "windows pc laptop komputer exe installer desktop" if is_win else "android apk hp handphone stb tv android tv"
     return merged
 
 
@@ -484,12 +538,14 @@ def render_chips(categories: list[str], apps: list[dict]) -> str:
 def search_blob(app: dict) -> str:
     shots_alt = " ".join(s.get("alt", "") for s in (app.get("screenshots") or []))
     don_type = (app.get("donation") or {}).get("type", "")
-    don_kw = "qris donasi pembayaran" if don_type == "qris" else ("sociabuzz donasi" if don_type == "sociabuzz" else "")
-    notes = re.sub(r"[#*`]+", " ", (app.get("releaseNotesRaw") or "")[:5000])
+    don_kw = "qris donasi pembayaran" if don_type == "qris" else ("sociabuzz donasi qris pembayaran" if don_type == "sociabuzz" else "")
+    # Sengaja tidak mengindeks isi mentah catatan rilis agar promosi silang ke aplikasi lain
+    # tidak membuat hasil pencarian fitur menjadi tidak relevan.
     parts = [
         app["name"], app["tagline"], app["category"], app["shortDesc"],
         " ".join(app.get("features") or []), " ".join(app.get("description") or []),
-        app.get("packageName", ""), shots_alt, don_kw, notes,
+        app.get("packageName", ""), shots_alt, don_kw,
+        app.get("searchPlatformKw", ""), app.get("osShort", ""), app.get("osMin", ""),
     ]
     return re.sub(r"\s+", " ", " ".join(parts)).strip().lower()
 
@@ -538,18 +594,18 @@ def render_card(app: dict) -> str:
   <div class="app-meta-strip">
     <span>{meta_size}</span>
     <span class="meta-sep" aria-hidden="true">&middot;</span>
-    <span>{e(app['minAndroidShort'])}</span>
+    <span>{e(app.get('osShort') or app['minAndroidShort'])}</span>
     <span class="meta-sep" aria-hidden="true">&middot;</span>
     <span>{e(app['dateShort'])}</span>
   </div>
   <div class="app-card-actions">
     <a class="btn btn-download" href="{e(app['apkUrl'])}" rel="noopener" title="Unduh {e(app['apkName'])} ({meta_size})">
-      {svg_icon('download')}<span>Download APK</span>
+      {svg_icon('download')}<span>{e(app.get('downloadLabel') or 'Download APK')}</span>
     </a>
     <a class="btn btn-secondary" href="#app-{app_id}">Detail</a>
   </div>
   <div class="app-card-foot">
-    <a href="#app-{app_id}" class="sha-pill" title="Lihat hash SHA-256 dan info lengkap">{svg_icon('shield')}<span>SHA-256 terverifikasi</span></a>
+    <a href="#app-{app_id}" class="sha-pill" title="Lihat hash SHA-256 dan info lengkap">{svg_icon('shield')}<span>{'SHA-256 terverifikasi' if app.get('sha256') else 'File rilis resmi GitHub'}</span></a>
     <a class="foot-link" href="{e(app['releasesPage'])}" target="_blank" rel="noopener noreferrer">GitHub{svg_icon('external', 'icon icon-xs')}</a>
   </div>
 </article>"""
@@ -619,13 +675,13 @@ def render_detail(app: dict) -> str:
 
     rn_html = app.get("releaseNotesHtml") or (
         f"<p>Versi {e(app['version'])} telah dirilis pada {e(app['dateLong'])}. "
-        f"Silakan unduh APK resmi terbaru melalui tombol Download di atas.</p>"
+        f"Silakan unduh paket resmi terbaru melalui tombol Download di atas.</p>"
     )
 
     sha = app.get("sha256") or ""
     sha_row = (
         f"""<div class="sha-box">
-              <div class="sha-label">{svg_icon('shield')}<span>Checksum SHA-256 (verifikasi file APK)</span></div>
+              <div class="sha-label">{svg_icon('shield')}<span>Checksum SHA-256 (verifikasi file {e(app.get('fileExtLabel') or 'APK')})</span></div>
               <code class="sha-code">{e(sha)}</code>
               <button type="button" class="btn btn-outline btn-sm" data-copy="{e(sha)}">{svg_icon('copy')}<span>Salin SHA-256</span></button>
             </div>"""
@@ -658,13 +714,13 @@ def render_detail(app: dict) -> str:
             <span class="meta-sep">&bull;</span>
             <span><strong>Ukuran</strong> {e(app['sizeFormatted'])}</span>
             <span class="meta-sep">&bull;</span>
-            <span><strong>Android</strong> {e(app['minAndroidShort'])}</span>
+            <span><strong>{e(app.get('osName') or 'Android')}</strong> {e(app.get('osVerShort') or app['minAndroidShort'])}</span>
             <span class="meta-sep">&bull;</span>
             <span><strong>Diperbarui</strong> {e(app['dateShort'])}</span>
           </div>
           <div class="detail-actions">
             <a class="btn btn-download btn-lg" href="{e(app['apkUrl'])}" rel="noopener" title="Unduh {e(app['apkName'])}">
-              {svg_icon('download')}<span>Download APK</span><span class="btn-size">{e(app['sizeFormatted'])}</span>
+              {svg_icon('download')}<span>{e(app.get('downloadLabel') or 'Download APK')}</span><span class="btn-size">{e(app['sizeFormatted'])}</span>
             </a>
             {render_donation_buttons(app, large=True)}
           </div>
@@ -697,7 +753,7 @@ def render_detail(app: dict) -> str:
               <div class="info-row"><dt>Versi</dt><dd>{e(app['version'])}</dd></div>
               <div class="info-row"><dt>Ukuran file</dt><dd title="{size_title}">{e(app['sizeFormatted'])}</dd></div>
               <div class="info-row"><dt>Terakhir diperbarui</dt><dd>{e(app['dateLong'])}</dd></div>
-              <div class="info-row"><dt>Minimum Android</dt><dd>{e(app['minAndroid'])}</dd></div>
+              <div class="info-row"><dt>{e(app.get('osRowLabel') or 'Minimum Android')}</dt><dd>{e(app.get('osMin') or app['minAndroid'])}</dd></div>
               {pkg_row}
               <div class="info-row"><dt>Kategori</dt><dd>{e(app['category'])}</dd></div>
               <div class="info-row"><dt>Perangkat</dt><dd>{e(app['devices'])}</dd></div>
@@ -749,14 +805,14 @@ def main() -> int:
         for repo in app_cfg.get("releaseRepos", []):
             known_repos.add(repo)
             try:
-                rel = find_latest_release_with_apk(repo)
+                rel = find_latest_release_with_pkg(repo, app_cfg)
                 if rel:
                     fields = build_release_fields(rel, repo, app_cfg, app_cfg.get("releasesPage") or f"https://github.com/{repo}/releases")
                     if fields:
                         chosen_repo = repo
                         chosen_rel = fields
                         break
-                print(f"[warn] {app_id}: tidak ada rilis ber-APK di {repo}")
+                print(f"[warn] {app_id}: tidak ada rilis dengan paket yang cocok di {repo}")
             except Exception as exc:
                 errors.append(f"{repo}: {exc}")
                 print(f"[warn] gagal mengambil rilis {repo} untuk {app_id}: {exc}")
@@ -771,7 +827,7 @@ def main() -> int:
             # Perbarui teks kurasi terbaru dari apps.json, pertahankan field rilis lama.
             for key, val in app_cfg.items():
                 cached[key] = val
-            final_apps.append(cached)
+            final_apps.append(enrich_app(cached, {}))
         else:
             print(f"[error] aplikasi {app_id} tidak bisa dimuat dan tidak ada cache!", file=sys.stderr)
 
@@ -835,7 +891,7 @@ def main() -> int:
                 "item": {
                     "@type": "SoftwareApplication",
                     "name": a["name"],
-                    "operatingSystem": a["minAndroidShort"],
+                    "operatingSystem": a.get("osShort") or a["minAndroidShort"],
                     "applicationCategory": {"Browser": "BrowserApplication", "VPN": "UtilitiesApplication", "Video": "MultimediaApplication"}.get(a["category"], "UtilitiesApplication"),
                     "softwareVersion": a["version"],
                     "description": a["shortDesc"],

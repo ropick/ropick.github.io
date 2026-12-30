@@ -4,25 +4,40 @@ Website katalog aplikasi resmi **Ropick** bergaya Play Store, tayang di GitHub P
 **<https://ropick.github.io/>**
 
 Menampilkan ikon, galeri gambar pratinjau, penjelasan fitur Bahasa Indonesia, catatan rilis,
-ukuran APK, checksum SHA-256, tombol **Download APK** sekali klik, dan tombol donasi (QRIS / Sociabuzz).
+ukuran file, checksum SHA-256, tombol **Download APK** (Android) atau **Download EXE** (Windows)
+sekali klik, dan tombol donasi (QRIS / Sociabuzz).
 
 ## Aplikasi yang Ditampilkan Saat Ini
 
-1. **BC Browser** — `ropick/bcbrowser-releases` (Browser + VPN WARP)
-2. **BC VPN** — `ropick/bc-vpn-releases` (VPN WireGuard murni STB/TV & HP)
-3. **Otomatis** — repo publik lain milik `ropick` yang menerbitkan GitHub Release ber-APK
+1. **BC Browser** — `ropick/bcbrowser-releases` (Browser + VPN WARP, Android)
+2. **BC VPN** — `ropick/bc-vpn-releases` (VPN WireGuard murni STB/TV & HP, Android)
+3. **OneKey Pro** — `ropick/YD1KTP-OneKey-Pro-` (Logbook QSO radio amatir, **Windows `.exe`**, aplikasi kurasi terbuka)
+4. **Otomatis (Android saja)** — repo publik lain milik `ropick` yang menerbitkan GitHub Release ber-`.apk`
    akan ikut tampil otomatis sebagai kartu aplikasi tambahan (kecuali yang tercantum di `ignoreRepos`).
 
-> **Privasi source code:** Website ini hanya membaca repo rilis publik (`*-releases`) dan repo publik
-> lain yang memang menerbitkan APK. Source code aplikasi tetap berada di repositori privat
-> dan **tidak pernah** disalin atau ditautkan ke BC Store.
+> **Privasi source code:** Auto-discovery hanya mencari paket `.apk` di GitHub Releases publik.
+> Untuk aplikasi Android sumber tertutup (BC Browser, BC VPN), kode sumber tetap berada di repositori privat
+> dan **tidak pernah** disalin atau ditautkan ke BC Store. Aplikasi terkurasi lain (mis. OneKey Pro yang
+> memang open source) cukup didaftarkan manual di `apps.json` dengan `platform` & `assetExtensions`.
+
+### Menambahkan aplikasi Windows (non-APK)
+
+Agar aplikasi non-APK tidak tercampur otomatis, paket Windows hanya dimuat dari entri kurasi di `apps.json`:
+
+- `"platform": "windows"`
+- `"assetExtensions": [".exe", ".msi"]`
+- `"assetContains": "Setup"` (opsional — potongan nama file installer yang diprioritaskan)
+- `"downloadLabel": "Download EXE"`, `"osName": "Windows"`, `"osShort"`, `"osMin"`
+- Pastikan rilis di GitHub Releases repo terkait benar-benar melampirkan file `.exe` installer siap pakai
+  (bukan hanya `.zip` kode sumber) beserta `.sha256`.
 
 ## Cara Kerja Update Otomatis
 
 - Workflow `.github/workflows/update-store.yml` berjalan otomatis **setiap 6 jam**, setiap kali
   `apps.json` / `templates/` / `scripts/` / `assets/` di-push, atau manual lewat tab **Actions → Sinkronkan Katalog BC Store → Run workflow**.
 - Skrip `scripts/update_store.py` (Python stdlib, tanpa `pip install`) mengambil rilis terbaru yang
-  memiliki file `.apk`, membaca ukuran file, versi, tanggal rilis (WIB), catatan rilis, dan file `.apk.sha256`.
+  memiliki paket yang sesuai (`assetExtensions`, default `.apk`), membaca ukuran file, versi, tanggal
+  rilis (WIB), catatan rilis, dan file `.sha256` pendamping bila tersedia.
 - Hasilnya ditulis ke `index.html` dan `data/catalog.json`, lalu di-commit kembali ke branch `main`.
 - GitHub Pages menerbitkan isi branch `main` root `/` (mode `legacy` + `.nojekyll`) dalam kurang lebih 1 menit.
 

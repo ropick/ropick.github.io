@@ -1,9 +1,9 @@
 {
   "store": "BC Store",
   "url": "https://ropick.github.io/",
-  "generatedAt": "2026-12-30T23:32:49.472455+07:00",
-  "generatedLabel": "30 Desember 2026, 23.32 WIB",
-  "count": 2,
+  "generatedAt": "2026-12-31T00:03:59.357910+07:00",
+  "generatedLabel": "31 Desember 2026, 00.03 WIB",
+  "count": 3,
   "apps": [
     {
       "id": "bcbrowser",
@@ -53,6 +53,10 @@
       "apkName": "bcbrowser.apk",
       "apkUrl": "https://github.com/ropick/bcbrowser-releases/releases/download/v1.1.1/bcbrowser.apk",
       "apkSizeBytes": 18891682,
+      "fileName": "bcbrowser.apk",
+      "fileUrl": "https://github.com/ropick/bcbrowser-releases/releases/download/v1.1.1/bcbrowser.apk",
+      "fileSizeBytes": 18891682,
+      "fileExt": "apk",
       "sizeFormatted": "18,9 MB",
       "sha256": "756dd4cd0e7c7a7b8cd94bf0daba4a0ad77ae4a8ccba3da022c7badfa0be7f9d",
       "publishedIso": "2026-12-30T16:31:02Z",
@@ -64,7 +68,16 @@
       "releasePageUrl": "https://github.com/ropick/bcbrowser-releases/releases/tag/v1.1.1",
       "releaseRepo": "ropick/bcbrowser-releases",
       "discoveredIcon": "",
-      "discoveredImages": []
+      "discoveredImages": [],
+      "platform": "android",
+      "fileExtLabel": "APK",
+      "downloadLabel": "Download APK",
+      "osName": "Android",
+      "osShort": "Android 7.0+",
+      "osMin": "7.0 (API 24)",
+      "osVerShort": "7.0+",
+      "osRowLabel": "Minimum Android",
+      "searchPlatformKw": "android apk hp handphone stb tv android tv"
     },
     {
       "id": "bcvpn",
@@ -116,6 +129,10 @@
       "apkName": "bcvpn.apk",
       "apkUrl": "https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.1/bcvpn.apk",
       "apkSizeBytes": 18866600,
+      "fileName": "bcvpn.apk",
+      "fileUrl": "https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.1/bcvpn.apk",
+      "fileSizeBytes": 18866600,
+      "fileExt": "apk",
       "sizeFormatted": "18,9 MB",
       "sha256": "678c6e126d19a0fd32ddca4aba9686b2ed2cb7de05c5b2e7d3d823a56ef6f551",
       "publishedIso": "2026-12-30T16:30:05Z",
@@ -127,7 +144,95 @@
       "releasePageUrl": "https://github.com/ropick/bc-vpn-releases/releases/tag/v1.0.1",
       "releaseRepo": "ropick/bc-vpn-releases",
       "discoveredIcon": "",
-      "discoveredImages": []
+      "discoveredImages": [],
+      "platform": "android",
+      "fileExtLabel": "APK",
+      "downloadLabel": "Download APK",
+      "osName": "Android",
+      "osShort": "Android 7.0+",
+      "osMin": "7.0 (API 24)",
+      "osVerShort": "7.0+",
+      "osRowLabel": "Minimum Android",
+      "searchPlatformKw": "android apk hp handphone stb tv android tv"
+    },
+    {
+      "id": "onekey-pro",
+      "name": "OneKey Pro",
+      "tagline": "Logbook QSO radio amatir untuk Windows — gratis & lengkap",
+      "category": "Windows",
+      "platform": "windows",
+      "assetExtensions": [
+        ".exe",
+        ".msi"
+      ],
+      "assetContains": "Setup",
+      "downloadLabel": "Download EXE",
+      "osName": "Windows",
+      "osShort": "Windows 10/11 64-bit",
+      "osMin": "Windows 7 / 10 / 11 (64-bit)",
+      "accent": "#1ABC9C",
+      "releaseRepos": [
+        "ropick/YD1KTP-OneKey-Pro-"
+      ],
+      "releasesPage": "https://github.com/ropick/YD1KTP-OneKey-Pro-/releases",
+      "icon": "assets/icons/onekey-pro.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/onekey-pro-1.png",
+          "alt": "Tampilan utama OneKey Pro v4.1 software logbook QSO radio amatir di Windows"
+        }
+      ],
+      "packageName": "",
+      "devices": "PC / Laptop Windows (64-bit)",
+      "shortDesc": "Software pencatatan QSO (logbook) radio amatir gratis untuk Windows. 19 bahasa termasuk Indonesia, pencarian callsign otomatis HamQTH, ekspor Excel & ADIF.",
+      "description": [
+        "OneKey Pro adalah aplikasi logbook QSO (pencatatan kontak radio) untuk para amatir radio, dikembangkan oleh YD1KTP – Ropika dari ORARI Lokal Kabupaten Bogor. Dibuat agar pencatatan kontak harian maupun kontes berjalan cepat, rapi, dan tidak merepotkan — cukup masukkan callsign, lalu band, mode, dan RST terisi otomatis.",
+        "Aplikasi ini mendukung 19 bahasa termasuk Bahasa Indonesia, terhubung ke layanan gratis HamQTH untuk mencari profil callsign (nama, alamat, negara, grid locator), serta memiliki pengaman data otomatis lewat backup database berkala. Semua hasil ekspor Excel, ADIF, maupun cadangan disimpan rapi di folder Documents/OneKey_Export agar aman dan mudah dicari.",
+        "Pengguna Windows tidak perlu menginstal Python — paket OneKeyPro_v4.1_Setup.exe sudah berisi program siap pakai. Bagi yang ingin memeriksa atau mengembangkan sendiri, kode sumber Python-nya terbuka gratis di repositori GitHub pengembang."
+      ],
+      "features": [
+        "Pencatatan QSO cepat dengan pengisian otomatis band, mode, dan RST untuk callsign.",
+        "Pencarian profil callsign otomatis via HamQTH (nama, alamat, negara, grid locator) lengkap dengan indikator status internet.",
+        "Tersedia dalam 19 bahasa termasuk Bahasa Indonesia, Inggris, Jepang, Tionghoa, hingga Jerman.",
+        "Manajemen Log Book dan sesi aktivitas / kontes radio agar catatan tiap kegiatan terpisah rapi.",
+        "Ekspor Excel (.xlsx) lengkap dengan format dan 2 sheet (Daftar QSO + Statistik), ekspor standar ADIF (.adi), dan cadangan CSV.",
+        "Pendeteksi QSO duplikat secara real-time (Dupe Checker) dan pengenalan negara otomatis (DXCC).",
+        "Backup database otomatis setiap 10 QSO dan saat aplikasi ditutup (simpan rolling 7 hari), plus backup & restore manual sekali klik.",
+        "Folder ekspor khusus di Documents/OneKey_Export sehingga data ekspor dan backup tidak ikut terhapus saat aplikasi dilepas.",
+        "Pintasan keyboard lengkap (F2, F5, Ctrl+S, Ctrl+E, Ctrl+L, Delete) dan tampilan layar lebar 1150x780 yang nyaman di monitor PC."
+      ],
+      "donation": {
+        "type": "sociabuzz",
+        "url": "https://sociabuzz.com/rofiqrpk"
+      },
+      "updateNote": "Pemasangan baru menimpa versi lama secara langsung; data logbook dan hasil ekspor di folder Documents/OneKey_Export tetap aman. Catatan: karena installer ini belum memakai sertifikat tanda tangan kode berbayar, jika muncul jendela biru Windows SmartScreen pilih More info lalu Run anyway. Pastikan mengunduh file .exe (bukan OneKey_Pro_v4.1.zip yang berisi kode sumber).",
+      "version": "4.1",
+      "tag": "v4.1",
+      "apkName": "OneKeyPro_v4.1_Setup.exe",
+      "apkUrl": "https://github.com/ropick/YD1KTP-OneKey-Pro-/releases/download/v4.1/OneKeyPro_v4.1_Setup.exe",
+      "apkSizeBytes": 14435542,
+      "fileName": "OneKeyPro_v4.1_Setup.exe",
+      "fileUrl": "https://github.com/ropick/YD1KTP-OneKey-Pro-/releases/download/v4.1/OneKeyPro_v4.1_Setup.exe",
+      "fileSizeBytes": 14435542,
+      "fileExt": "exe",
+      "sizeFormatted": "14,4 MB",
+      "sha256": "bd2e522c0151ec4d33b3885f0be0cf6fec4fde915e36ef50d6f5a1485d5e09bf",
+      "publishedIso": "2026-12-30T16:59:40Z",
+      "publishedTs": 1798649980,
+      "dateShort": "30 Des 2026",
+      "dateLong": "30 Desember 2026",
+      "releaseNotesHtml": "<p>BC Store — Toko Aplikasi Resmi Ropick: <a href=\"https://ropick.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">https://ropick.github.io/</a></p>\n<p>Unduh aplikasi resmi lainnya (BC Browser untuk Android &amp; BC VPN) gratis di **<a href=\"https://ropick.github.io/**\" target=\"_blank\" rel=\"noopener noreferrer\">https://ropick.github.io/**</a>.</p>\n<h4 class=\"rn-heading\">OneKey Pro v4.1 — Installer Windows (64-bit)</h4>\n<p>Software logbook QSO radio amatir gratis untuk Windows, dikembangkan oleh <strong>YD1KTP – Ropika (ORARI Lokal Kabupaten Bogor)</strong>. Tidak perlu menginstal Python — installer sudah berisi program <code>OneKey.exe</code> siap pakai.</p>\n<h4 class=\"rn-heading\">Cara Pasang di Windows</h4>\n<ol class=\"rn-list\">\n<li>Unduh dan jalankan file <strong><code>OneKeyPro_v4.1_Setup.exe</code></strong> di bawah.</li>\n<li>Jika muncul jendela biru <strong>Windows protected your PC (SmartScreen)</strong>, klik <strong>More info</strong> lalu <strong>Run anyway</strong> (installer ini belum menggunakan sertifikat tanda tangan kode berbayar).</li>\n<li>Ikuti wizard <strong>Next → Install</strong>, lalu centang <strong>Launch OneKey Pro</strong> untuk langsung membuka aplikasi.</li>\n<li>Hasil ekspor dan backup database tersimpan otomatis di folder <strong><code>Documents\\OneKey_Export\\</code></strong>.</li>\n</ol>\n<h4 class=\"rn-heading\">Fitur Utama</h4>\n<ul class=\"rn-list\">\n<li>Pencatatan QSO cepat dengan pengisian otomatis band, mode, dan RST.</li>\n<li>Pencarian profil callsign otomatis lewat API <strong>HamQTH</strong> (nama, alamat, negara, grid locator).</li>\n<li><strong>19 bahasa</strong> termasuk <strong>Bahasa Indonesia</strong>.</li>\n<li>Manajemen logbook dan sesi aktivitas / kontes radio.</li>\n<li>Ekspor <strong>Excel (.xlsx)</strong> dengan 2 sheet (daftar QSO + statistik) dan ekspor standar <strong>ADIF (.adi)</strong> + cadangan CSV.</li>\n<li>Deteksi QSO duplikat secara real-time dan pengenalan negara <strong>DXCC</strong>.</li>\n<li><strong>Backup otomatis</strong> database setiap 10 QSO dan saat aplikasi ditutup (penyimpanan rolling 7 hari), plus backup/restore manual.</li>\n<li>Pintasan keyboard: F2 (kolom callsign), F5 (refresh), Ctrl+S (simpan), Ctrl+E (ekspor Excel), Ctrl+L (logbook).</li>\n</ul>\n<h4 class=\"rn-heading\">Persyaratan Sistem</h4>\n<ul class=\"rn-list\">\n<li>Windows 7 / 10 / 11 <strong>64-bit</strong> (disarankan Windows 10/11).</li>\n<li>RAM minimal 512 MB (disarankan 2 GB+), ruang disk 20–50 MB.</li>\n<li>Internet opsional (diperlukan hanya untuk fitur pencarian callsign HamQTH).</li>\n</ul>\n<h4 class=\"rn-heading\">Keaslian File (SHA-256)</h4>\n<p>```text bd2e522c0151ec4d33b3885f0be0cf6fec4fde915e36ef50d6f5a1485d5e09bf  OneKeyPro_v4.1_Setup.exe ``` Ukuran file: <strong>14.435.542 byte (14,4 MB)</strong>.</p>",
+      "releaseNotesRaw": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\n\nUnduh aplikasi resmi lainnya (BC Browser untuk Android & BC VPN) gratis di **https://ropick.github.io/**.\n\n## OneKey Pro v4.1 — Installer Windows (64-bit)\n\nSoftware logbook QSO radio amatir gratis untuk Windows, dikembangkan oleh **YD1KTP – Ropika (ORARI Lokal Kabupaten Bogor)**. Tidak perlu menginstal Python — installer sudah berisi program `OneKey.exe` siap pakai.\n\n### Cara Pasang di Windows\n1. Unduh dan jalankan file **`OneKeyPro_v4.1_Setup.exe`** di bawah.\n2. Jika muncul jendela biru **Windows protected your PC (SmartScreen)**, klik **More info** lalu **Run anyway** (installer ini belum menggunakan sertifikat tanda tangan kode berbayar).\n3. Ikuti wizard **Next → Install**, lalu centang **Launch OneKey Pro** untuk langsung membuka aplikasi.\n4. Hasil ekspor dan backup database tersimpan otomatis di folder **`Documents\\OneKey_Export\\`**.\n\n### Fitur Utama\n- Pencatatan QSO cepat dengan pengisian otomatis band, mode, dan RST.\n- Pencarian profil callsign otomatis lewat API **HamQTH** (nama, alamat, negara, grid locator).\n- **19 bahasa** termasuk **Bahasa Indonesia**.\n- Manajemen logbook dan sesi aktivitas / kontes radio.\n- Ekspor **Excel (.xlsx)** dengan 2 sheet (daftar QSO + statistik) dan ekspor standar **ADIF (.adi)** + cadangan CSV.\n- Deteksi QSO duplikat secara real-time dan pengenalan negara **DXCC**.\n- **Backup otomatis** database setiap 10 QSO dan saat aplikasi ditutup (penyimpanan rolling 7 hari), plus backup/restore manual.\n- Pintasan keyboard: F2 (kolom callsign), F5 (refresh), Ctrl+S (simpan), Ctrl+E (ekspor Excel), Ctrl+L (logbook).\n\n### Persyaratan Sistem\n- Windows 7 / 10 / 11 **64-bit** (disarankan Windows 10/11).\n- RAM minimal 512 MB (disarankan 2 GB+), ruang disk 20–50 MB.\n- Internet opsional (diperlukan hanya untuk fitur pencarian callsign HamQTH).\n\n### Keaslian File (SHA-256)\n```text\nbd2e522c0151ec4d33b3885f0be0cf6fec4fde915e36ef50d6f5a1485d5e09bf  OneKeyPro_v4.1_Setup.exe\n```\nUkuran file: **14.435.542 byte (14,4 MB)**.\n",
+      "releasePageUrl": "https://github.com/ropick/YD1KTP-OneKey-Pro-/releases/tag/v4.1",
+      "releaseRepo": "ropick/YD1KTP-OneKey-Pro-",
+      "discoveredIcon": "",
+      "discoveredImages": [],
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "fileExtLabel": "EXE",
+      "osVerShort": "10/11 64-bit",
+      "osRowLabel": "Sistem Operasi",
+      "searchPlatformKw": "windows pc laptop komputer exe installer desktop"
     }
   ]
 }
