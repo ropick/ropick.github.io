@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BC Store — Katalog Aplikasi Android Resmi Ropick</title>
+  <meta name="description" content="Unduh BC Browser, BC VPN, BGTube, dan aplikasi Android resmi Ropick lainnya secara gratis. Klik Download APK sekali klik dari GitHub Releases resmi, lengkap dengan pratinjau, penjelasan fitur, dan SHA-256.">
+  <meta name="author" content="Ropick">
+  <meta name="theme-color" content="#0B1120">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{STORE_URL}}">
+
+  <!-- Open Graph (pratinjau saat link dibagikan di WhatsApp, Telegram, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{STORE_NAME}}">
+  <meta property="og:title" content="BC Store — Aplikasi Android Resmi Ropick, Sekali Klik Download">
+  <meta property="og:description" content="Katalog resmi BC Browser, BC VPN, BGTube, dan rilis Android Ropick lainnya. Gratis, lengkap dengan gambar pratinjau &amp; penjelasan, langsung unduh APK.">
+  <meta property="og:url" content="{{STORE_URL}}">
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BC Store - Katalog Aplikasi Resmi Ropick">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BC Store — Aplikasi Android Resmi Ropick">
+  <meta name="twitter:description" content="Unduh BC Browser, BC VPN, BGTube, dan aplikasi resmi Ropick lainnya langsung sekali klik.">
+  <meta name="twitter:image" content="{{OG_IMAGE}}">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon.png">
+  <link rel="shortcut icon" href="assets/brand/favicon.png">
+  <link rel="apple-touch-icon" href="assets/brand/bc-store-logo.png">
+  <link rel="preload" as="image" href="assets/brand/bc-store-logo.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">{{JSON_LD}}</script>
+  <script src="assets/js/store.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#katalog">Langsung ke katalog aplikasi</a>
+
+  <!-- Sprite ikon SVG inline (tanpa emoji, tanpa request eksternal) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></symbol>
+      <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+      <symbol id="i-package" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></symbol>
+      <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3z"/><path d="M20 14h1v1h-1z"/><path d="M14 20h1v1h-1z"/><path d="M18 18h3v3h-3z"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Bar atas tipis -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span><svg class="icon icon-xs" aria-hidden="true"><use href="#i-shield"></use></svg> APK resmi langsung dari GitHub Releases &middot; diverifikasi SHA-256</span>
+      <span class="top-strip-right">Untuk HP Android, Android TV &amp; STB</span>
+    </div>
+  </div>
+
+  <!-- Header sticky ala Play Store -->
+  <header class="site-header" id="atas">
+    <div class="container header-inner">
+      <a href="#atas" class="brand" aria-label="BC Store Beranda">
+        <img src="assets/brand/bc-store-logo.png" alt="Logo BC Store" width="42" height="42" class="brand-logo">
+        <span class="brand-text">
+          <span class="brand-name">BC Store</span>
+          <span class="brand-sub">by Ropick</span>
+        </span>
+      </a>
+
+      <div class="header-search" role="search">
+        <svg class="icon search-leading-icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label for="store-search" class="sr-only">Cari aplikasi di BC Store</label>
+        <input type="search" id="store-search" placeholder="Cari aplikasi, fitur (mis. VPN, tanpa iklan, QRIS)..." autocomplete="off" enterkeyhint="search">
+        <button type="button" id="search-clear" class="search-clear-btn" aria-label="Hapus pencarian" hidden>
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+
+      <nav class="header-nav" aria-label="Navigasi utama">
+        <a href="#katalog" class="nav-link">Aplikasi</a>
+        <a href="#panduan" class="nav-link">Cara Pasang</a>
+        <button type="button" class="btn btn-donate btn-sm header-donate-btn" data-open-qris="1">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-heart"></use></svg><span>Donasi</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-eyebrow">
+            <svg class="icon icon-xs" aria-hidden="true"><use href="#i-shield"></use></svg>
+            KATALOG APLIKASI RESMI ROPICK
+          </span>
+          <h1 id="hero-title">Aplikasi Android Pilihan,<br><span class="text-gradient">Sekali Klik Download.</span></h1>
+          <p class="hero-lead">
+            Selamat datang di <strong>BC Store</strong> — pusat unduhan resmi aplikasi karya Ropick.
+            Lihat gambar tampilan, baca penjelasan fitur, lalu klik <strong>Download APK</strong>.
+            Tanpa akun, tanpa iklan di toko, gratis selamanya.
+          </p>
+          <div class="hero-ctas">
+            <a href="#katalog" class="btn btn-primary btn-lg">
+              <svg class="icon" aria-hidden="true"><use href="#i-package"></use></svg><span>Jelajahi Aplikasi</span>
+            </a>
+            <a href="#panduan" class="btn btn-outline btn-lg">Cara Memasang APK</a>
+          </div>
+          <ul class="hero-stats" aria-label="Keunggulan BC Store">
+            <li><strong>{{APP_COUNT}}</strong><span>Aplikasi Resmi</span></li>
+            <li><strong>SHA-256</strong><span>Terverifikasi</span></li>
+            <li><strong>Otomatis</strong><span>Sinkron Rilis Baru</span></li>
+            <li><strong>100%</strong><span>Gratis</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-showcase" aria-label="Aplikasi unggulan siap unduh">
+          <div class="showcase-card">
+            <div class="showcase-head">
+              <img src="assets/brand/bc-store-logo.png" alt="" width="36" height="36">
+              <div>
+                <strong>Unduhan Terpopuler</strong>
+                <span>Versi terbaru langsung dari GitHub</span>
+              </div>
+              <span class="live-dot" title="Katalog aktif"></span>
+            </div>
+            <div class="hero-pills">
+              {{HERO_APP_PILLS}}
+            </div>
+            <div class="showcase-foot">
+              <svg class="icon icon-xs" aria-hidden="true"><use href="#i-shield"></use></svg>
+              <span>File APK asli dari pengembang &middot; tanpa modifikasi pihak ketiga</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katalog Aplikasi -->
+    <section class="catalog-section" id="katalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <h2 id="catalog-title" class="section-title">Katalog Aplikasi</h2>
+            <p class="section-subtitle" id="catalog-status" aria-live="polite">Menampilkan semua aplikasi terbaru</p>
+          </div>
+          <div class="sort-box">
+            <label for="sort-select" class="sort-label">Urutkan</label>
+            <select id="sort-select" class="sort-select" aria-label="Urutkan daftar aplikasi">
+              <option value="featured">Unggulan</option>
+              <option value="newest">Update Terbaru</option>
+              <option value="name">Nama (A &ndash; Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chips-bar" role="group" aria-label="Filter kategori aplikasi">
+          {{CATEGORY_CHIPS}}
+        </div>
+
+        <div class="apps-grid" id="apps-grid">
+          {{APP_CARDS}}
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-icon">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+          </div>
+          <h3>Tidak ada aplikasi yang cocok</h3>
+          <p id="empty-desc">Coba kata kunci lain atau pilih kategori &ldquo;Semua&rdquo;.</p>
+          <button type="button" class="btn btn-primary" id="reset-filter-btn">Tampilkan Semua Aplikasi</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detail Lengkap Tiap Aplikasi (seperti halaman detail Play Store) -->
+    <div class="details-wrapper" id="detail-aplikasi">
+      <div class="container">
+        <div class="details-intro">
+          <h2 class="section-title">Detail &amp; Pratinjau Aplikasi</h2>
+          <p class="section-subtitle">Informasi lengkap, galeri tampilan layar, fitur, dan catatan rilis setiap aplikasi.</p>
+        </div>
+        <div id="app-details-list">
+          {{APP_DETAILS}}
+        </div>
+      </div>
+    </div>
+
+    <!-- Panduan Memasang & Update -->
+    <section class="guide-section" id="panduan" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="section-eyebrow">MUDAH &amp; CEPAT</span>
+          <h2 id="guide-title" class="section-title">Cara Memasang &amp; Update Aplikasi</h2>
+          <p class="section-subtitle">Cukup 3 langkah sederhana — bisa dipasang di HP Android maupun STB / Android TV.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Klik Download APK</h3>
+            <p>Pilih aplikasi di atas, lalu tekan tombol biru <strong>Download APK</strong>. File <code>.apk</code> asli akan diunduh langsung dari GitHub Releases resmi.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Buka &amp; Izinkan Instalasi</h3>
+            <p>Ketuk file APK yang sudah terunduh. Jika muncul peringatan, aktifkan izin <strong>Instal aplikasi tidak dikenal / Sumber tidak dikenal</strong> untuk browser atau pengelola file Anda.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Tekan Instal &amp; Buka</h3>
+            <p>Tunggu proses pemasangan selesai, lalu tekan <strong>Buka</strong>. Aplikasi siap dipakai — dan versi berikutnya bisa di-update tanpa uninstall.</p>
+          </div>
+        </div>
+
+        <div class="device-guides">
+          <div class="device-card">
+            <div class="device-card-head">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+              <h3>Di HP Android</h3>
+            </div>
+            <ol class="device-steps">
+              <li>Klik tombol <strong>Download APK</strong> pada kartu aplikasi. Tunggu hingga unduhan 100% selesai.</li>
+              <li>Buka menu notifikasi lalu ketuk file APK yang baru diunduh (atau buka aplikasi <em>File Saya / Files</em> &rarr; folder <em>Download</em>).</li>
+              <li>Jika diminta &ldquo;Dilarang memasang aplikasi tidak dikenal&rdquo;, ketuk <strong>Pengaturan</strong> lalu aktifkan <strong>Izinkan dari sumber ini</strong>, kembali, lalu tekan <strong>Instal</strong>.</li>
+              <li>Selesai! Untuk keamanan, Anda boleh mematikan kembali izin sumber tidak dikenal setelah aplikasi terpasang.</li>
+            </ol>
+          </div>
+
+          <div class="device-card">
+            <div class="device-card-head">
+              <svg class="icon" aria-hidden="true"><use href="#i-tv"></use></svg>
+              <h3>Di STB / Android TV (Remote &amp; USB)</h3>
+            </div>
+            <ol class="device-steps">
+              <li><strong>Cara 1 (Unduh langsung di STB):</strong> Buka browser di STB (mis. TV Bro / Puffin TV / browser bawaan), buka alamat <strong>ropick.github.io</strong>, lalu klik <strong>Download APK</strong>. Buka file dari aplikasi File Manager STB.</li>
+              <li><strong>Cara 2 (Lewat Flashdisk):</strong> Unduh APK di HP/komputer dari website ini, salin file <code>.apk</code> ke flashdisk, colokkan ke port USB STB/TV, lalu buka lewat aplikasi File Manager di STB.</li>
+              <li>Aktifkan <strong>Sumber tidak dikenal</strong> untuk aplikasi File Manager tersebut di Pengaturan Android TV bila diminta, lalu pilih <strong>Instal</strong>.</li>
+              <li>Aplikasi akan muncul di daftar aplikasi (App Drawer / bagian Apps) perangkat Anda.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="update-info-banner">
+          <div class="update-info-item">
+            <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+            <div>
+              <strong>Update Otomatis di Dalam Aplikasi</strong>
+              <p>BC Browser, BC VPN, dan BGTube memeriksa versi baru secara otomatis saat dibuka (setiap 12 jam) dan menampilkan dialog &ldquo;Versi baru tersedia&rdquo;. Aplikasi mengunduh APK resmi, memverifikasi SHA-256, lalu memasangnya menimpa versi lama tanpa menghapus data.</p>
+            </div>
+          </div>
+          <div class="update-info-item">
+            <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+            <div>
+              <strong>Verifikasi Keaslian File SHA-256</strong>
+              <p>Setiap aplikasi menampilkan kode <code>SHA-256</code> resmi pada tabel informasinya. Pengguna mahir dapat mencocokkan hash file APK yang diunduh dengan kode tersebut untuk memastikan file tidak berubah. Selalu unduh hanya dari website resmi <strong>ropick.github.io</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Donasi -->
+    <section class="donate-section" id="donasi" aria-labelledby="donate-title">
+      <div class="container">
+        <div class="donate-card">
+          <div class="donate-qr-side">
+            <button type="button" class="qris-thumb-btn" data-open-qris="1" aria-label="Perbesar kode QRIS donasi">
+              <img src="{{QRIS_IMAGE}}" alt="Kode QRIS Donasi Ropick" loading="lazy" width="260" height="340">
+            </button>
+            <span class="qris-caption">Klik gambar untuk memperbesar</span>
+          </div>
+          <div class="donate-text-side">
+            <span class="section-eyebrow">DUKUNG PENGEMBANG INDIE</span>
+            <h2 id="donate-title" class="section-title">Aplikasinya Gratis.<br>Kalau Berkenan, Traktir Kopi lewat QRIS.</h2>
+            <p class="donate-lead">
+              Semua aplikasi di <strong>BC Store</strong> dikembangkan secara mandiri oleh <strong>Ropick</strong> dan dibagikan gratis tanpa iklan di website ini.
+              Dukungan Anda lewat QRIS atau Sociabuzz sangat berarti untuk menjaga biaya server, riset fitur baru, dan rilis pembaruan berikutnya.
+            </p>
+            <div class="wallet-tags" aria-label="Metode pembayaran QRIS">
+              <span>GoPay</span><span>DANA</span><span>OVO</span><span>ShopeePay</span><span>LinkAja</span><span>Semua M-Banking</span>
+            </div>
+            <div class="donate-actions">
+              <button type="button" class="btn btn-donate btn-lg" data-open-qris="1">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg><span>Buka QRIS Besar</span>
+              </button>
+              <a class="btn btn-outline" href="{{QRIS_IMAGE}}" download="QRIS-Donasi-BC-Store.png">
+                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg><span>Unduh Gambar QRIS</span>
+              </a>
+              <a class="btn btn-outline" href="{{SOCIABUZZ_URL}}" target="_blank" rel="noopener noreferrer">
+                <span>Sociabuzz</span><svg class="icon icon-xs" aria-hidden="true"><use href="#i-external"></use></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <img src="assets/brand/bc-store-logo.png" alt="Logo BC Store" width="36" height="36" loading="lazy">
+          <div>
+            <strong>BC Store</strong>
+            <span>Katalog aplikasi resmi Ropick</span>
+          </div>
+        </div>
+        <p class="footer-note">
+          Seluruh file APK disajikan langsung dari GitHub Releases resmi milik
+          <a href="https://github.com/ropick" target="_blank" rel="noopener noreferrer">github.com/ropick</a>.
+          Katalog ini tidak membagikan source code aplikasi — hanya paket APK siap pasang dan metadata rilis publik.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <a href="#katalog">Katalog Aplikasi</a>
+        <a href="#panduan">Panduan Instalasi</a>
+        <a href="#donasi">Donasi Pengembang</a>
+        <a href="https://github.com/ropick" target="_blank" rel="noopener noreferrer">GitHub Ropick</a>
+      </div>
+      <div class="footer-meta">
+        <h4>Status Katalog</h4>
+        <p>Sinkronisasi otomatis dengan GitHub Releases setiap 6 jam via GitHub Actions.</p>
+        <p class="sync-time">Terakhir diperbarui:<br><strong>{{GENERATED_AT}}</strong></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; {{YEAR}} Ropick &middot; BC Store. Dibuat untuk pengguna Android &amp; STB Indonesia.</span>
+        <a href="#atas" class="back-top-link">Kembali ke atas</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal QRIS -->
+  <div class="modal qris-modal" id="qris-modal" role="dialog" aria-modal="true" aria-labelledby="qris-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card qris-card" role="document">
+      <div class="qris-card-head">
+        <div>
+          <h3 id="qris-modal-title">Donasi via QRIS</h3>
+          <p>Scan atau simpan gambar untuk dibayar di aplikasi e-wallet</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal aria-label="Tutup modal donasi">
+          <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+      <div class="qris-white-frame">
+        <img src="{{QRIS_IMAGE}}" alt="Kode QRIS resmi untuk donasi pengembang Ropick" id="qris-modal-img">
+      </div>
+      <p class="qris-wallet-line">GoPay &middot; DANA &middot; OVO &middot; ShopeePay &middot; LinkAja &middot; M-Banking</p>
+      <p class="qris-tip">Pengguna satu HP: tekan <strong>Unduh Gambar QRIS</strong> lalu buka aplikasi e-wallet Anda dan pilih fitur <strong>Scan dari Galeri / Upload QR</strong>.</p>
+      <div class="qris-modal-actions">
+        <a class="btn btn-primary" href="{{QRIS_IMAGE}}" download="QRIS-Donasi-Ropick.png">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-download"></use></svg><span>Unduh Gambar QRIS</span>
+        </a>
+        <a class="btn btn-outline" href="{{SOCIABUZZ_URL}}" target="_blank" rel="noopener noreferrer">
+          <span>Donasi via Sociabuzz</span><svg class="icon icon-xs" aria-hidden="true"><use href="#i-external"></use></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox pratinjau gambar -->
+  <div class="modal lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Pratinjau gambar layar penuh" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <button type="button" class="icon-btn lightbox-close" data-close-modal aria-label="Tutup pratinjau">
+      <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+    </button>
+    <button type="button" class="icon-btn lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Gambar sebelumnya">
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="icon-btn lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Gambar berikutnya">
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </button>
+  </div>
+
+  <!-- Notifikasi toast (mis. SHA-256 disalin) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

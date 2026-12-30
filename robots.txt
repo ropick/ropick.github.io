@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ropick.github.io/sitemap.xml

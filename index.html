@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BC Store — Katalog Aplikasi Android Resmi Ropick</title>
+  <meta name="description" content="Unduh BC Browser, BC VPN, BGTube, dan aplikasi Android resmi Ropick lainnya secara gratis. Klik Download APK sekali klik dari GitHub Releases resmi, lengkap dengan pratinjau, penjelasan fitur, dan SHA-256.">
+  <meta name="author" content="Ropick">
+  <meta name="theme-color" content="#0B1120">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ropick.github.io/">
+
+  <!-- Open Graph (pratinjau saat link dibagikan di WhatsApp, Telegram, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BC Store">
+  <meta property="og:title" content="BC Store — Aplikasi Android Resmi Ropick, Sekali Klik Download">
+  <meta property="og:description" content="Katalog resmi BC Browser, BC VPN, BGTube, dan rilis Android Ropick lainnya. Gratis, lengkap dengan gambar pratinjau &amp; penjelasan, langsung unduh APK.">
+  <meta property="og:url" content="https://ropick.github.io/">
+  <meta property="og:image" content="https://ropick.github.io/assets/brand/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BC Store - Katalog Aplikasi Resmi Ropick">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BC Store — Aplikasi Android Resmi Ropick">
+  <meta name="twitter:description" content="Unduh BC Browser, BC VPN, BGTube, dan aplikasi resmi Ropick lainnya langsung sekali klik.">
+  <meta name="twitter:image" content="https://ropick.github.io/assets/brand/og-banner.png">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon.png">
+  <link rel="shortcut icon" href="assets/brand/favicon.png">
+  <link rel="apple-touch-icon" href="assets/brand/bc-store-logo.png">
+  <link rel="preload" as="image" href="assets/brand/bc-store-logo.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "BC Store", "url": "https://ropick.github.io/", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "name": "BC Browser", "operatingSystem": "Android 7.0+", "applicationCategory": "BrowserApplication", "softwareVersion": "1.1.0", "description": "Browser privat ringan dengan VPN Cloudflare WARP gratis, dukungan config WireGuard kustom, dan pembersihan otomatis riwayat, cookie, serta cache saat sesi ditutup.", "image": "https://ropick.github.io/assets/icons/bcbrowser.png", "downloadUrl": "https://github.com/ropick/bcbrowser-releases/releases/download/v1.1.0/bcbrowser.apk", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "IDR"}, "author": {"@type": "Organization", "name": "Ropick", "url": "https://github.com/ropick"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "name": "BC VPN", "operatingSystem": "Android 7.0+", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.0.0", "description": "Aplikasi VPN WireGuard murni (tanpa browser) yang melindungi seluruh trafik perangkat. Dirancang khusus agar nyaman dipakai dengan remote STB/TV maupun layar sentuh HP.", "image": "https://ropick.github.io/assets/icons/bcvpn.png", "downloadUrl": "https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.0/bcvpn.apk", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "IDR"}, "author": {"@type": "Organization", "name": "Ropick", "url": "https://github.com/ropick"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "name": "BGTube", "operatingSystem": "Android 7.0+", "applicationCategory": "MultimediaApplication", "softwareVersion": "1.4.8", "description": "Pemutar video YouTube tanpa iklan untuk HP dan TV. Nikmati layar penuh otomatis di STB, putar musik di latar belakang dengan layar mati, serta mode Audio saja hemat kuota.", "image": "https://ropick.github.io/assets/icons/bgtube.png", "downloadUrl": "https://github.com/ropick/bgtube-releases/releases/download/v1.4.8/bgtube-v1.4.8.apk", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "IDR"}, "author": {"@type": "Organization", "name": "Ropick", "url": "https://github.com/ropick"}}}]}</script>
+  <script src="assets/js/store.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#katalog">Langsung ke katalog aplikasi</a>
+
+  <!-- Sprite ikon SVG inline (tanpa emoji, tanpa request eksternal) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></symbol>
+      <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+      <symbol id="i-package" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></symbol>
+      <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3z"/><path d="M20 14h1v1h-1z"/><path d="M14 20h1v1h-1z"/><path d="M18 18h3v3h-3z"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Bar atas tipis -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span><svg class="icon icon-xs" aria-hidden="true"><use href="#i-shield"></use></svg> APK resmi langsung dari GitHub Releases &middot; diverifikasi SHA-256</span>
+      <span class="top-strip-right">Untuk HP Android, Android TV &amp; STB</span>
+    </div>
+  </div>
+
+  <!-- Header sticky ala Play Store -->
+  <header class="site-header" id="atas">
+    <div class="container header-inner">
+      <a href="#atas" class="brand" aria-label="BC Store Beranda">
+        <img src="assets/brand/bc-store-logo.png" alt="Logo BC Store" width="42" height="42" class="brand-logo">
+        <span class="brand-text">
+          <span class="brand-name">BC Store</span>
+          <span class="brand-sub">by Ropick</span>
+        </span>
+      </a>
+
+      <div class="header-search" role="search">
+        <svg class="icon search-leading-icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label for="store-search" class="sr-only">Cari aplikasi di BC Store</label>
+        <input type="search" id="store-search" placeholder="Cari aplikasi, fitur (mis. VPN, tanpa iklan, QRIS)..." autocomplete="off" enterkeyhint="search">
+        <button type="button" id="search-clear" class="search-clear-btn" aria-label="Hapus pencarian" hidden>
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+
+      <nav class="header-nav" aria-label="Navigasi utama">
+        <a href="#katalog" class="nav-link">Aplikasi</a>
+        <a href="#panduan" class="nav-link">Cara Pasang</a>
+        <button type="button" class="btn btn-donate btn-sm header-donate-btn" data-open-qris="1">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-heart"></use></svg><span>Donasi</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-eyebrow">
+            <svg class="icon icon-xs" aria-hidden="true"><use href="#i-shield"></use></svg>
+            KATALOG APLIKASI RESMI ROPICK
+          </span>
+          <h1 id="hero-title">Aplikasi Android Pilihan,<br><span class="text-gradient">Sekali Klik Download.</span></h1>
+          <p class="hero-lead">
+            Selamat datang di <strong>BC Store</strong> — pusat unduhan resmi aplikasi karya Ropick.
+            Lihat gambar tampilan, baca penjelasan fitur, lalu klik <strong>Download APK</strong>.
+            Tanpa akun, tanpa iklan di toko, gratis selamanya.
+          </p>
+          <div class="hero-ctas">
+            <a href="#katalog" class="btn btn-primary btn-lg">
+              <svg class="icon" aria-hidden="true"><use href="#i-package"></use></svg><span>Jelajahi Aplikasi</span>
+            </a>
+            <a href="#panduan" class="btn btn-outline btn-lg">Cara Memasang APK</a>
+          </div>
+          <ul class="hero-stats" aria-label="Keunggulan BC Store">
+            <li><strong>3</strong><span>Aplikasi Resmi</span></li>
+            <li><strong>SHA-256</strong><span>Terverifikasi</span></li>
+            <li><strong>Otomatis</strong><span>Sinkron Rilis Baru</span></li>
+            <li><strong>100%</strong><span>Gratis</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-showcase" aria-label="Aplikasi unggulan siap unduh">
+          <div class="showcase-card">
+            <div class="showcase-head">
+              <img src="assets/brand/bc-store-logo.png" alt="" width="36" height="36">
+              <div>
+                <strong>Unduhan Terpopuler</strong>
+                <span>Versi terbaru langsung dari GitHub</span>
+              </div>
+              <span class="live-dot" title="Katalog aktif"></span>
+            </div>
+            <div class="hero-pills">
+              <div class="hero-app-pill"><img src="assets/icons/bcbrowser.png" alt="Ikon BC Browser" width="44" height="44"><div><strong>BC Browser</strong><span>v1.1.0 &middot; 18,9 MB</span></div><a class="hero-mini-dl" href="https://github.com/ropick/bcbrowser-releases/releases/download/v1.1.0/bcbrowser.apk" aria-label="Download BC Browser"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg></a></div>
+<div class="hero-app-pill"><img src="assets/icons/bcvpn.png" alt="Ikon BC VPN" width="44" height="44"><div><strong>BC VPN</strong><span>v1.0.0 &middot; 18,9 MB</span></div><a class="hero-mini-dl" href="https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.0/bcvpn.apk" aria-label="Download BC VPN"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg></a></div>
+<div class="hero-app-pill"><img src="assets/icons/bgtube.png" alt="Ikon BGTube" width="44" height="44"><div><strong>BGTube</strong><span>v1.4.8 &middot; 11,6 MB</span></div><a class="hero-mini-dl" href="https://github.com/ropick/bgtube-releases/releases/download/v1.4.8/bgtube-v1.4.8.apk" aria-label="Download BGTube"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg></a></div>
+            </div>
+            <div class="showcase-foot">
+              <svg class="icon icon-xs" aria-hidden="true"><use href="#i-shield"></use></svg>
+              <span>File APK asli dari pengembang &middot; tanpa modifikasi pihak ketiga</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Katalog Aplikasi -->
+    <section class="catalog-section" id="katalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <h2 id="catalog-title" class="section-title">Katalog Aplikasi</h2>
+            <p class="section-subtitle" id="catalog-status" aria-live="polite">Menampilkan semua aplikasi terbaru</p>
+          </div>
+          <div class="sort-box">
+            <label for="sort-select" class="sort-label">Urutkan</label>
+            <select id="sort-select" class="sort-select" aria-label="Urutkan daftar aplikasi">
+              <option value="featured">Unggulan</option>
+              <option value="newest">Update Terbaru</option>
+              <option value="name">Nama (A &ndash; Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="chips-bar" role="group" aria-label="Filter kategori aplikasi">
+          <button type="button" class="chip is-active" data-filter="all" aria-pressed="true"><span>Semua</span><span class="chip-count">3</span></button>
+<button type="button" class="chip" data-filter="Browser" aria-pressed="false"><span>Browser</span><span class="chip-count">1</span></button>
+<button type="button" class="chip" data-filter="VPN" aria-pressed="false"><span>VPN</span><span class="chip-count">1</span></button>
+<button type="button" class="chip" data-filter="Video" aria-pressed="false"><span>Video</span><span class="chip-count">1</span></button>
+        </div>
+
+        <div class="apps-grid" id="apps-grid">
+          
+<article class="app-card" data-app-id="bcbrowser" data-category="Browser" data-updated-ts="1798644355" data-name="bc browser" data-search="bc browser browser privat &amp; anti-jejak dengan vpn warp gratis browser browser privat ringan dengan vpn cloudflare warp gratis, dukungan config wireguard kustom, dan pembersihan otomatis riwayat, cookie, serta cache saat sesi ditutup. vpn gratis terintegrasi (cloudflare warp) — aktif sekali ketuk tanpa akun dan tanpa langganan. impor config wireguard (.conf) kustom, cek ip publik, lokasi server, dan sambung ulang untuk ip baru. privasi otomatis: cookie, cache, dan riwayat dibersihkan saat sesi ditutup. mode sesi baru untuk memulai sesi bersih tanpa jejak lama dalam satu ketukan. pencarian cepat bawaan duckduckgo dan pintasan situs populer di halaman beranda. ringan dan nyaman dipakai di hp android maupun stb / android tv. pemeriksaan update otomatis di dalam aplikasi dengan verifikasi sha-256 sebelum memasang. bc browser dirancang untuk kamu yang ingin menjelajah internet dengan cepat, privat, dan tanpa jejak — baik di hp android maupun di stb android tv. dilengkapi vpn gratis berbasis cloudflare warp yang bisa dinyalakan sekali ketuk, kamu bisa mengakses situs yang diblokir tanpa perlu berlangganan vpn tambahan. seluruh data sesi seperti riwayat penjelajahan, cookie, dan cache otomatis dibersihkan ketika sesi ditutup. kamu juga bisa memeriksa ip publik dan lokasi server secara langsung lewat menu info vpn, serta menambahkan konfigurasi wireguard (.conf) sendiri jika menginginkan server pribadi. com.ropick.bcbrowser tampilan beranda bc browser dengan tombol vpn aktif fitur info vpn ip publik dan dialog donasi qris bc browser qris donasi pembayaran bcbrowser v1.1.0 — tambahan menu donasi (qris) . - menu ⋮ → donasi (qris) (juga tersedia lewat tombol donasi di dialog tentang bc browser ) menampilkan kode qris untuk mendukung pengembangan bc browser. - bisa di-scan langsung memakai gopay, dana, ovo, shopeepay, linkaja, atau m-banking. - tombol bagikan qris mengirim gambar qris ke aplikasi lain, berguna bila kamu membuka bc browser dan e-wallet di hp yang sama (kirim ke aplikasi e-wallet atau simpan lalu unggah dari galeri). - tidak mengubah fitur privasi: donasi hanya menampilkan dan membagikan gambar qris, tanpa izin tambahan. fitur utama tetap lengkap: - mode privat penuh (cookie, cache, riwayat, dan data formulir dibersihkan tiap sesi berakhir). - vpn otomatis cloudflare warp atau wireguard kustom (impor .conf ) lewat info vpn &amp; ip → atur vpn . - info ip publik &amp; lokasi ip, reconnect warp untuk ip baru, blokir iklan/pelacak, https-only, pilihan mesin pencari (duckduckgo/google), dan user-agent chrome mobile. - cek update dan pemasangan update langsung dari dalam aplikasi dengan verifikasi sha-256. aset: bcbrowser.apk dan bcbrowser.apk.sha256 . update dari v1.0.1–v1.0.9 cukup dipasang menimpa tanpa uninstall (kunci tanda tangan sama, data tetap tersimpan). pengguna v1.0.0 masih perlu uninstall sekali karena rilis itu memakai kunci debug." style="--app-accent:#3B82F6">
+  <div class="app-card-head">
+    <a href="#app-bcbrowser" class="app-icon-wrap" aria-label="Detail BC Browser">
+      <img class="app-icon" src="assets/icons/bcbrowser.png" alt="Ikon BC Browser" width="80" height="80" loading="lazy" decoding="async">
+    </a>
+    <div class="app-card-titles">
+      <h3 class="app-card-name"><a href="#app-bcbrowser">BC Browser</a></h3>
+      <p class="app-card-tagline">Browser privat &amp; anti-jejak dengan VPN WARP gratis</p>
+      <div class="app-badges">
+        <span class="badge badge-version">v1.1.0</span>
+        <span class="badge badge-category">Browser</span>
+      </div>
+    </div>
+  </div>
+  <a href="#app-bcbrowser" class="app-preview" aria-label="Lihat pratinjau BC Browser">
+    <img src="assets/screenshots/bcbrowser-1.png" alt="Tampilan beranda BC Browser dengan tombol VPN aktif" loading="lazy" decoding="async" width="1280" height="720">
+    <span class="preview-count"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>2 foto</span>
+  </a>
+  <p class="app-short-desc">Browser privat ringan dengan VPN Cloudflare WARP gratis, dukungan config WireGuard kustom, dan pembersihan otomatis riwayat, cookie, serta cache saat sesi ditutup.</p>
+  <div class="app-meta-strip">
+    <span>18,9 MB</span>
+    <span class="meta-sep" aria-hidden="true">&middot;</span>
+    <span>Android 7.0+</span>
+    <span class="meta-sep" aria-hidden="true">&middot;</span>
+    <span>30 Des 2026</span>
+  </div>
+  <div class="app-card-actions">
+    <a class="btn btn-download" href="https://github.com/ropick/bcbrowser-releases/releases/download/v1.1.0/bcbrowser.apk" rel="noopener" title="Unduh bcbrowser.apk (18,9 MB)">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg><span>Download APK</span>
+    </a>
+    <a class="btn btn-secondary" href="#app-bcbrowser">Detail</a>
+  </div>
+  <div class="app-card-foot">
+    <a href="#app-bcbrowser" class="sha-pill" title="Lihat hash SHA-256 dan info lengkap"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg><span>SHA-256 terverifikasi</span></a>
+    <a class="foot-link" href="https://github.com/ropick/bcbrowser-releases/releases" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a>
+  </div>
+</article>
+
+<article class="app-card" data-app-id="bcvpn" data-category="VPN" data-updated-ts="1798641749" data-name="bc vpn" data-search="bc vpn vpn wireguard murni khusus stb, android tv, dan hp vpn aplikasi vpn wireguard murni (tanpa browser) yang melindungi seluruh trafik perangkat. dirancang khusus agar nyaman dipakai dengan remote stb/tv maupun layar sentuh hp. vpn murni untuk seluruh perangkat — melindungi semua aplikasi, bukan hanya satu browser. protokol wireguard yang cepat, ringan, dan hemat baterai. ramah remote tv / stb: tombol besar, fokus jelas dengan bingkai kuning, dan mendukung mode leanback android tv. server bawaan siap pakai + dukungan impor dan pengelolaan config wireguard (.conf) sendiri. tampilkan ip publik, lokasi server, dan info endpoint secara real-time dengan tombol refresh. opsi sambung otomatis saat aplikasi dibuka dan sambung ulang cepat. mendukung arsitektur arm64-v8a, armeabi-v7a (32-bit), x86, dan x86_64. cek update otomatis (tiap 12 jam) maupun manual di pengaturan, lengkap dengan verifikasi sha-256. donasi mudah langsung dari aplikasi lewat qris. bc vpn adalah aplikasi vpn murni untuk android tv, stb, dan hp android. berbeda dengan browser ber-vpn yang hanya melindungi lalu lintas di dalam browser, bc vpn mengarahkan seluruh trafik internet perangkat melewati terowongan wireguard yang cepat dan aman. antarmukanya dibuat sederhana dengan tombol besar dan sorotan fokus berbingkai kuning sehingga mudah dioperasikan hanya dengan tombol arah remote stb. cukup tekan hubungkan untuk tersambung ke server bawaan, atau impor file .conf wireguard milikmu sendiri lewat menu pengaturan. com.ropick.bcvpn layar utama bc vpn terhubung dan menu pengaturan vpn dialog donasi qris bc vpn dan pembaruan otomatis terverifikasi sha-256 qris donasi pembayaran bc vpn v1.0.0 rilis pertama bc vpn — aplikasi vpn wireguard murni (tanpa browser) untuk hp android, android tv, dan stb . - mengarahkan seluruh trafik semua aplikasi di perangkat melewati vpn (vpn level sistem lewat vpnservice / wireguard). - server utama sudah terpasang bawaan (config .conf sudah tertanam di dalam apk) — cukup tekan hubungkan vpn . - bisa juga impor file .conf kustom lewat menu pengaturan vpn , atau kembali ke server bawaan kapan saja. - ramah stb / android tv : ui gelap, tombol besar dengan sorot fokus kuning terang untuk remote, support launcher leanback/tv, bisa berjalan di background meskipun tampilan aplikasi ditutup. - menampilkan ip publik, lokasi negara, dan endpoint server secara langsung. - donasi qris : menu khusus donasi dengan gambar qris yang bisa di-scan maupun dibagikan (untuk pengguna satu hp). - update aplikasi tanpa uninstall : semua rilis ditandatangani dengan keystore rilis yang sama, dilengkapi cek update aplikasi di dalam aplikasi (unduh otomatis + verifikasi sha-256 + timpa versi lama). minimum android: android 7.0 (api 24) ke atas." style="--app-accent:#10B981">
+  <div class="app-card-head">
+    <a href="#app-bcvpn" class="app-icon-wrap" aria-label="Detail BC VPN">
+      <img class="app-icon" src="assets/icons/bcvpn.png" alt="Ikon BC VPN" width="80" height="80" loading="lazy" decoding="async">
+    </a>
+    <div class="app-card-titles">
+      <h3 class="app-card-name"><a href="#app-bcvpn">BC VPN</a></h3>
+      <p class="app-card-tagline">VPN WireGuard murni khusus STB, Android TV, dan HP</p>
+      <div class="app-badges">
+        <span class="badge badge-version">v1.0.0</span>
+        <span class="badge badge-category">VPN</span>
+      </div>
+    </div>
+  </div>
+  <a href="#app-bcvpn" class="app-preview" aria-label="Lihat pratinjau BC VPN">
+    <img src="assets/screenshots/bcvpn-1.png" alt="Layar utama BC VPN terhubung dan menu Pengaturan VPN" loading="lazy" decoding="async" width="1280" height="720">
+    <span class="preview-count"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>2 foto</span>
+  </a>
+  <p class="app-short-desc">Aplikasi VPN WireGuard murni (tanpa browser) yang melindungi seluruh trafik perangkat. Dirancang khusus agar nyaman dipakai dengan remote STB/TV maupun layar sentuh HP.</p>
+  <div class="app-meta-strip">
+    <span>18,9 MB</span>
+    <span class="meta-sep" aria-hidden="true">&middot;</span>
+    <span>Android 7.0+</span>
+    <span class="meta-sep" aria-hidden="true">&middot;</span>
+    <span>30 Des 2026</span>
+  </div>
+  <div class="app-card-actions">
+    <a class="btn btn-download" href="https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.0/bcvpn.apk" rel="noopener" title="Unduh bcvpn.apk (18,9 MB)">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg><span>Download APK</span>
+    </a>
+    <a class="btn btn-secondary" href="#app-bcvpn">Detail</a>
+  </div>
+  <div class="app-card-foot">
+    <a href="#app-bcvpn" class="sha-pill" title="Lihat hash SHA-256 dan info lengkap"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg><span>SHA-256 terverifikasi</span></a>
+    <a class="foot-link" href="https://github.com/ropick/bc-vpn-releases/releases" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a>
+  </div>
+</article>
+
+<article class="app-card" data-app-id="bgtube" data-category="Video" data-updated-ts="1797212562" data-name="bgtube" data-search="bgtube nonton video tanpa iklan, layar penuh &amp; putar di latar belakang video pemutar video youtube tanpa iklan untuk hp dan tv. nikmati layar penuh otomatis di stb, putar musik di latar belakang dengan layar mati, serta mode audio saja hemat kuota. nonton video tanpa iklan: bebas iklan pre-roll, mid-roll, dan banner pengganggu. putar di latar belakang di hp: video/musik tetap berjalan saat layar mati atau berpindah aplikasi. notifikasi pemutar kustom berbahasa indonesia lengkap dengan tombol jeda, mundur, dan maju. mode audio saja untuk menghemat kuota internet tanpa menghentikan posisi pemutaran. layar penuh otomatis di stb / android tv dengan navigasi remote yang responsif. mode lanjutkan menonton: posisi terakhir tersimpan otomatis dan dilanjutkan saat dibuka kembali. mode audio/video tetap tersambung: mengambil ulang tautan stream otomatis dan melanjutkan dari posisi terakhir saat internet kembali. timer tidur, pengulangan (loop), pilihan resolusi, subtitle, kecepatan putar, antrean video, dan geser ke atas untuk saran video. video pendek tampil langsung di feed dengan pemutar standar (tanpa tab terpisah). tempel tautan video, bagikan dari aplikasi lain ke bgtube, atau buka tautan video langsung dengan bgtube. cek update otomatis tiap 12 jam dan pemeriksaan manual di pengaturan. bgtube adalah pemutar video tanpa iklan yang menghadirkan pengalaman menonton bersih tanpa jeda iklan pre-roll maupun mid-roll. dibangun dengan newpipe extractor dan media3 (exoplayer), bgtube menampilkan beranda, trending, kategori, pencarian dengan saran otomatis, halaman channel, playlist, hingga komentar. di stb / android tv, pemutar terbuka langsung dalam mode layar penuh yang nyaman dikendalikan dengan remote. di hp, video terus berjalan di latar belakang saat layar dimatikan atau saat kamu membuka aplikasi lain — lengkap dengan notifikasi kontrol berbahasa indonesia, mode audio saja, timer tidur, dan fitur lanjutkan menonton dari posisi terakhir. com.bgtube.app beranda bgtube dengan kategori video tanpa iklan pemutar video bgtube dengan kontrol bahasa indonesia dan mode audio saja banner resmi aplikasi tv bgtube sociabuzz donasi yang baru di 1.4.8 perbaikan akar masalah bahasa notifikasi saat pemutaran latar belakang. penyebab notifikasi pemutaran sebelumnya memakai mediasession + mediastyle . dengan komponen itu, android mengganti notifikasi buatan aplikasi dengan panel media bawaan sistem. label panel tersebut diambil dari bahasa sistem hp, bukan dari aplikasi, sehingga teksnya berubah menjadi inggris/terjemahan walaupun resource aplikasi sudah indonesia. perbaikan - mediasession dan mediastyle dihapus dari jalur pemutaran ponsel. - notifikasi sekarang digambar sepenuhnya oleh bgtube dengan teks indonesia: judul, status, serta tombol mundur 10 detik , jeda/putar , dan maju 10 detik . - tidak ada lagi panel media sistem yang bisa mengganti bahasa notifikasi. - dialog pilihan bahasa (terima/tolak) dihapus karena tidak diperlukan lagi. - pemutaran latar belakang, jeda otomatis saat layar bgtube lain dibuka, dan perilaku android tv/stb tetap sama. catatan - notifikasi tetap tampil di layar kunci dengan tombol kontrol dari bgtube. panel media khusus sistem dan tombol bluetooth/headset tidak dipakai lagi. - apk ditandatangani dengan kunci yang sama seperti versi sebelumnya, sehingga dapat memperbarui instalasi lama tanpa menghapus data. unduhan - apk: bgtube-v1.4.8.apk - checksum: bgtube-v1.4.8.apk.sha256 - sha-256: c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc --- unduhan publik: https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8" style="--app-accent:#EF4444">
+  <div class="app-card-head">
+    <a href="#app-bgtube" class="app-icon-wrap" aria-label="Detail BGTube">
+      <img class="app-icon" src="assets/icons/bgtube.png" alt="Ikon BGTube" width="80" height="80" loading="lazy" decoding="async">
+    </a>
+    <div class="app-card-titles">
+      <h3 class="app-card-name"><a href="#app-bgtube">BGTube</a></h3>
+      <p class="app-card-tagline">Nonton video tanpa iklan, layar penuh &amp; putar di latar belakang</p>
+      <div class="app-badges">
+        <span class="badge badge-version">v1.4.8</span>
+        <span class="badge badge-category">Video</span>
+      </div>
+    </div>
+  </div>
+  <a href="#app-bgtube" class="app-preview" aria-label="Lihat pratinjau BGTube">
+    <img src="assets/screenshots/bgtube-1.png" alt="Beranda BGTube dengan kategori video tanpa iklan" loading="lazy" decoding="async" width="1280" height="720">
+    <span class="preview-count"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>3 foto</span>
+  </a>
+  <p class="app-short-desc">Pemutar video YouTube tanpa iklan untuk HP dan TV. Nikmati layar penuh otomatis di STB, putar musik di latar belakang dengan layar mati, serta mode Audio saja hemat kuota.</p>
+  <div class="app-meta-strip">
+    <span>11,6 MB</span>
+    <span class="meta-sep" aria-hidden="true">&middot;</span>
+    <span>Android 7.0+</span>
+    <span class="meta-sep" aria-hidden="true">&middot;</span>
+    <span>14 Des 2026</span>
+  </div>
+  <div class="app-card-actions">
+    <a class="btn btn-download" href="https://github.com/ropick/bgtube-releases/releases/download/v1.4.8/bgtube-v1.4.8.apk" rel="noopener" title="Unduh bgtube-v1.4.8.apk (11,6 MB)">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg><span>Download APK</span>
+    </a>
+    <a class="btn btn-secondary" href="#app-bgtube">Detail</a>
+  </div>
+  <div class="app-card-foot">
+    <a href="#app-bgtube" class="sha-pill" title="Lihat hash SHA-256 dan info lengkap"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg><span>SHA-256 terverifikasi</span></a>
+    <a class="foot-link" href="https://github.com/ropick/bgtube-releases/releases" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a>
+  </div>
+</article>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-icon">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+          </div>
+          <h3>Tidak ada aplikasi yang cocok</h3>
+          <p id="empty-desc">Coba kata kunci lain atau pilih kategori &ldquo;Semua&rdquo;.</p>
+          <button type="button" class="btn btn-primary" id="reset-filter-btn">Tampilkan Semua Aplikasi</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detail Lengkap Tiap Aplikasi (seperti halaman detail Play Store) -->
+    <div class="details-wrapper" id="detail-aplikasi">
+      <div class="container">
+        <div class="details-intro">
+          <h2 class="section-title">Detail &amp; Pratinjau Aplikasi</h2>
+          <p class="section-subtitle">Informasi lengkap, galeri tampilan layar, fitur, dan catatan rilis setiap aplikasi.</p>
+        </div>
+        <div id="app-details-list">
+          
+    <section class="app-detail" id="app-bcbrowser" data-app-id="bcbrowser" data-category="Browser" data-search="bc browser browser privat &amp; anti-jejak dengan vpn warp gratis browser browser privat ringan dengan vpn cloudflare warp gratis, dukungan config wireguard kustom, dan pembersihan otomatis riwayat, cookie, serta cache saat sesi ditutup. vpn gratis terintegrasi (cloudflare warp) — aktif sekali ketuk tanpa akun dan tanpa langganan. impor config wireguard (.conf) kustom, cek ip publik, lokasi server, dan sambung ulang untuk ip baru. privasi otomatis: cookie, cache, dan riwayat dibersihkan saat sesi ditutup. mode sesi baru untuk memulai sesi bersih tanpa jejak lama dalam satu ketukan. pencarian cepat bawaan duckduckgo dan pintasan situs populer di halaman beranda. ringan dan nyaman dipakai di hp android maupun stb / android tv. pemeriksaan update otomatis di dalam aplikasi dengan verifikasi sha-256 sebelum memasang. bc browser dirancang untuk kamu yang ingin menjelajah internet dengan cepat, privat, dan tanpa jejak — baik di hp android maupun di stb android tv. dilengkapi vpn gratis berbasis cloudflare warp yang bisa dinyalakan sekali ketuk, kamu bisa mengakses situs yang diblokir tanpa perlu berlangganan vpn tambahan. seluruh data sesi seperti riwayat penjelajahan, cookie, dan cache otomatis dibersihkan ketika sesi ditutup. kamu juga bisa memeriksa ip publik dan lokasi server secara langsung lewat menu info vpn, serta menambahkan konfigurasi wireguard (.conf) sendiri jika menginginkan server pribadi. com.ropick.bcbrowser tampilan beranda bc browser dengan tombol vpn aktif fitur info vpn ip publik dan dialog donasi qris bc browser qris donasi pembayaran bcbrowser v1.1.0 — tambahan menu donasi (qris) . - menu ⋮ → donasi (qris) (juga tersedia lewat tombol donasi di dialog tentang bc browser ) menampilkan kode qris untuk mendukung pengembangan bc browser. - bisa di-scan langsung memakai gopay, dana, ovo, shopeepay, linkaja, atau m-banking. - tombol bagikan qris mengirim gambar qris ke aplikasi lain, berguna bila kamu membuka bc browser dan e-wallet di hp yang sama (kirim ke aplikasi e-wallet atau simpan lalu unggah dari galeri). - tidak mengubah fitur privasi: donasi hanya menampilkan dan membagikan gambar qris, tanpa izin tambahan. fitur utama tetap lengkap: - mode privat penuh (cookie, cache, riwayat, dan data formulir dibersihkan tiap sesi berakhir). - vpn otomatis cloudflare warp atau wireguard kustom (impor .conf ) lewat info vpn &amp; ip → atur vpn . - info ip publik &amp; lokasi ip, reconnect warp untuk ip baru, blokir iklan/pelacak, https-only, pilihan mesin pencari (duckduckgo/google), dan user-agent chrome mobile. - cek update dan pemasangan update langsung dari dalam aplikasi dengan verifikasi sha-256. aset: bcbrowser.apk dan bcbrowser.apk.sha256 . update dari v1.0.1–v1.0.9 cukup dipasang menimpa tanpa uninstall (kunci tanda tangan sama, data tetap tersimpan). pengguna v1.0.0 masih perlu uninstall sekali karena rilis itu memakai kunci debug." style="--app-accent:#3B82F6" aria-labelledby="title-bcbrowser">
+      <div class="detail-hero">
+        <img class="detail-icon" src="assets/icons/bcbrowser.png" alt="Ikon BC Browser" width="112" height="112" loading="lazy" decoding="async">
+        <div class="detail-hero-main">
+          <div class="detail-title-row">
+            <h2 id="title-bcbrowser">BC Browser</h2>
+            <span class="official-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg>Rilis resmi Ropick</span>
+          </div>
+          <p class="detail-tagline">Browser privat &amp; anti-jejak dengan VPN WARP gratis</p>
+          <div class="detail-quick-meta">
+            <span><strong>Versi</strong> 1.1.0</span>
+            <span class="meta-sep">&bull;</span>
+            <span><strong>Ukuran</strong> 18,9 MB</span>
+            <span class="meta-sep">&bull;</span>
+            <span><strong>Android</strong> Android 7.0+</span>
+            <span class="meta-sep">&bull;</span>
+            <span><strong>Diperbarui</strong> 30 Des 2026</span>
+          </div>
+          <div class="detail-actions">
+            <a class="btn btn-download btn-lg" href="https://github.com/ropick/bcbrowser-releases/releases/download/v1.1.0/bcbrowser.apk" rel="noopener" title="Unduh bcbrowser.apk">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg><span>Download APK</span><span class="btn-size">18,9 MB</span>
+            </a>
+            <button type="button" class="btn btn-donate btn-lg" data-open-qris="1"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg><span>Donasi via QRIS</span></button>
+          </div>
+          <p class="file-caption">File: <code>bcbrowser.apk</code> &middot; Tag v1.1.0 &middot; Gratis tanpa biaya</p>
+        </div>
+      </div>
+      
+      <div class="gallery" data-gallery>
+        <div class="gallery-header">
+          <h3 class="block-title">Pratinjau Layar <span class="muted-text">(2 gambar &mdash; klik untuk memperbesar)</span></h3>
+          <div class="gallery-nav"><button type="button" class="icon-btn" data-gallery-prev aria-label="Pratinjau sebelumnya"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chevron-left"></use></svg></button><button type="button" class="icon-btn" data-gallery-next aria-label="Pratinjau berikutnya"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chevron-right"></use></svg></button></div>
+        </div>
+        <div class="gallery-track" data-gallery-track>
+          <button type="button" class="shot-item" data-lightbox-src="assets/screenshots/bcbrowser-1.png" data-lightbox-alt="Tampilan beranda BC Browser dengan tombol VPN aktif" data-lightbox-index="0" aria-label="Perbesar gambar Tampilan beranda BC Browser dengan tombol VPN aktif"><img src="assets/screenshots/bcbrowser-1.png" alt="Tampilan beranda BC Browser dengan tombol VPN aktif" loading="lazy" decoding="async" width="1280" height="720"></button><button type="button" class="shot-item" data-lightbox-src="assets/screenshots/bcbrowser-2.png" data-lightbox-alt="Fitur Info VPN IP publik dan dialog donasi QRIS BC Browser" data-lightbox-index="1" aria-label="Perbesar gambar Fitur Info VPN IP publik dan dialog donasi QRIS BC Browser"><img src="assets/screenshots/bcbrowser-2.png" alt="Fitur Info VPN IP publik dan dialog donasi QRIS BC Browser" loading="lazy" decoding="async" width="1280" height="720"></button>
+        </div>
+      </div>
+      <div class="detail-grid">
+        <div class="detail-main-col">
+          <section class="about-block" aria-label="Tentang BC Browser">
+            <h3 class="block-title">Tentang aplikasi ini</h3>
+            <div class="about-text"><p>BC Browser dirancang untuk kamu yang ingin menjelajah internet dengan cepat, privat, dan tanpa jejak — baik di HP Android maupun di STB Android TV. Dilengkapi VPN gratis berbasis Cloudflare WARP yang bisa dinyalakan sekali ketuk, kamu bisa mengakses situs yang diblokir tanpa perlu berlangganan VPN tambahan.</p>
+<p>Seluruh data sesi seperti riwayat penjelajahan, cookie, dan cache otomatis dibersihkan ketika sesi ditutup. Kamu juga bisa memeriksa IP publik dan lokasi server secara langsung lewat menu Info VPN, serta menambahkan konfigurasi WireGuard (.conf) sendiri jika menginginkan server pribadi.</p></div>
+            <ul class="feature-list"><li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>VPN gratis terintegrasi (Cloudflare WARP) — aktif sekali ketuk tanpa akun dan tanpa langganan.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Impor config WireGuard (.conf) kustom, cek IP publik, lokasi server, dan sambung ulang untuk IP baru.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Privasi otomatis: cookie, cache, dan riwayat dibersihkan saat sesi ditutup.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Mode Sesi Baru untuk memulai sesi bersih tanpa jejak lama dalam satu ketukan.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Pencarian cepat bawaan DuckDuckGo dan pintasan situs populer di halaman beranda.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Ringan dan nyaman dipakai di HP Android maupun STB / Android TV.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Pemeriksaan update otomatis di dalam aplikasi dengan verifikasi SHA-256 sebelum memasang.</span></li></ul>
+          </section>
+          <section class="whatsnew-block" aria-label="Catatan rilis BC Browser">
+            <div class="whatsnew-head">
+              <h3 class="block-title">Yang baru di versi 1.1.0</h3>
+              <span class="rn-date">30 Desember 2026</span>
+            </div>
+            <div class="release-notes"><p><strong>bcbrowser v1.1.0</strong> — tambahan menu <strong>Donasi (QRIS)</strong>.</p>
+<ul class="rn-list">
+<li>Menu <strong>⋮ → Donasi (QRIS)</strong> (juga tersedia lewat tombol <strong>Donasi</strong> di dialog <strong>Tentang BC Browser</strong>) menampilkan kode QRIS untuk mendukung pengembangan BC Browser.</li>
+<li>Bisa di-scan langsung memakai GoPay, DANA, OVO, ShopeePay, LinkAja, atau M-Banking.</li>
+<li>Tombol <strong>Bagikan QRIS</strong> mengirim gambar QRIS ke aplikasi lain, berguna bila kamu membuka BC Browser dan e-wallet di HP yang sama (kirim ke aplikasi e-wallet atau simpan lalu unggah dari galeri).</li>
+<li>Tidak mengubah fitur privasi: donasi hanya menampilkan dan membagikan gambar QRIS, tanpa izin tambahan.</li>
+</ul>
+<p>Fitur utama tetap lengkap:</p>
+<ul class="rn-list">
+<li>Mode privat penuh (cookie, cache, riwayat, dan data formulir dibersihkan tiap sesi berakhir).</li>
+<li>VPN otomatis <strong>Cloudflare WARP</strong> atau <strong>WireGuard kustom</strong> (impor <code>.conf</code>) lewat <strong>Info VPN &amp; IP → Atur VPN</strong>.</li>
+<li>Info IP publik &amp; lokasi IP, reconnect WARP untuk IP baru, blokir iklan/pelacak, HTTPS-only, pilihan mesin pencari (DuckDuckGo/Google), dan User-Agent Chrome mobile.</li>
+<li><strong>Cek update</strong> dan pemasangan update langsung dari dalam aplikasi dengan verifikasi SHA-256.</li>
+</ul>
+<p>Aset: <code>bcbrowser.apk</code> dan <code>bcbrowser.apk.sha256</code>.</p>
+<p>Update dari v1.0.1–v1.0.9 cukup dipasang menimpa tanpa uninstall (kunci tanda tangan sama, data tetap tersimpan). Pengguna v1.0.0 masih perlu uninstall sekali karena rilis itu memakai kunci debug.</p></div>
+            <a class="release-link" href="https://github.com/ropick/bcbrowser-releases/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">
+              Lihat rilis ini di GitHub<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+            </a>
+          </section>
+        </div>
+        <aside class="detail-side-col">
+          <div class="info-card">
+            <h3 class="block-title">Informasi aplikasi</h3>
+            <dl class="info-list">
+              <div class="info-row"><dt>Versi</dt><dd>1.1.0</dd></div>
+              <div class="info-row"><dt>Ukuran file</dt><dd title="18.890.890 byte">18,9 MB</dd></div>
+              <div class="info-row"><dt>Terakhir diperbarui</dt><dd>30 Desember 2026</dd></div>
+              <div class="info-row"><dt>Minimum Android</dt><dd>7.0 (API 24)</dd></div>
+              <div class="info-row"><dt>Nama paket</dt><dd><code class="pkg-code">com.ropick.bcbrowser</code></dd></div>
+              <div class="info-row"><dt>Kategori</dt><dd>Browser</dd></div>
+              <div class="info-row"><dt>Perangkat</dt><dd>HP Android &amp; STB Android TV</dd></div>
+              <div class="info-row"><dt>Harga</dt><dd>Gratis (Gratis / Open Donasi)</dd></div>
+            </dl>
+            <div class="sha-box">
+              <div class="sha-label"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg><span>Checksum SHA-256 (verifikasi file APK)</span></div>
+              <code class="sha-code">b370e8f5a7de01f988f4778244c2192c96e272e63cdeeed1ae73d07979db72b7</code>
+              <button type="button" class="btn btn-outline btn-sm" data-copy="b370e8f5a7de01f988f4778244c2192c96e272e63cdeeed1ae73d07979db72b7"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg><span>Salin SHA-256</span></button>
+            </div>
+            <a class="all-versions-link" href="https://github.com/ropick/bcbrowser-releases/releases" target="_blank" rel="noopener noreferrer">
+              Lihat semua versi di GitHub Releases<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+            </a>
+          </div>
+          <div class="update-note"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg><div><strong>Info pembaruan:</strong> Pengguna BC Browser v1.0.1 – v1.0.9 bisa memperbarui langsung dari menu aplikasi atau mengunduh APK ini tanpa uninstall (data tetap aman, kunci tanda tangan sama). Pengguna versi paling awal v1.0.0 (bertanda tangan debug lama) perlu mencopot aplikasi lama terlebih dahulu sebelum memasang versi ini.</div></div>
+          <div class="support-card">
+            <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg> Dukung Pengembang</h4>
+            <p>Semua aplikasi di BC Store gratis. Donasi kecil darimu membantu biaya server &amp; pengembangan rilis berikutnya.</p>
+            <div class="support-actions">
+              <button type="button" class="btn btn-donate" data-open-qris="1"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg><span>Donasi via QRIS</span></button>
+            </div>
+            <p class="support-hint">QRIS menerima GoPay, DANA, OVO, ShopeePay, dan M-Banking.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="app-detail" id="app-bcvpn" data-app-id="bcvpn" data-category="VPN" data-search="bc vpn vpn wireguard murni khusus stb, android tv, dan hp vpn aplikasi vpn wireguard murni (tanpa browser) yang melindungi seluruh trafik perangkat. dirancang khusus agar nyaman dipakai dengan remote stb/tv maupun layar sentuh hp. vpn murni untuk seluruh perangkat — melindungi semua aplikasi, bukan hanya satu browser. protokol wireguard yang cepat, ringan, dan hemat baterai. ramah remote tv / stb: tombol besar, fokus jelas dengan bingkai kuning, dan mendukung mode leanback android tv. server bawaan siap pakai + dukungan impor dan pengelolaan config wireguard (.conf) sendiri. tampilkan ip publik, lokasi server, dan info endpoint secara real-time dengan tombol refresh. opsi sambung otomatis saat aplikasi dibuka dan sambung ulang cepat. mendukung arsitektur arm64-v8a, armeabi-v7a (32-bit), x86, dan x86_64. cek update otomatis (tiap 12 jam) maupun manual di pengaturan, lengkap dengan verifikasi sha-256. donasi mudah langsung dari aplikasi lewat qris. bc vpn adalah aplikasi vpn murni untuk android tv, stb, dan hp android. berbeda dengan browser ber-vpn yang hanya melindungi lalu lintas di dalam browser, bc vpn mengarahkan seluruh trafik internet perangkat melewati terowongan wireguard yang cepat dan aman. antarmukanya dibuat sederhana dengan tombol besar dan sorotan fokus berbingkai kuning sehingga mudah dioperasikan hanya dengan tombol arah remote stb. cukup tekan hubungkan untuk tersambung ke server bawaan, atau impor file .conf wireguard milikmu sendiri lewat menu pengaturan. com.ropick.bcvpn layar utama bc vpn terhubung dan menu pengaturan vpn dialog donasi qris bc vpn dan pembaruan otomatis terverifikasi sha-256 qris donasi pembayaran bc vpn v1.0.0 rilis pertama bc vpn — aplikasi vpn wireguard murni (tanpa browser) untuk hp android, android tv, dan stb . - mengarahkan seluruh trafik semua aplikasi di perangkat melewati vpn (vpn level sistem lewat vpnservice / wireguard). - server utama sudah terpasang bawaan (config .conf sudah tertanam di dalam apk) — cukup tekan hubungkan vpn . - bisa juga impor file .conf kustom lewat menu pengaturan vpn , atau kembali ke server bawaan kapan saja. - ramah stb / android tv : ui gelap, tombol besar dengan sorot fokus kuning terang untuk remote, support launcher leanback/tv, bisa berjalan di background meskipun tampilan aplikasi ditutup. - menampilkan ip publik, lokasi negara, dan endpoint server secara langsung. - donasi qris : menu khusus donasi dengan gambar qris yang bisa di-scan maupun dibagikan (untuk pengguna satu hp). - update aplikasi tanpa uninstall : semua rilis ditandatangani dengan keystore rilis yang sama, dilengkapi cek update aplikasi di dalam aplikasi (unduh otomatis + verifikasi sha-256 + timpa versi lama). minimum android: android 7.0 (api 24) ke atas." style="--app-accent:#10B981" aria-labelledby="title-bcvpn">
+      <div class="detail-hero">
+        <img class="detail-icon" src="assets/icons/bcvpn.png" alt="Ikon BC VPN" width="112" height="112" loading="lazy" decoding="async">
+        <div class="detail-hero-main">
+          <div class="detail-title-row">
+            <h2 id="title-bcvpn">BC VPN</h2>
+            <span class="official-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg>Rilis resmi Ropick</span>
+          </div>
+          <p class="detail-tagline">VPN WireGuard murni khusus STB, Android TV, dan HP</p>
+          <div class="detail-quick-meta">
+            <span><strong>Versi</strong> 1.0.0</span>
+            <span class="meta-sep">&bull;</span>
+            <span><strong>Ukuran</strong> 18,9 MB</span>
+            <span class="meta-sep">&bull;</span>
+            <span><strong>Android</strong> Android 7.0+</span>
+            <span class="meta-sep">&bull;</span>
+            <span><strong>Diperbarui</strong> 30 Des 2026</span>
+          </div>
+          <div class="detail-actions">
+            <a class="btn btn-download btn-lg" href="https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.0/bcvpn.apk" rel="noopener" title="Unduh bcvpn.apk">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg><span>Download APK</span><span class="btn-size">18,9 MB</span>
+            </a>
+            <button type="button" class="btn btn-donate btn-lg" data-open-qris="1"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg><span>Donasi via QRIS</span></button>
+          </div>
+          <p class="file-caption">File: <code>bcvpn.apk</code> &middot; Tag v1.0.0 &middot; Gratis tanpa biaya</p>
+        </div>
+      </div>
+      
+      <div class="gallery" data-gallery>
+        <div class="gallery-header">
+          <h3 class="block-title">Pratinjau Layar <span class="muted-text">(2 gambar &mdash; klik untuk memperbesar)</span></h3>
+          <div class="gallery-nav"><button type="button" class="icon-btn" data-gallery-prev aria-label="Pratinjau sebelumnya"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chevron-left"></use></svg></button><button type="button" class="icon-btn" data-gallery-next aria-label="Pratinjau berikutnya"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chevron-right"></use></svg></button></div>
+        </div>
+        <div class="gallery-track" data-gallery-track>
+          <button type="button" class="shot-item" data-lightbox-src="assets/screenshots/bcvpn-1.png" data-lightbox-alt="Layar utama BC VPN terhubung dan menu Pengaturan VPN" data-lightbox-index="0" aria-label="Perbesar gambar Layar utama BC VPN terhubung dan menu Pengaturan VPN"><img src="assets/screenshots/bcvpn-1.png" alt="Layar utama BC VPN terhubung dan menu Pengaturan VPN" loading="lazy" decoding="async" width="1280" height="720"></button><button type="button" class="shot-item" data-lightbox-src="assets/screenshots/bcvpn-2.png" data-lightbox-alt="Dialog donasi QRIS BC VPN dan pembaruan otomatis terverifikasi SHA-256" data-lightbox-index="1" aria-label="Perbesar gambar Dialog donasi QRIS BC VPN dan pembaruan otomatis terverifikasi SHA-256"><img src="assets/screenshots/bcvpn-2.png" alt="Dialog donasi QRIS BC VPN dan pembaruan otomatis terverifikasi SHA-256" loading="lazy" decoding="async" width="1280" height="720"></button>
+        </div>
+      </div>
+      <div class="detail-grid">
+        <div class="detail-main-col">
+          <section class="about-block" aria-label="Tentang BC VPN">
+            <h3 class="block-title">Tentang aplikasi ini</h3>
+            <div class="about-text"><p>BC VPN adalah aplikasi VPN murni untuk Android TV, STB, dan HP Android. Berbeda dengan browser ber-VPN yang hanya melindungi lalu lintas di dalam browser, BC VPN mengarahkan seluruh trafik internet perangkat melewati terowongan WireGuard yang cepat dan aman.</p>
+<p>Antarmukanya dibuat sederhana dengan tombol besar dan sorotan fokus berbingkai kuning sehingga mudah dioperasikan hanya dengan tombol arah remote STB. Cukup tekan HUBUNGKAN untuk tersambung ke server bawaan, atau impor file .conf WireGuard milikmu sendiri lewat menu Pengaturan.</p></div>
+            <ul class="feature-list"><li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>VPN murni untuk seluruh perangkat — melindungi semua aplikasi, bukan hanya satu browser.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Protokol WireGuard yang cepat, ringan, dan hemat baterai.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Ramah remote TV / STB: tombol besar, fokus jelas dengan bingkai kuning, dan mendukung mode Leanback Android TV.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Server bawaan siap pakai + dukungan impor dan pengelolaan config WireGuard (.conf) sendiri.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Tampilkan IP publik, lokasi server, dan info endpoint secara real-time dengan tombol refresh.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Opsi sambung otomatis saat aplikasi dibuka dan sambung ulang cepat.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Mendukung arsitektur arm64-v8a, armeabi-v7a (32-bit), x86, dan x86_64.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Cek update otomatis (tiap 12 jam) maupun manual di Pengaturan, lengkap dengan verifikasi SHA-256.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Donasi mudah langsung dari aplikasi lewat QRIS.</span></li></ul>
+          </section>
+          <section class="whatsnew-block" aria-label="Catatan rilis BC VPN">
+            <div class="whatsnew-head">
+              <h3 class="block-title">Yang baru di versi 1.0.0</h3>
+              <span class="rn-date">30 Desember 2026</span>
+            </div>
+            <div class="release-notes"><h4 class="rn-heading">BC VPN v1.0.0</h4>
+<p>Rilis pertama <strong>BC VPN</strong> — aplikasi VPN WireGuard murni (tanpa browser) untuk <strong>HP Android, Android TV, dan STB</strong>.</p>
+<ul class="rn-list">
+<li>Mengarahkan <strong>seluruh trafik semua aplikasi</strong> di perangkat melewati VPN (VPN level sistem lewat <code>VpnService</code> / WireGuard).</li>
+<li><strong>Server Utama sudah terpasang bawaan</strong> (config <code>.conf</code> sudah tertanam di dalam APK) — cukup tekan <strong>HUBUNGKAN VPN</strong>.</li>
+<li>Bisa juga <strong>impor file <code>.conf</code> kustom</strong> lewat menu <strong>Pengaturan VPN</strong>, atau kembali ke server bawaan kapan saja.</li>
+<li><strong>Ramah STB / Android TV</strong>: UI gelap, tombol besar dengan sorot fokus kuning terang untuk remote, support launcher Leanback/TV, bisa berjalan di background meskipun tampilan aplikasi ditutup.</li>
+<li>Menampilkan <strong>IP publik, lokasi negara, dan endpoint server</strong> secara langsung.</li>
+<li><strong>Donasi QRIS</strong>: menu khusus donasi dengan gambar QRIS yang bisa di-scan maupun dibagikan (untuk pengguna satu HP).</li>
+<li><strong>Update aplikasi tanpa uninstall</strong>: semua rilis ditandatangani dengan keystore rilis yang sama, dilengkapi <strong>Cek Update Aplikasi</strong> di dalam aplikasi (unduh otomatis + verifikasi SHA-256 + timpa versi lama).</li>
+</ul>
+<p>Minimum Android: <strong>Android 7.0 (API 24)</strong> ke atas.</p></div>
+            <a class="release-link" href="https://github.com/ropick/bc-vpn-releases/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">
+              Lihat rilis ini di GitHub<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+            </a>
+          </section>
+        </div>
+        <aside class="detail-side-col">
+          <div class="info-card">
+            <h3 class="block-title">Informasi aplikasi</h3>
+            <dl class="info-list">
+              <div class="info-row"><dt>Versi</dt><dd>1.0.0</dd></div>
+              <div class="info-row"><dt>Ukuran file</dt><dd title="18.863.044 byte">18,9 MB</dd></div>
+              <div class="info-row"><dt>Terakhir diperbarui</dt><dd>30 Desember 2026</dd></div>
+              <div class="info-row"><dt>Minimum Android</dt><dd>7.0 (API 24)</dd></div>
+              <div class="info-row"><dt>Nama paket</dt><dd><code class="pkg-code">com.ropick.bcvpn</code></dd></div>
+              <div class="info-row"><dt>Kategori</dt><dd>VPN</dd></div>
+              <div class="info-row"><dt>Perangkat</dt><dd>STB / Android TV &amp; HP Android</dd></div>
+              <div class="info-row"><dt>Harga</dt><dd>Gratis (Gratis / Open Donasi)</dd></div>
+            </dl>
+            <div class="sha-box">
+              <div class="sha-label"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg><span>Checksum SHA-256 (verifikasi file APK)</span></div>
+              <code class="sha-code">f234c1bd1e36dc80a26210f4638f7e97a52d238e6a4e9ee1892bafe08e80f5e1</code>
+              <button type="button" class="btn btn-outline btn-sm" data-copy="f234c1bd1e36dc80a26210f4638f7e97a52d238e6a4e9ee1892bafe08e80f5e1"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg><span>Salin SHA-256</span></button>
+            </div>
+            <a class="all-versions-link" href="https://github.com/ropick/bc-vpn-releases/releases" target="_blank" rel="noopener noreferrer">
+              Lihat semua versi di GitHub Releases<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+            </a>
+          </div>
+          <div class="update-note"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg><div><strong>Info pembaruan:</strong> Update dari versi lama dapat dipasang langsung menimpa aplikasi sebelumnya tanpa uninstall dan tanpa kehilangan pengaturan server.</div></div>
+          <div class="support-card">
+            <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg> Dukung Pengembang</h4>
+            <p>Semua aplikasi di BC Store gratis. Donasi kecil darimu membantu biaya server &amp; pengembangan rilis berikutnya.</p>
+            <div class="support-actions">
+              <button type="button" class="btn btn-donate" data-open-qris="1"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg><span>Donasi via QRIS</span></button>
+            </div>
+            <p class="support-hint">QRIS menerima GoPay, DANA, OVO, ShopeePay, dan M-Banking.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="app-detail" id="app-bgtube" data-app-id="bgtube" data-category="Video" data-search="bgtube nonton video tanpa iklan, layar penuh &amp; putar di latar belakang video pemutar video youtube tanpa iklan untuk hp dan tv. nikmati layar penuh otomatis di stb, putar musik di latar belakang dengan layar mati, serta mode audio saja hemat kuota. nonton video tanpa iklan: bebas iklan pre-roll, mid-roll, dan banner pengganggu. putar di latar belakang di hp: video/musik tetap berjalan saat layar mati atau berpindah aplikasi. notifikasi pemutar kustom berbahasa indonesia lengkap dengan tombol jeda, mundur, dan maju. mode audio saja untuk menghemat kuota internet tanpa menghentikan posisi pemutaran. layar penuh otomatis di stb / android tv dengan navigasi remote yang responsif. mode lanjutkan menonton: posisi terakhir tersimpan otomatis dan dilanjutkan saat dibuka kembali. mode audio/video tetap tersambung: mengambil ulang tautan stream otomatis dan melanjutkan dari posisi terakhir saat internet kembali. timer tidur, pengulangan (loop), pilihan resolusi, subtitle, kecepatan putar, antrean video, dan geser ke atas untuk saran video. video pendek tampil langsung di feed dengan pemutar standar (tanpa tab terpisah). tempel tautan video, bagikan dari aplikasi lain ke bgtube, atau buka tautan video langsung dengan bgtube. cek update otomatis tiap 12 jam dan pemeriksaan manual di pengaturan. bgtube adalah pemutar video tanpa iklan yang menghadirkan pengalaman menonton bersih tanpa jeda iklan pre-roll maupun mid-roll. dibangun dengan newpipe extractor dan media3 (exoplayer), bgtube menampilkan beranda, trending, kategori, pencarian dengan saran otomatis, halaman channel, playlist, hingga komentar. di stb / android tv, pemutar terbuka langsung dalam mode layar penuh yang nyaman dikendalikan dengan remote. di hp, video terus berjalan di latar belakang saat layar dimatikan atau saat kamu membuka aplikasi lain — lengkap dengan notifikasi kontrol berbahasa indonesia, mode audio saja, timer tidur, dan fitur lanjutkan menonton dari posisi terakhir. com.bgtube.app beranda bgtube dengan kategori video tanpa iklan pemutar video bgtube dengan kontrol bahasa indonesia dan mode audio saja banner resmi aplikasi tv bgtube sociabuzz donasi yang baru di 1.4.8 perbaikan akar masalah bahasa notifikasi saat pemutaran latar belakang. penyebab notifikasi pemutaran sebelumnya memakai mediasession + mediastyle . dengan komponen itu, android mengganti notifikasi buatan aplikasi dengan panel media bawaan sistem. label panel tersebut diambil dari bahasa sistem hp, bukan dari aplikasi, sehingga teksnya berubah menjadi inggris/terjemahan walaupun resource aplikasi sudah indonesia. perbaikan - mediasession dan mediastyle dihapus dari jalur pemutaran ponsel. - notifikasi sekarang digambar sepenuhnya oleh bgtube dengan teks indonesia: judul, status, serta tombol mundur 10 detik , jeda/putar , dan maju 10 detik . - tidak ada lagi panel media sistem yang bisa mengganti bahasa notifikasi. - dialog pilihan bahasa (terima/tolak) dihapus karena tidak diperlukan lagi. - pemutaran latar belakang, jeda otomatis saat layar bgtube lain dibuka, dan perilaku android tv/stb tetap sama. catatan - notifikasi tetap tampil di layar kunci dengan tombol kontrol dari bgtube. panel media khusus sistem dan tombol bluetooth/headset tidak dipakai lagi. - apk ditandatangani dengan kunci yang sama seperti versi sebelumnya, sehingga dapat memperbarui instalasi lama tanpa menghapus data. unduhan - apk: bgtube-v1.4.8.apk - checksum: bgtube-v1.4.8.apk.sha256 - sha-256: c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc --- unduhan publik: https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8" style="--app-accent:#EF4444" aria-labelledby="title-bgtube">
+      <div class="detail-hero">
+        <img class="detail-icon" src="assets/icons/bgtube.png" alt="Ikon BGTube" width="112" height="112" loading="lazy" decoding="async">
+        <div class="detail-hero-main">
+          <div class="detail-title-row">
+            <h2 id="title-bgtube">BGTube</h2>
+            <span class="official-badge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg>Rilis resmi Ropick</span>
+          </div>
+          <p class="detail-tagline">Nonton video tanpa iklan, layar penuh &amp; putar di latar belakang</p>
+          <div class="detail-quick-meta">
+            <span><strong>Versi</strong> 1.4.8</span>
+            <span class="meta-sep">&bull;</span>
+            <span><strong>Ukuran</strong> 11,6 MB</span>
+            <span class="meta-sep">&bull;</span>
+            <span><strong>Android</strong> Android 7.0+</span>
+            <span class="meta-sep">&bull;</span>
+            <span><strong>Diperbarui</strong> 14 Des 2026</span>
+          </div>
+          <div class="detail-actions">
+            <a class="btn btn-download btn-lg" href="https://github.com/ropick/bgtube-releases/releases/download/v1.4.8/bgtube-v1.4.8.apk" rel="noopener" title="Unduh bgtube-v1.4.8.apk">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg><span>Download APK</span><span class="btn-size">11,6 MB</span>
+            </a>
+            <a class="btn btn-donate btn-lg" href="https://sociabuzz.com/rofiqrpk" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg><span>Donasi via Sociabuzz</span><svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a><button type="button" class="btn btn-outline btn-lg" data-open-qris="1"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-qr"></use></svg><span>Donasi via QRIS</span></button>
+          </div>
+          <p class="file-caption">File: <code>bgtube-v1.4.8.apk</code> &middot; Tag v1.4.8 &middot; Gratis tanpa biaya</p>
+        </div>
+      </div>
+      
+      <div class="gallery" data-gallery>
+        <div class="gallery-header">
+          <h3 class="block-title">Pratinjau Layar <span class="muted-text">(3 gambar &mdash; klik untuk memperbesar)</span></h3>
+          <div class="gallery-nav"><button type="button" class="icon-btn" data-gallery-prev aria-label="Pratinjau sebelumnya"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chevron-left"></use></svg></button><button type="button" class="icon-btn" data-gallery-next aria-label="Pratinjau berikutnya"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chevron-right"></use></svg></button></div>
+        </div>
+        <div class="gallery-track" data-gallery-track>
+          <button type="button" class="shot-item" data-lightbox-src="assets/screenshots/bgtube-1.png" data-lightbox-alt="Beranda BGTube dengan kategori video tanpa iklan" data-lightbox-index="0" aria-label="Perbesar gambar Beranda BGTube dengan kategori video tanpa iklan"><img src="assets/screenshots/bgtube-1.png" alt="Beranda BGTube dengan kategori video tanpa iklan" loading="lazy" decoding="async" width="1280" height="720"></button><button type="button" class="shot-item" data-lightbox-src="assets/screenshots/bgtube-2.png" data-lightbox-alt="Pemutar video BGTube dengan kontrol bahasa Indonesia dan mode audio saja" data-lightbox-index="1" aria-label="Perbesar gambar Pemutar video BGTube dengan kontrol bahasa Indonesia dan mode audio saja"><img src="assets/screenshots/bgtube-2.png" alt="Pemutar video BGTube dengan kontrol bahasa Indonesia dan mode audio saja" loading="lazy" decoding="async" width="1280" height="720"></button><button type="button" class="shot-item" data-lightbox-src="assets/screenshots/bgtube-banner.png" data-lightbox-alt="Banner resmi aplikasi TV BGTube" data-lightbox-index="2" aria-label="Perbesar gambar Banner resmi aplikasi TV BGTube"><img src="assets/screenshots/bgtube-banner.png" alt="Banner resmi aplikasi TV BGTube" loading="lazy" decoding="async" width="1280" height="720"></button>
+        </div>
+      </div>
+      <div class="detail-grid">
+        <div class="detail-main-col">
+          <section class="about-block" aria-label="Tentang BGTube">
+            <h3 class="block-title">Tentang aplikasi ini</h3>
+            <div class="about-text"><p>BGTube adalah pemutar video tanpa iklan yang menghadirkan pengalaman menonton bersih tanpa jeda iklan pre-roll maupun mid-roll. Dibangun dengan NewPipe Extractor dan Media3 (ExoPlayer), BGTube menampilkan beranda, trending, kategori, pencarian dengan saran otomatis, halaman channel, playlist, hingga komentar.</p>
+<p>Di STB / Android TV, pemutar terbuka langsung dalam mode layar penuh yang nyaman dikendalikan dengan remote. Di HP, video terus berjalan di latar belakang saat layar dimatikan atau saat kamu membuka aplikasi lain — lengkap dengan notifikasi kontrol berbahasa Indonesia, mode Audio saja, timer tidur, dan fitur lanjutkan menonton dari posisi terakhir.</p></div>
+            <ul class="feature-list"><li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Nonton video tanpa iklan: bebas iklan pre-roll, mid-roll, dan banner pengganggu.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Putar di latar belakang di HP: video/musik tetap berjalan saat layar mati atau berpindah aplikasi.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Notifikasi pemutar kustom berbahasa Indonesia lengkap dengan tombol jeda, mundur, dan maju.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Mode Audio saja untuk menghemat kuota internet tanpa menghentikan posisi pemutaran.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Layar penuh otomatis di STB / Android TV dengan navigasi remote yang responsif.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Mode lanjutkan menonton: posisi terakhir tersimpan otomatis dan dilanjutkan saat dibuka kembali.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Mode Audio/video tetap tersambung: mengambil ulang tautan stream otomatis dan melanjutkan dari posisi terakhir saat internet kembali.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Timer tidur, pengulangan (loop), pilihan resolusi, subtitle, kecepatan putar, antrean video, dan geser ke atas untuk saran video.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Video pendek tampil langsung di feed dengan pemutar standar (tanpa tab terpisah).</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Tempel tautan video, bagikan dari aplikasi lain ke BGTube, atau buka tautan video langsung dengan BGTube.</span></li>
+<li><svg class="icon feat-icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Cek update otomatis tiap 12 jam dan pemeriksaan manual di Pengaturan.</span></li></ul>
+          </section>
+          <section class="whatsnew-block" aria-label="Catatan rilis BGTube">
+            <div class="whatsnew-head">
+              <h3 class="block-title">Yang baru di versi 1.4.8</h3>
+              <span class="rn-date">14 Desember 2026</span>
+            </div>
+            <div class="release-notes"><h4 class="rn-heading">Yang baru di 1.4.8</h4>
+<p>Perbaikan akar masalah bahasa notifikasi saat pemutaran latar belakang.</p>
+<h4 class="rn-heading">Penyebab</h4>
+<p>Notifikasi pemutaran sebelumnya memakai <code>MediaSession</code> + <code>MediaStyle</code>. Dengan komponen itu, Android <strong>mengganti</strong> notifikasi buatan aplikasi dengan panel media bawaan sistem. Label panel tersebut diambil dari bahasa sistem HP, bukan dari aplikasi, sehingga teksnya berubah menjadi Inggris/terjemahan walaupun resource aplikasi sudah Indonesia.</p>
+<h4 class="rn-heading">Perbaikan</h4>
+<ul class="rn-list">
+<li><code>MediaSession</code> dan <code>MediaStyle</code> dihapus dari jalur pemutaran ponsel.</li>
+<li>Notifikasi sekarang <strong>digambar sepenuhnya oleh BGTube</strong> dengan teks Indonesia:</li>
+</ul>
+<p>judul, status, serta tombol <strong>Mundur 10 detik</strong>, <strong>Jeda/Putar</strong>, dan <strong>Maju 10 detik</strong>.</p>
+<ul class="rn-list">
+<li>Tidak ada lagi panel media sistem yang bisa mengganti bahasa notifikasi.</li>
+<li>Dialog pilihan bahasa (Terima/Tolak) dihapus karena tidak diperlukan lagi.</li>
+<li>Pemutaran latar belakang, jeda otomatis saat layar BGTube lain dibuka, dan</li>
+</ul>
+<p>perilaku Android TV/STB tetap sama.</p>
+<h4 class="rn-heading">Catatan</h4>
+<ul class="rn-list">
+<li>Notifikasi tetap tampil di layar kunci dengan tombol kontrol dari BGTube.</li>
+</ul>
+<p>Panel media khusus sistem dan tombol Bluetooth/headset tidak dipakai lagi.</p>
+<ul class="rn-list">
+<li>APK ditandatangani dengan kunci yang sama seperti versi sebelumnya, sehingga</li>
+</ul>
+<p>dapat memperbarui instalasi lama tanpa menghapus data.</p>
+<h4 class="rn-heading">Unduhan</h4>
+<ul class="rn-list">
+<li>APK: <code>bgtube-v1.4.8.apk</code></li>
+<li>Checksum: <code>bgtube-v1.4.8.apk.sha256</code></li>
+<li>SHA-256: <code>c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc</code></li>
+</ul>
+<p>---</p>
+<p><strong>Unduhan publik:</strong> <a href="https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8" target="_blank" rel="noopener noreferrer">https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8</a></p></div>
+            <a class="release-link" href="https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8" target="_blank" rel="noopener noreferrer">
+              Lihat rilis ini di GitHub<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+            </a>
+          </section>
+        </div>
+        <aside class="detail-side-col">
+          <div class="info-card">
+            <h3 class="block-title">Informasi aplikasi</h3>
+            <dl class="info-list">
+              <div class="info-row"><dt>Versi</dt><dd>1.4.8</dd></div>
+              <div class="info-row"><dt>Ukuran file</dt><dd title="11.582.986 byte">11,6 MB</dd></div>
+              <div class="info-row"><dt>Terakhir diperbarui</dt><dd>14 Desember 2026</dd></div>
+              <div class="info-row"><dt>Minimum Android</dt><dd>7.0 (API 24)</dd></div>
+              <div class="info-row"><dt>Nama paket</dt><dd><code class="pkg-code">com.bgtube.app</code></dd></div>
+              <div class="info-row"><dt>Kategori</dt><dd>Video</dd></div>
+              <div class="info-row"><dt>Perangkat</dt><dd>HP Android &amp; Android TV / STB</dd></div>
+              <div class="info-row"><dt>Harga</dt><dd>Gratis (Gratis / Open Donasi)</dd></div>
+            </dl>
+            <div class="sha-box">
+              <div class="sha-label"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg><span>Checksum SHA-256 (verifikasi file APK)</span></div>
+              <code class="sha-code">c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc</code>
+              <button type="button" class="btn btn-outline btn-sm" data-copy="c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg><span>Salin SHA-256</span></button>
+            </div>
+            <a class="all-versions-link" href="https://github.com/ropick/bgtube-releases/releases" target="_blank" rel="noopener noreferrer">
+              Lihat semua versi di GitHub Releases<svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+            </a>
+          </div>
+          <div class="update-note"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg><div><strong>Info pembaruan:</strong> APK ditandatangani dengan kunci yang sama pada setiap rilis. Kamu dapat memasang versi baru ini langsung di atas versi lama tanpa menghapus aplikasi dan tanpa kehilangan data tontonan.</div></div>
+          <div class="support-card">
+            <h4><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg> Dukung Pengembang</h4>
+            <p>Semua aplikasi di BC Store gratis. Donasi kecil darimu membantu biaya server &amp; pengembangan rilis berikutnya.</p>
+            <div class="support-actions">
+              <a class="btn btn-donate" href="https://sociabuzz.com/rofiqrpk" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg><span>Donasi via Sociabuzz</span><svg class="icon icon-xs" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg></a><button type="button" class="btn btn-outline" data-open-qris="1"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-qr"></use></svg><span>Donasi via QRIS</span></button>
+            </div>
+            <p class="support-hint">QRIS menerima GoPay, DANA, OVO, ShopeePay, dan M-Banking.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panduan Memasang & Update -->
+    <section class="guide-section" id="panduan" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="section-eyebrow">MUDAH &amp; CEPAT</span>
+          <h2 id="guide-title" class="section-title">Cara Memasang &amp; Update Aplikasi</h2>
+          <p class="section-subtitle">Cukup 3 langkah sederhana — bisa dipasang di HP Android maupun STB / Android TV.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Klik Download APK</h3>
+            <p>Pilih aplikasi di atas, lalu tekan tombol biru <strong>Download APK</strong>. File <code>.apk</code> asli akan diunduh langsung dari GitHub Releases resmi.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Buka &amp; Izinkan Instalasi</h3>
+            <p>Ketuk file APK yang sudah terunduh. Jika muncul peringatan, aktifkan izin <strong>Instal aplikasi tidak dikenal / Sumber tidak dikenal</strong> untuk browser atau pengelola file Anda.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Tekan Instal &amp; Buka</h3>
+            <p>Tunggu proses pemasangan selesai, lalu tekan <strong>Buka</strong>. Aplikasi siap dipakai — dan versi berikutnya bisa di-update tanpa uninstall.</p>
+          </div>
+        </div>
+
+        <div class="device-guides">
+          <div class="device-card">
+            <div class="device-card-head">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+              <h3>Di HP Android</h3>
+            </div>
+            <ol class="device-steps">
+              <li>Klik tombol <strong>Download APK</strong> pada kartu aplikasi. Tunggu hingga unduhan 100% selesai.</li>
+              <li>Buka menu notifikasi lalu ketuk file APK yang baru diunduh (atau buka aplikasi <em>File Saya / Files</em> &rarr; folder <em>Download</em>).</li>
+              <li>Jika diminta &ldquo;Dilarang memasang aplikasi tidak dikenal&rdquo;, ketuk <strong>Pengaturan</strong> lalu aktifkan <strong>Izinkan dari sumber ini</strong>, kembali, lalu tekan <strong>Instal</strong>.</li>
+              <li>Selesai! Untuk keamanan, Anda boleh mematikan kembali izin sumber tidak dikenal setelah aplikasi terpasang.</li>
+            </ol>
+          </div>
+
+          <div class="device-card">
+            <div class="device-card-head">
+              <svg class="icon" aria-hidden="true"><use href="#i-tv"></use></svg>
+              <h3>Di STB / Android TV (Remote &amp; USB)</h3>
+            </div>
+            <ol class="device-steps">
+              <li><strong>Cara 1 (Unduh langsung di STB):</strong> Buka browser di STB (mis. TV Bro / Puffin TV / browser bawaan), buka alamat <strong>ropick.github.io</strong>, lalu klik <strong>Download APK</strong>. Buka file dari aplikasi File Manager STB.</li>
+              <li><strong>Cara 2 (Lewat Flashdisk):</strong> Unduh APK di HP/komputer dari website ini, salin file <code>.apk</code> ke flashdisk, colokkan ke port USB STB/TV, lalu buka lewat aplikasi File Manager di STB.</li>
+              <li>Aktifkan <strong>Sumber tidak dikenal</strong> untuk aplikasi File Manager tersebut di Pengaturan Android TV bila diminta, lalu pilih <strong>Instal</strong>.</li>
+              <li>Aplikasi akan muncul di daftar aplikasi (App Drawer / bagian Apps) perangkat Anda.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="update-info-banner">
+          <div class="update-info-item">
+            <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+            <div>
+              <strong>Update Otomatis di Dalam Aplikasi</strong>
+              <p>BC Browser, BC VPN, dan BGTube memeriksa versi baru secara otomatis saat dibuka (setiap 12 jam) dan menampilkan dialog &ldquo;Versi baru tersedia&rdquo;. Aplikasi mengunduh APK resmi, memverifikasi SHA-256, lalu memasangnya menimpa versi lama tanpa menghapus data.</p>
+            </div>
+          </div>
+          <div class="update-info-item">
+            <svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg>
+            <div>
+              <strong>Verifikasi Keaslian File SHA-256</strong>
+              <p>Setiap aplikasi menampilkan kode <code>SHA-256</code> resmi pada tabel informasinya. Pengguna mahir dapat mencocokkan hash file APK yang diunduh dengan kode tersebut untuk memastikan file tidak berubah. Selalu unduh hanya dari website resmi <strong>ropick.github.io</strong>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Donasi -->
+    <section class="donate-section" id="donasi" aria-labelledby="donate-title">
+      <div class="container">
+        <div class="donate-card">
+          <div class="donate-qr-side">
+            <button type="button" class="qris-thumb-btn" data-open-qris="1" aria-label="Perbesar kode QRIS donasi">
+              <img src="assets/images/qris-donasi.png" alt="Kode QRIS Donasi Ropick" loading="lazy" width="260" height="340">
+            </button>
+            <span class="qris-caption">Klik gambar untuk memperbesar</span>
+          </div>
+          <div class="donate-text-side">
+            <span class="section-eyebrow">DUKUNG PENGEMBANG INDIE</span>
+            <h2 id="donate-title" class="section-title">Aplikasinya Gratis.<br>Kalau Berkenan, Traktir Kopi lewat QRIS.</h2>
+            <p class="donate-lead">
+              Semua aplikasi di <strong>BC Store</strong> dikembangkan secara mandiri oleh <strong>Ropick</strong> dan dibagikan gratis tanpa iklan di website ini.
+              Dukungan Anda lewat QRIS atau Sociabuzz sangat berarti untuk menjaga biaya server, riset fitur baru, dan rilis pembaruan berikutnya.
+            </p>
+            <div class="wallet-tags" aria-label="Metode pembayaran QRIS">
+              <span>GoPay</span><span>DANA</span><span>OVO</span><span>ShopeePay</span><span>LinkAja</span><span>Semua M-Banking</span>
+            </div>
+            <div class="donate-actions">
+              <button type="button" class="btn btn-donate btn-lg" data-open-qris="1">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg><span>Buka QRIS Besar</span>
+              </button>
+              <a class="btn btn-outline" href="assets/images/qris-donasi.png" download="QRIS-Donasi-BC-Store.png">
+                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg><span>Unduh Gambar QRIS</span>
+              </a>
+              <a class="btn btn-outline" href="https://sociabuzz.com/rofiqrpk" target="_blank" rel="noopener noreferrer">
+                <span>Sociabuzz</span><svg class="icon icon-xs" aria-hidden="true"><use href="#i-external"></use></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <img src="assets/brand/bc-store-logo.png" alt="Logo BC Store" width="36" height="36" loading="lazy">
+          <div>
+            <strong>BC Store</strong>
+            <span>Katalog aplikasi resmi Ropick</span>
+          </div>
+        </div>
+        <p class="footer-note">
+          Seluruh file APK disajikan langsung dari GitHub Releases resmi milik
+          <a href="https://github.com/ropick" target="_blank" rel="noopener noreferrer">github.com/ropick</a>.
+          Katalog ini tidak membagikan source code aplikasi — hanya paket APK siap pasang dan metadata rilis publik.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigasi</h4>
+        <a href="#katalog">Katalog Aplikasi</a>
+        <a href="#panduan">Panduan Instalasi</a>
+        <a href="#donasi">Donasi Pengembang</a>
+        <a href="https://github.com/ropick" target="_blank" rel="noopener noreferrer">GitHub Ropick</a>
+      </div>
+      <div class="footer-meta">
+        <h4>Status Katalog</h4>
+        <p>Sinkronisasi otomatis dengan GitHub Releases setiap 6 jam via GitHub Actions.</p>
+        <p class="sync-time">Terakhir diperbarui:<br><strong>30 Desember 2026, 22.56 WIB</strong></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 Ropick &middot; BC Store. Dibuat untuk pengguna Android &amp; STB Indonesia.</span>
+        <a href="#atas" class="back-top-link">Kembali ke atas</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal QRIS -->
+  <div class="modal qris-modal" id="qris-modal" role="dialog" aria-modal="true" aria-labelledby="qris-modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card qris-card" role="document">
+      <div class="qris-card-head">
+        <div>
+          <h3 id="qris-modal-title">Donasi via QRIS</h3>
+          <p>Scan atau simpan gambar untuk dibayar di aplikasi e-wallet</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal aria-label="Tutup modal donasi">
+          <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+        </button>
+      </div>
+      <div class="qris-white-frame">
+        <img src="assets/images/qris-donasi.png" alt="Kode QRIS resmi untuk donasi pengembang Ropick" id="qris-modal-img">
+      </div>
+      <p class="qris-wallet-line">GoPay &middot; DANA &middot; OVO &middot; ShopeePay &middot; LinkAja &middot; M-Banking</p>
+      <p class="qris-tip">Pengguna satu HP: tekan <strong>Unduh Gambar QRIS</strong> lalu buka aplikasi e-wallet Anda dan pilih fitur <strong>Scan dari Galeri / Upload QR</strong>.</p>
+      <div class="qris-modal-actions">
+        <a class="btn btn-primary" href="assets/images/qris-donasi.png" download="QRIS-Donasi-Ropick.png">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-download"></use></svg><span>Unduh Gambar QRIS</span>
+        </a>
+        <a class="btn btn-outline" href="https://sociabuzz.com/rofiqrpk" target="_blank" rel="noopener noreferrer">
+          <span>Donasi via Sociabuzz</span><svg class="icon icon-xs" aria-hidden="true"><use href="#i-external"></use></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox pratinjau gambar -->
+  <div class="modal lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Pratinjau gambar layar penuh" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <button type="button" class="icon-btn lightbox-close" data-close-modal aria-label="Tutup pratinjau">
+      <svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg>
+    </button>
+    <button type="button" class="icon-btn lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Gambar sebelumnya">
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="icon-btn lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Gambar berikutnya">
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </button>
+  </div>
+
+  <!-- Notifikasi toast (mis. SHA-256 disalin) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

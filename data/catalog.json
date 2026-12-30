@@ -1,0 +1,203 @@
+{
+  "store": "BC Store",
+  "url": "https://ropick.github.io/",
+  "generatedAt": "2026-12-30T22:56:28.732722+07:00",
+  "generatedLabel": "30 Desember 2026, 22.56 WIB",
+  "count": 3,
+  "apps": [
+    {
+      "id": "bcbrowser",
+      "name": "BC Browser",
+      "tagline": "Browser privat & anti-jejak dengan VPN WARP gratis",
+      "category": "Browser",
+      "accent": "#3B82F6",
+      "releaseRepos": [
+        "ropick/bcbrowser-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bcbrowser-releases/releases",
+      "icon": "assets/icons/bcbrowser.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bcbrowser-1.png",
+          "alt": "Tampilan beranda BC Browser dengan tombol VPN aktif"
+        },
+        {
+          "src": "assets/screenshots/bcbrowser-2.png",
+          "alt": "Fitur Info VPN IP publik dan dialog donasi QRIS BC Browser"
+        }
+      ],
+      "packageName": "com.ropick.bcbrowser",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "HP Android & STB Android TV",
+      "shortDesc": "Browser privat ringan dengan VPN Cloudflare WARP gratis, dukungan config WireGuard kustom, dan pembersihan otomatis riwayat, cookie, serta cache saat sesi ditutup.",
+      "description": [
+        "BC Browser dirancang untuk kamu yang ingin menjelajah internet dengan cepat, privat, dan tanpa jejak — baik di HP Android maupun di STB Android TV. Dilengkapi VPN gratis berbasis Cloudflare WARP yang bisa dinyalakan sekali ketuk, kamu bisa mengakses situs yang diblokir tanpa perlu berlangganan VPN tambahan.",
+        "Seluruh data sesi seperti riwayat penjelajahan, cookie, dan cache otomatis dibersihkan ketika sesi ditutup. Kamu juga bisa memeriksa IP publik dan lokasi server secara langsung lewat menu Info VPN, serta menambahkan konfigurasi WireGuard (.conf) sendiri jika menginginkan server pribadi."
+      ],
+      "features": [
+        "VPN gratis terintegrasi (Cloudflare WARP) — aktif sekali ketuk tanpa akun dan tanpa langganan.",
+        "Impor config WireGuard (.conf) kustom, cek IP publik, lokasi server, dan sambung ulang untuk IP baru.",
+        "Privasi otomatis: cookie, cache, dan riwayat dibersihkan saat sesi ditutup.",
+        "Mode Sesi Baru untuk memulai sesi bersih tanpa jejak lama dalam satu ketukan.",
+        "Pencarian cepat bawaan DuckDuckGo dan pintasan situs populer di halaman beranda.",
+        "Ringan dan nyaman dipakai di HP Android maupun STB / Android TV.",
+        "Pemeriksaan update otomatis di dalam aplikasi dengan verifikasi SHA-256 sebelum memasang."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "Pengguna BC Browser v1.0.1 – v1.0.9 bisa memperbarui langsung dari menu aplikasi atau mengunduh APK ini tanpa uninstall (data tetap aman, kunci tanda tangan sama). Pengguna versi paling awal v1.0.0 (bertanda tangan debug lama) perlu mencopot aplikasi lama terlebih dahulu sebelum memasang versi ini.",
+      "version": "1.1.0",
+      "tag": "v1.1.0",
+      "apkName": "bcbrowser.apk",
+      "apkUrl": "https://github.com/ropick/bcbrowser-releases/releases/download/v1.1.0/bcbrowser.apk",
+      "apkSizeBytes": 18890890,
+      "sizeFormatted": "18,9 MB",
+      "sha256": "b370e8f5a7de01f988f4778244c2192c96e272e63cdeeed1ae73d07979db72b7",
+      "publishedIso": "2026-12-30T15:25:55Z",
+      "publishedTs": 1798644355,
+      "dateShort": "30 Des 2026",
+      "dateLong": "30 Desember 2026",
+      "releaseNotesHtml": "<p><strong>bcbrowser v1.1.0</strong> — tambahan menu <strong>Donasi (QRIS)</strong>.</p>\n<ul class=\"rn-list\">\n<li>Menu <strong>⋮ → Donasi (QRIS)</strong> (juga tersedia lewat tombol <strong>Donasi</strong> di dialog <strong>Tentang BC Browser</strong>) menampilkan kode QRIS untuk mendukung pengembangan BC Browser.</li>\n<li>Bisa di-scan langsung memakai GoPay, DANA, OVO, ShopeePay, LinkAja, atau M-Banking.</li>\n<li>Tombol <strong>Bagikan QRIS</strong> mengirim gambar QRIS ke aplikasi lain, berguna bila kamu membuka BC Browser dan e-wallet di HP yang sama (kirim ke aplikasi e-wallet atau simpan lalu unggah dari galeri).</li>\n<li>Tidak mengubah fitur privasi: donasi hanya menampilkan dan membagikan gambar QRIS, tanpa izin tambahan.</li>\n</ul>\n<p>Fitur utama tetap lengkap:</p>\n<ul class=\"rn-list\">\n<li>Mode privat penuh (cookie, cache, riwayat, dan data formulir dibersihkan tiap sesi berakhir).</li>\n<li>VPN otomatis <strong>Cloudflare WARP</strong> atau <strong>WireGuard kustom</strong> (impor <code>.conf</code>) lewat <strong>Info VPN &amp; IP → Atur VPN</strong>.</li>\n<li>Info IP publik &amp; lokasi IP, reconnect WARP untuk IP baru, blokir iklan/pelacak, HTTPS-only, pilihan mesin pencari (DuckDuckGo/Google), dan User-Agent Chrome mobile.</li>\n<li><strong>Cek update</strong> dan pemasangan update langsung dari dalam aplikasi dengan verifikasi SHA-256.</li>\n</ul>\n<p>Aset: <code>bcbrowser.apk</code> dan <code>bcbrowser.apk.sha256</code>.</p>\n<p>Update dari v1.0.1–v1.0.9 cukup dipasang menimpa tanpa uninstall (kunci tanda tangan sama, data tetap tersimpan). Pengguna v1.0.0 masih perlu uninstall sekali karena rilis itu memakai kunci debug.</p>",
+      "releaseNotesRaw": "**bcbrowser v1.1.0** — tambahan menu **Donasi (QRIS)**.\n\n- Menu **⋮ → Donasi (QRIS)** (juga tersedia lewat tombol **Donasi** di dialog **Tentang BC Browser**) menampilkan kode QRIS untuk mendukung pengembangan BC Browser.\n- Bisa di-scan langsung memakai GoPay, DANA, OVO, ShopeePay, LinkAja, atau M-Banking.\n- Tombol **Bagikan QRIS** mengirim gambar QRIS ke aplikasi lain, berguna bila kamu membuka BC Browser dan e-wallet di HP yang sama (kirim ke aplikasi e-wallet atau simpan lalu unggah dari galeri).\n- Tidak mengubah fitur privasi: donasi hanya menampilkan dan membagikan gambar QRIS, tanpa izin tambahan.\n\nFitur utama tetap lengkap:\n- Mode privat penuh (cookie, cache, riwayat, dan data formulir dibersihkan tiap sesi berakhir).\n- VPN otomatis **Cloudflare WARP** atau **WireGuard kustom** (impor `.conf`) lewat **Info VPN & IP → Atur VPN**.\n- Info IP publik & lokasi IP, reconnect WARP untuk IP baru, blokir iklan/pelacak, HTTPS-only, pilihan mesin pencari (DuckDuckGo/Google), dan User-Agent Chrome mobile.\n- **Cek update** dan pemasangan update langsung dari dalam aplikasi dengan verifikasi SHA-256.\n\nAset: `bcbrowser.apk` dan `bcbrowser.apk.sha256`.\n\nUpdate dari v1.0.1–v1.0.9 cukup dipasang menimpa tanpa uninstall (kunci tanda tangan sama, data tetap tersimpan). Pengguna v1.0.0 masih perlu uninstall sekali karena rilis itu memakai kunci debug.\n",
+      "releasePageUrl": "https://github.com/ropick/bcbrowser-releases/releases/tag/v1.1.0",
+      "releaseRepo": "ropick/bcbrowser-releases",
+      "discoveredIcon": "",
+      "discoveredImages": []
+    },
+    {
+      "id": "bcvpn",
+      "name": "BC VPN",
+      "tagline": "VPN WireGuard murni khusus STB, Android TV, dan HP",
+      "category": "VPN",
+      "accent": "#10B981",
+      "releaseRepos": [
+        "ropick/bc-vpn-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bc-vpn-releases/releases",
+      "icon": "assets/icons/bcvpn.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bcvpn-1.png",
+          "alt": "Layar utama BC VPN terhubung dan menu Pengaturan VPN"
+        },
+        {
+          "src": "assets/screenshots/bcvpn-2.png",
+          "alt": "Dialog donasi QRIS BC VPN dan pembaruan otomatis terverifikasi SHA-256"
+        }
+      ],
+      "packageName": "com.ropick.bcvpn",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "STB / Android TV & HP Android",
+      "shortDesc": "Aplikasi VPN WireGuard murni (tanpa browser) yang melindungi seluruh trafik perangkat. Dirancang khusus agar nyaman dipakai dengan remote STB/TV maupun layar sentuh HP.",
+      "description": [
+        "BC VPN adalah aplikasi VPN murni untuk Android TV, STB, dan HP Android. Berbeda dengan browser ber-VPN yang hanya melindungi lalu lintas di dalam browser, BC VPN mengarahkan seluruh trafik internet perangkat melewati terowongan WireGuard yang cepat dan aman.",
+        "Antarmukanya dibuat sederhana dengan tombol besar dan sorotan fokus berbingkai kuning sehingga mudah dioperasikan hanya dengan tombol arah remote STB. Cukup tekan HUBUNGKAN untuk tersambung ke server bawaan, atau impor file .conf WireGuard milikmu sendiri lewat menu Pengaturan."
+      ],
+      "features": [
+        "VPN murni untuk seluruh perangkat — melindungi semua aplikasi, bukan hanya satu browser.",
+        "Protokol WireGuard yang cepat, ringan, dan hemat baterai.",
+        "Ramah remote TV / STB: tombol besar, fokus jelas dengan bingkai kuning, dan mendukung mode Leanback Android TV.",
+        "Server bawaan siap pakai + dukungan impor dan pengelolaan config WireGuard (.conf) sendiri.",
+        "Tampilkan IP publik, lokasi server, dan info endpoint secara real-time dengan tombol refresh.",
+        "Opsi sambung otomatis saat aplikasi dibuka dan sambung ulang cepat.",
+        "Mendukung arsitektur arm64-v8a, armeabi-v7a (32-bit), x86, dan x86_64.",
+        "Cek update otomatis (tiap 12 jam) maupun manual di Pengaturan, lengkap dengan verifikasi SHA-256.",
+        "Donasi mudah langsung dari aplikasi lewat QRIS."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "Update dari versi lama dapat dipasang langsung menimpa aplikasi sebelumnya tanpa uninstall dan tanpa kehilangan pengaturan server.",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "apkName": "bcvpn.apk",
+      "apkUrl": "https://github.com/ropick/bc-vpn-releases/releases/download/v1.0.0/bcvpn.apk",
+      "apkSizeBytes": 18863044,
+      "sizeFormatted": "18,9 MB",
+      "sha256": "f234c1bd1e36dc80a26210f4638f7e97a52d238e6a4e9ee1892bafe08e80f5e1",
+      "publishedIso": "2026-12-30T14:42:29Z",
+      "publishedTs": 1798641749,
+      "dateShort": "30 Des 2026",
+      "dateLong": "30 Desember 2026",
+      "releaseNotesHtml": "<h4 class=\"rn-heading\">BC VPN v1.0.0</h4>\n<p>Rilis pertama <strong>BC VPN</strong> — aplikasi VPN WireGuard murni (tanpa browser) untuk <strong>HP Android, Android TV, dan STB</strong>.</p>\n<ul class=\"rn-list\">\n<li>Mengarahkan <strong>seluruh trafik semua aplikasi</strong> di perangkat melewati VPN (VPN level sistem lewat <code>VpnService</code> / WireGuard).</li>\n<li><strong>Server Utama sudah terpasang bawaan</strong> (config <code>.conf</code> sudah tertanam di dalam APK) — cukup tekan <strong>HUBUNGKAN VPN</strong>.</li>\n<li>Bisa juga <strong>impor file <code>.conf</code> kustom</strong> lewat menu <strong>Pengaturan VPN</strong>, atau kembali ke server bawaan kapan saja.</li>\n<li><strong>Ramah STB / Android TV</strong>: UI gelap, tombol besar dengan sorot fokus kuning terang untuk remote, support launcher Leanback/TV, bisa berjalan di background meskipun tampilan aplikasi ditutup.</li>\n<li>Menampilkan <strong>IP publik, lokasi negara, dan endpoint server</strong> secara langsung.</li>\n<li><strong>Donasi QRIS</strong>: menu khusus donasi dengan gambar QRIS yang bisa di-scan maupun dibagikan (untuk pengguna satu HP).</li>\n<li><strong>Update aplikasi tanpa uninstall</strong>: semua rilis ditandatangani dengan keystore rilis yang sama, dilengkapi <strong>Cek Update Aplikasi</strong> di dalam aplikasi (unduh otomatis + verifikasi SHA-256 + timpa versi lama).</li>\n</ul>\n<p>Minimum Android: <strong>Android 7.0 (API 24)</strong> ke atas.</p>",
+      "releaseNotesRaw": "## BC VPN v1.0.0\n\nRilis pertama **BC VPN** — aplikasi VPN WireGuard murni (tanpa browser) untuk **HP Android, Android TV, dan STB**.\n\n- Mengarahkan **seluruh trafik semua aplikasi** di perangkat melewati VPN (VPN level sistem lewat `VpnService` / WireGuard).\n- **Server Utama sudah terpasang bawaan** (config `.conf` sudah tertanam di dalam APK) — cukup tekan **HUBUNGKAN VPN**.\n- Bisa juga **impor file `.conf` kustom** lewat menu **Pengaturan VPN**, atau kembali ke server bawaan kapan saja.\n- **Ramah STB / Android TV**: UI gelap, tombol besar dengan sorot fokus kuning terang untuk remote, support launcher Leanback/TV, bisa berjalan di background meskipun tampilan aplikasi ditutup.\n- Menampilkan **IP publik, lokasi negara, dan endpoint server** secara langsung.\n- **Donasi QRIS**: menu khusus donasi dengan gambar QRIS yang bisa di-scan maupun dibagikan (untuk pengguna satu HP).\n- **Update aplikasi tanpa uninstall**: semua rilis ditandatangani dengan keystore rilis yang sama, dilengkapi **Cek Update Aplikasi** di dalam aplikasi (unduh otomatis + verifikasi SHA-256 + timpa versi lama).\n\nMinimum Android: **Android 7.0 (API 24)** ke atas.\n",
+      "releasePageUrl": "https://github.com/ropick/bc-vpn-releases/releases/tag/v1.0.0",
+      "releaseRepo": "ropick/bc-vpn-releases",
+      "discoveredIcon": "",
+      "discoveredImages": []
+    },
+    {
+      "id": "bgtube",
+      "name": "BGTube",
+      "tagline": "Nonton video tanpa iklan, layar penuh & putar di latar belakang",
+      "category": "Video",
+      "accent": "#EF4444",
+      "releaseRepos": [
+        "ropick/bgtube-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bgtube-releases/releases",
+      "icon": "assets/icons/bgtube.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bgtube-1.png",
+          "alt": "Beranda BGTube dengan kategori video tanpa iklan"
+        },
+        {
+          "src": "assets/screenshots/bgtube-2.png",
+          "alt": "Pemutar video BGTube dengan kontrol bahasa Indonesia dan mode audio saja"
+        },
+        {
+          "src": "assets/screenshots/bgtube-banner.png",
+          "alt": "Banner resmi aplikasi TV BGTube"
+        }
+      ],
+      "packageName": "com.bgtube.app",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "HP Android & Android TV / STB",
+      "shortDesc": "Pemutar video YouTube tanpa iklan untuk HP dan TV. Nikmati layar penuh otomatis di STB, putar musik di latar belakang dengan layar mati, serta mode Audio saja hemat kuota.",
+      "description": [
+        "BGTube adalah pemutar video tanpa iklan yang menghadirkan pengalaman menonton bersih tanpa jeda iklan pre-roll maupun mid-roll. Dibangun dengan NewPipe Extractor dan Media3 (ExoPlayer), BGTube menampilkan beranda, trending, kategori, pencarian dengan saran otomatis, halaman channel, playlist, hingga komentar.",
+        "Di STB / Android TV, pemutar terbuka langsung dalam mode layar penuh yang nyaman dikendalikan dengan remote. Di HP, video terus berjalan di latar belakang saat layar dimatikan atau saat kamu membuka aplikasi lain — lengkap dengan notifikasi kontrol berbahasa Indonesia, mode Audio saja, timer tidur, dan fitur lanjutkan menonton dari posisi terakhir."
+      ],
+      "features": [
+        "Nonton video tanpa iklan: bebas iklan pre-roll, mid-roll, dan banner pengganggu.",
+        "Putar di latar belakang di HP: video/musik tetap berjalan saat layar mati atau berpindah aplikasi.",
+        "Notifikasi pemutar kustom berbahasa Indonesia lengkap dengan tombol jeda, mundur, dan maju.",
+        "Mode Audio saja untuk menghemat kuota internet tanpa menghentikan posisi pemutaran.",
+        "Layar penuh otomatis di STB / Android TV dengan navigasi remote yang responsif.",
+        "Mode lanjutkan menonton: posisi terakhir tersimpan otomatis dan dilanjutkan saat dibuka kembali.",
+        "Mode Audio/video tetap tersambung: mengambil ulang tautan stream otomatis dan melanjutkan dari posisi terakhir saat internet kembali.",
+        "Timer tidur, pengulangan (loop), pilihan resolusi, subtitle, kecepatan putar, antrean video, dan geser ke atas untuk saran video.",
+        "Video pendek tampil langsung di feed dengan pemutar standar (tanpa tab terpisah).",
+        "Tempel tautan video, bagikan dari aplikasi lain ke BGTube, atau buka tautan video langsung dengan BGTube.",
+        "Cek update otomatis tiap 12 jam dan pemeriksaan manual di Pengaturan."
+      ],
+      "donation": {
+        "type": "sociabuzz",
+        "url": "https://sociabuzz.com/rofiqrpk"
+      },
+      "updateNote": "APK ditandatangani dengan kunci yang sama pada setiap rilis. Kamu dapat memasang versi baru ini langsung di atas versi lama tanpa menghapus aplikasi dan tanpa kehilangan data tontonan.",
+      "version": "1.4.8",
+      "tag": "v1.4.8",
+      "apkName": "bgtube-v1.4.8.apk",
+      "apkUrl": "https://github.com/ropick/bgtube-releases/releases/download/v1.4.8/bgtube-v1.4.8.apk",
+      "apkSizeBytes": 11582986,
+      "sizeFormatted": "11,6 MB",
+      "sha256": "c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc",
+      "publishedIso": "2026-12-14T01:42:42Z",
+      "publishedTs": 1797212562,
+      "dateShort": "14 Des 2026",
+      "dateLong": "14 Desember 2026",
+      "releaseNotesHtml": "<h4 class=\"rn-heading\">Yang baru di 1.4.8</h4>\n<p>Perbaikan akar masalah bahasa notifikasi saat pemutaran latar belakang.</p>\n<h4 class=\"rn-heading\">Penyebab</h4>\n<p>Notifikasi pemutaran sebelumnya memakai <code>MediaSession</code> + <code>MediaStyle</code>. Dengan komponen itu, Android <strong>mengganti</strong> notifikasi buatan aplikasi dengan panel media bawaan sistem. Label panel tersebut diambil dari bahasa sistem HP, bukan dari aplikasi, sehingga teksnya berubah menjadi Inggris/terjemahan walaupun resource aplikasi sudah Indonesia.</p>\n<h4 class=\"rn-heading\">Perbaikan</h4>\n<ul class=\"rn-list\">\n<li><code>MediaSession</code> dan <code>MediaStyle</code> dihapus dari jalur pemutaran ponsel.</li>\n<li>Notifikasi sekarang <strong>digambar sepenuhnya oleh BGTube</strong> dengan teks Indonesia:</li>\n</ul>\n<p>judul, status, serta tombol <strong>Mundur 10 detik</strong>, <strong>Jeda/Putar</strong>, dan <strong>Maju 10 detik</strong>.</p>\n<ul class=\"rn-list\">\n<li>Tidak ada lagi panel media sistem yang bisa mengganti bahasa notifikasi.</li>\n<li>Dialog pilihan bahasa (Terima/Tolak) dihapus karena tidak diperlukan lagi.</li>\n<li>Pemutaran latar belakang, jeda otomatis saat layar BGTube lain dibuka, dan</li>\n</ul>\n<p>perilaku Android TV/STB tetap sama.</p>\n<h4 class=\"rn-heading\">Catatan</h4>\n<ul class=\"rn-list\">\n<li>Notifikasi tetap tampil di layar kunci dengan tombol kontrol dari BGTube.</li>\n</ul>\n<p>Panel media khusus sistem dan tombol Bluetooth/headset tidak dipakai lagi.</p>\n<ul class=\"rn-list\">\n<li>APK ditandatangani dengan kunci yang sama seperti versi sebelumnya, sehingga</li>\n</ul>\n<p>dapat memperbarui instalasi lama tanpa menghapus data.</p>\n<h4 class=\"rn-heading\">Unduhan</h4>\n<ul class=\"rn-list\">\n<li>APK: <code>bgtube-v1.4.8.apk</code></li>\n<li>Checksum: <code>bgtube-v1.4.8.apk.sha256</code></li>\n<li>SHA-256: <code>c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc</code></li>\n</ul>\n<p>---</p>\n<p><strong>Unduhan publik:</strong> <a href=\"https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8</a></p>",
+      "releaseNotesRaw": "## Yang baru di 1.4.8\n\nPerbaikan akar masalah bahasa notifikasi saat pemutaran latar belakang.\n\n### Penyebab\nNotifikasi pemutaran sebelumnya memakai `MediaSession` + `MediaStyle`. Dengan\nkomponen itu, Android **mengganti** notifikasi buatan aplikasi dengan panel\nmedia bawaan sistem. Label panel tersebut diambil dari bahasa sistem HP, bukan\ndari aplikasi, sehingga teksnya berubah menjadi Inggris/terjemahan walaupun\nresource aplikasi sudah Indonesia.\n\n### Perbaikan\n- `MediaSession` dan `MediaStyle` dihapus dari jalur pemutaran ponsel.\n- Notifikasi sekarang **digambar sepenuhnya oleh BGTube** dengan teks Indonesia:\n judul, status, serta tombol **Mundur 10 detik**, **Jeda/Putar**, dan\n **Maju 10 detik**.\n- Tidak ada lagi panel media sistem yang bisa mengganti bahasa notifikasi.\n- Dialog pilihan bahasa (Terima/Tolak) dihapus karena tidak diperlukan lagi.\n- Pemutaran latar belakang, jeda otomatis saat layar BGTube lain dibuka, dan\n perilaku Android TV/STB tetap sama.\n\n### Catatan\n- Notifikasi tetap tampil di layar kunci dengan tombol kontrol dari BGTube.\n Panel media khusus sistem dan tombol Bluetooth/headset tidak dipakai lagi.\n- APK ditandatangani dengan kunci yang sama seperti versi sebelumnya, sehingga\n dapat memperbarui instalasi lama tanpa menghapus data.\n\n### Unduhan\n- APK: `bgtube-v1.4.8.apk`\n- Checksum: `bgtube-v1.4.8.apk.sha256`\n- SHA-256: `c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc`\n\n---\n\n**Unduhan publik:** https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8\n",
+      "releasePageUrl": "https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8",
+      "releaseRepo": "ropick/bgtube-releases",
+      "discoveredIcon": "",
+      "discoveredImages": []
+    }
+  ]
+}

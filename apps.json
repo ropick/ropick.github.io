@@ -1,0 +1,165 @@
+{
+  "store": {
+    "name": "BC Store",
+    "owner": "ropick",
+    "url": "https://ropick.github.io/",
+    "tagline": "Katalog aplikasi Android resmi Ropick",
+    "qrisImage": "assets/images/qris-donasi.png",
+    "sociabuzzUrl": "https://sociabuzz.com/rofiqrpk"
+  },
+  "ignoreRepos": [
+    "ropick/ropick.github.io",
+    "ropick/bcbrowser-updates"
+  ],
+  "categoryOrder": [
+    "Browser",
+    "VPN",
+    "Video",
+    "Lainnya"
+  ],
+  "apps": [
+    {
+      "id": "bcbrowser",
+      "name": "BC Browser",
+      "tagline": "Browser privat & anti-jejak dengan VPN WARP gratis",
+      "category": "Browser",
+      "accent": "#3B82F6",
+      "releaseRepos": [
+        "ropick/bcbrowser-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bcbrowser-releases/releases",
+      "icon": "assets/icons/bcbrowser.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bcbrowser-1.png",
+          "alt": "Tampilan beranda BC Browser dengan tombol VPN aktif"
+        },
+        {
+          "src": "assets/screenshots/bcbrowser-2.png",
+          "alt": "Fitur Info VPN IP publik dan dialog donasi QRIS BC Browser"
+        }
+      ],
+      "packageName": "com.ropick.bcbrowser",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "HP Android & STB Android TV",
+      "shortDesc": "Browser privat ringan dengan VPN Cloudflare WARP gratis, dukungan config WireGuard kustom, dan pembersihan otomatis riwayat, cookie, serta cache saat sesi ditutup.",
+      "description": [
+        "BC Browser dirancang untuk kamu yang ingin menjelajah internet dengan cepat, privat, dan tanpa jejak — baik di HP Android maupun di STB Android TV. Dilengkapi VPN gratis berbasis Cloudflare WARP yang bisa dinyalakan sekali ketuk, kamu bisa mengakses situs yang diblokir tanpa perlu berlangganan VPN tambahan.",
+        "Seluruh data sesi seperti riwayat penjelajahan, cookie, dan cache otomatis dibersihkan ketika sesi ditutup. Kamu juga bisa memeriksa IP publik dan lokasi server secara langsung lewat menu Info VPN, serta menambahkan konfigurasi WireGuard (.conf) sendiri jika menginginkan server pribadi."
+      ],
+      "features": [
+        "VPN gratis terintegrasi (Cloudflare WARP) — aktif sekali ketuk tanpa akun dan tanpa langganan.",
+        "Impor config WireGuard (.conf) kustom, cek IP publik, lokasi server, dan sambung ulang untuk IP baru.",
+        "Privasi otomatis: cookie, cache, dan riwayat dibersihkan saat sesi ditutup.",
+        "Mode Sesi Baru untuk memulai sesi bersih tanpa jejak lama dalam satu ketukan.",
+        "Pencarian cepat bawaan DuckDuckGo dan pintasan situs populer di halaman beranda.",
+        "Ringan dan nyaman dipakai di HP Android maupun STB / Android TV.",
+        "Pemeriksaan update otomatis di dalam aplikasi dengan verifikasi SHA-256 sebelum memasang."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "Pengguna BC Browser v1.0.1 – v1.0.9 bisa memperbarui langsung dari menu aplikasi atau mengunduh APK ini tanpa uninstall (data tetap aman, kunci tanda tangan sama). Pengguna versi paling awal v1.0.0 (bertanda tangan debug lama) perlu mencopot aplikasi lama terlebih dahulu sebelum memasang versi ini."
+    },
+    {
+      "id": "bcvpn",
+      "name": "BC VPN",
+      "tagline": "VPN WireGuard murni khusus STB, Android TV, dan HP",
+      "category": "VPN",
+      "accent": "#10B981",
+      "releaseRepos": [
+        "ropick/bc-vpn-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bc-vpn-releases/releases",
+      "icon": "assets/icons/bcvpn.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bcvpn-1.png",
+          "alt": "Layar utama BC VPN terhubung dan menu Pengaturan VPN"
+        },
+        {
+          "src": "assets/screenshots/bcvpn-2.png",
+          "alt": "Dialog donasi QRIS BC VPN dan pembaruan otomatis terverifikasi SHA-256"
+        }
+      ],
+      "packageName": "com.ropick.bcvpn",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "STB / Android TV & HP Android",
+      "shortDesc": "Aplikasi VPN WireGuard murni (tanpa browser) yang melindungi seluruh trafik perangkat. Dirancang khusus agar nyaman dipakai dengan remote STB/TV maupun layar sentuh HP.",
+      "description": [
+        "BC VPN adalah aplikasi VPN murni untuk Android TV, STB, dan HP Android. Berbeda dengan browser ber-VPN yang hanya melindungi lalu lintas di dalam browser, BC VPN mengarahkan seluruh trafik internet perangkat melewati terowongan WireGuard yang cepat dan aman.",
+        "Antarmukanya dibuat sederhana dengan tombol besar dan sorotan fokus berbingkai kuning sehingga mudah dioperasikan hanya dengan tombol arah remote STB. Cukup tekan HUBUNGKAN untuk tersambung ke server bawaan, atau impor file .conf WireGuard milikmu sendiri lewat menu Pengaturan."
+      ],
+      "features": [
+        "VPN murni untuk seluruh perangkat — melindungi semua aplikasi, bukan hanya satu browser.",
+        "Protokol WireGuard yang cepat, ringan, dan hemat baterai.",
+        "Ramah remote TV / STB: tombol besar, fokus jelas dengan bingkai kuning, dan mendukung mode Leanback Android TV.",
+        "Server bawaan siap pakai + dukungan impor dan pengelolaan config WireGuard (.conf) sendiri.",
+        "Tampilkan IP publik, lokasi server, dan info endpoint secara real-time dengan tombol refresh.",
+        "Opsi sambung otomatis saat aplikasi dibuka dan sambung ulang cepat.",
+        "Mendukung arsitektur arm64-v8a, armeabi-v7a (32-bit), x86, dan x86_64.",
+        "Cek update otomatis (tiap 12 jam) maupun manual di Pengaturan, lengkap dengan verifikasi SHA-256.",
+        "Donasi mudah langsung dari aplikasi lewat QRIS."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "Update dari versi lama dapat dipasang langsung menimpa aplikasi sebelumnya tanpa uninstall dan tanpa kehilangan pengaturan server."
+    },
+    {
+      "id": "bgtube",
+      "name": "BGTube",
+      "tagline": "Nonton video tanpa iklan, layar penuh & putar di latar belakang",
+      "category": "Video",
+      "accent": "#EF4444",
+      "releaseRepos": [
+        "ropick/bgtube-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bgtube-releases/releases",
+      "icon": "assets/icons/bgtube.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bgtube-1.png",
+          "alt": "Beranda BGTube dengan kategori video tanpa iklan"
+        },
+        {
+          "src": "assets/screenshots/bgtube-2.png",
+          "alt": "Pemutar video BGTube dengan kontrol bahasa Indonesia dan mode audio saja"
+        },
+        {
+          "src": "assets/screenshots/bgtube-banner.png",
+          "alt": "Banner resmi aplikasi TV BGTube"
+        }
+      ],
+      "packageName": "com.bgtube.app",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "HP Android & Android TV / STB",
+      "shortDesc": "Pemutar video YouTube tanpa iklan untuk HP dan TV. Nikmati layar penuh otomatis di STB, putar musik di latar belakang dengan layar mati, serta mode Audio saja hemat kuota.",
+      "description": [
+        "BGTube adalah pemutar video tanpa iklan yang menghadirkan pengalaman menonton bersih tanpa jeda iklan pre-roll maupun mid-roll. Dibangun dengan NewPipe Extractor dan Media3 (ExoPlayer), BGTube menampilkan beranda, trending, kategori, pencarian dengan saran otomatis, halaman channel, playlist, hingga komentar.",
+        "Di STB / Android TV, pemutar terbuka langsung dalam mode layar penuh yang nyaman dikendalikan dengan remote. Di HP, video terus berjalan di latar belakang saat layar dimatikan atau saat kamu membuka aplikasi lain — lengkap dengan notifikasi kontrol berbahasa Indonesia, mode Audio saja, timer tidur, dan fitur lanjutkan menonton dari posisi terakhir."
+      ],
+      "features": [
+        "Nonton video tanpa iklan: bebas iklan pre-roll, mid-roll, dan banner pengganggu.",
+        "Putar di latar belakang di HP: video/musik tetap berjalan saat layar mati atau berpindah aplikasi.",
+        "Notifikasi pemutar kustom berbahasa Indonesia lengkap dengan tombol jeda, mundur, dan maju.",
+        "Mode Audio saja untuk menghemat kuota internet tanpa menghentikan posisi pemutaran.",
+        "Layar penuh otomatis di STB / Android TV dengan navigasi remote yang responsif.",
+        "Mode lanjutkan menonton: posisi terakhir tersimpan otomatis dan dilanjutkan saat dibuka kembali.",
+        "Mode Audio/video tetap tersambung: mengambil ulang tautan stream otomatis dan melanjutkan dari posisi terakhir saat internet kembali.",
+        "Timer tidur, pengulangan (loop), pilihan resolusi, subtitle, kecepatan putar, antrean video, dan geser ke atas untuk saran video.",
+        "Video pendek tampil langsung di feed dengan pemutar standar (tanpa tab terpisah).",
+        "Tempel tautan video, bagikan dari aplikasi lain ke BGTube, atau buka tautan video langsung dengan BGTube.",
+        "Cek update otomatis tiap 12 jam dan pemeriksaan manual di Pengaturan."
+      ],
+      "donation": {
+        "type": "sociabuzz",
+        "url": "https://sociabuzz.com/rofiqrpk"
+      },
+      "updateNote": "APK ditandatangani dengan kunci yang sama pada setiap rilis. Kamu dapat memasang versi baru ini langsung di atas versi lama tanpa menghapus aplikasi dan tanpa kehilangan data tontonan."
+    }
+  ]
+}
