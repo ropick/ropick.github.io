@@ -869,15 +869,22 @@ def main() -> int:
     cards_html = "\n".join(render_card(a) for a in final_apps)
     details_html = "\n".join(render_detail(a) for a in final_apps)
 
-    # Hero mini showcase memakai maksimal 3 aplikasi pertama
-    hero_icons = "\n".join(
-        f'<div class="hero-app-pill">'
-        f'<img src="{e(a["icon"])}" alt="Ikon {e(a["name"])}" width="44" height="44">'
-        f'<div><strong>{e(a["name"])}</strong><span>v{e(a["version"])} &middot; {e(a["sizeFormatted"])}</span></div>'
-        f'<a class="hero-mini-dl" href="{e(a["apkUrl"])}" aria-label="Download {e(a["name"])}">{svg_icon("download")}</a>'
-        f"</div>"
-        for a in final_apps[:3]
-    )
+    # Hero mini showcase ("Unduhan Terpopuler") memakai maksimal 3 aplikasi pertama
+    def render_hero_pill(a: dict) -> str:
+        os_label = a.get("osName") or "Android"
+        title_full = f"{a['name']} ({os_label})"
+        dl_label = a.get("downloadLabel") or "Download APK"
+        ext_label = a.get("fileExtLabel") or ("EXE" if os_label.lower() == "windows" else "APK")
+        return (
+            f'<div class="hero-app-pill">'
+            f'<img src="{e(a["icon"])}" alt="Ikon {e(title_full)}" width="44" height="44">'
+            f'<div><strong>{e(a["name"])} <span class="title-os">({e(os_label)})</span></strong>'
+            f'<span>v{e(a["version"])} &middot; {e(a["sizeFormatted"])} &middot; {e(ext_label)}</span></div>'
+            f'<a class="hero-mini-dl" href="{e(a["apkUrl"])}" title="Unduh {e(title_full)} &mdash; {e(dl_label)}" aria-label="Unduh {e(title_full)} ({e(dl_label)})">{svg_icon("download")}</a>'
+            f"</div>"
+        )
+
+    hero_icons = "\n".join(render_hero_pill(a) for a in final_apps[:3])
 
     # Schema JSON-LD (tanpa tag penutup script ganda)
     ld = json.loads(json.dumps({
