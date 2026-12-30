@@ -571,14 +571,16 @@ def render_card(app: dict) -> str:
 
     version_label = f"v{e(app['version'])}"
     meta_size = e(app["sizeFormatted"])
+    os_label = e(app.get("osName") or "Android")
+    title_full = f"{e(app['name'])} ({os_label})"
     return f"""
 <article class="app-card" data-app-id="{app_id}" data-category="{e(app['category'])}" data-updated-ts="{app['publishedTs']}" data-name="{e(app['name'].lower())}" data-search="{e(search_blob(app))}" style="--app-accent:{accent}">
   <div class="app-card-head">
-    <a href="#app-{app_id}" class="app-icon-wrap" aria-label="Detail {e(app['name'])}">
-      <img class="app-icon" src="{e(app['icon'])}" alt="Ikon {e(app['name'])}" width="80" height="80" loading="lazy" decoding="async">
+    <a href="#app-{app_id}" class="app-icon-wrap" aria-label="Detail {title_full}">
+      <img class="app-icon" src="{e(app['icon'])}" alt="Ikon {title_full}" width="80" height="80" loading="lazy" decoding="async">
     </a>
     <div class="app-card-titles">
-      <h3 class="app-card-name"><a href="#app-{app_id}">{e(app['name'])}</a></h3>
+      <h3 class="app-card-name"><a href="#app-{app_id}">{e(app['name'])} <span class="title-os">({os_label})</span></a></h3>
       <p class="app-card-tagline">{e(app['tagline'])}</p>
       <div class="app-badges">
         <span class="badge badge-version">{version_label}</span>
@@ -705,7 +707,7 @@ def render_detail(app: dict) -> str:
         <img class="detail-icon" src="{e(app['icon'])}" alt="Ikon {name_e}" width="112" height="112" loading="lazy" decoding="async">
         <div class="detail-hero-main">
           <div class="detail-title-row">
-            <h2 id="title-{app_id}">{name_e}</h2>
+            <h2 id="title-{app_id}">{name_e} <span class="title-os">({e(app.get('osName') or 'Android')})</span></h2>
             <span class="official-badge">{svg_icon('shield')}Rilis resmi Ropick</span>
           </div>
           <p class="detail-tagline">{e(app['tagline'])}</p>

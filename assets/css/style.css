@@ -828,6 +828,13 @@ code {
   font-weight: 800;
 }
 
+.title-os {
+  font-size: 0.88em;
+  font-weight: 700;
+  color: var(--blue-light);
+  white-space: nowrap;
+}
+
 .app-card-name a:hover {
   color: var(--blue-light);
 }
