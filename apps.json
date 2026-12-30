@@ -9,7 +9,8 @@
   },
   "ignoreRepos": [
     "ropick/ropick.github.io",
-    "ropick/bcbrowser-updates"
+    "ropick/bcbrowser-updates",
+    "ropick/bgtube-releases"
   ],
   "categoryOrder": [
     "Browser",
@@ -107,59 +108,6 @@
         "type": "qris"
       },
       "updateNote": "Update dari versi lama dapat dipasang langsung menimpa aplikasi sebelumnya tanpa uninstall dan tanpa kehilangan pengaturan server."
-    },
-    {
-      "id": "bgtube",
-      "name": "BGTube",
-      "tagline": "Nonton video tanpa iklan, layar penuh & putar di latar belakang",
-      "category": "Video",
-      "accent": "#EF4444",
-      "releaseRepos": [
-        "ropick/bgtube-releases"
-      ],
-      "releasesPage": "https://github.com/ropick/bgtube-releases/releases",
-      "icon": "assets/icons/bgtube.png",
-      "screenshots": [
-        {
-          "src": "assets/screenshots/bgtube-1.png",
-          "alt": "Beranda BGTube dengan kategori video tanpa iklan"
-        },
-        {
-          "src": "assets/screenshots/bgtube-2.png",
-          "alt": "Pemutar video BGTube dengan kontrol bahasa Indonesia dan mode audio saja"
-        },
-        {
-          "src": "assets/screenshots/bgtube-banner.png",
-          "alt": "Banner resmi aplikasi TV BGTube"
-        }
-      ],
-      "packageName": "com.bgtube.app",
-      "minAndroid": "7.0 (API 24)",
-      "minAndroidShort": "Android 7.0+",
-      "devices": "HP Android & Android TV / STB",
-      "shortDesc": "Pemutar video YouTube tanpa iklan untuk HP dan TV. Nikmati layar penuh otomatis di STB, putar musik di latar belakang dengan layar mati, serta mode Audio saja hemat kuota.",
-      "description": [
-        "BGTube adalah pemutar video tanpa iklan yang menghadirkan pengalaman menonton bersih tanpa jeda iklan pre-roll maupun mid-roll. Dibangun dengan NewPipe Extractor dan Media3 (ExoPlayer), BGTube menampilkan beranda, trending, kategori, pencarian dengan saran otomatis, halaman channel, playlist, hingga komentar.",
-        "Di STB / Android TV, pemutar terbuka langsung dalam mode layar penuh yang nyaman dikendalikan dengan remote. Di HP, video terus berjalan di latar belakang saat layar dimatikan atau saat kamu membuka aplikasi lain — lengkap dengan notifikasi kontrol berbahasa Indonesia, mode Audio saja, timer tidur, dan fitur lanjutkan menonton dari posisi terakhir."
-      ],
-      "features": [
-        "Nonton video tanpa iklan: bebas iklan pre-roll, mid-roll, dan banner pengganggu.",
-        "Putar di latar belakang di HP: video/musik tetap berjalan saat layar mati atau berpindah aplikasi.",
-        "Notifikasi pemutar kustom berbahasa Indonesia lengkap dengan tombol jeda, mundur, dan maju.",
-        "Mode Audio saja untuk menghemat kuota internet tanpa menghentikan posisi pemutaran.",
-        "Layar penuh otomatis di STB / Android TV dengan navigasi remote yang responsif.",
-        "Mode lanjutkan menonton: posisi terakhir tersimpan otomatis dan dilanjutkan saat dibuka kembali.",
-        "Mode Audio/video tetap tersambung: mengambil ulang tautan stream otomatis dan melanjutkan dari posisi terakhir saat internet kembali.",
-        "Timer tidur, pengulangan (loop), pilihan resolusi, subtitle, kecepatan putar, antrean video, dan geser ke atas untuk saran video.",
-        "Video pendek tampil langsung di feed dengan pemutar standar (tanpa tab terpisah).",
-        "Tempel tautan video, bagikan dari aplikasi lain ke BGTube, atau buka tautan video langsung dengan BGTube.",
-        "Cek update otomatis tiap 12 jam dan pemeriksaan manual di Pengaturan."
-      ],
-      "donation": {
-        "type": "sociabuzz",
-        "url": "https://sociabuzz.com/rofiqrpk"
-      },
-      "updateNote": "APK ditandatangani dengan kunci yang sama pada setiap rilis. Kamu dapat memasang versi baru ini langsung di atas versi lama tanpa menghapus aplikasi dan tanpa kehilangan data tontonan."
     }
   ]
 }

@@ -10,9 +10,8 @@ ukuran APK, checksum SHA-256, tombol **Download APK** sekali klik, dan tombol do
 
 1. **BC Browser** — `ropick/bcbrowser-releases` (Browser + VPN WARP)
 2. **BC VPN** — `ropick/bc-vpn-releases` (VPN WireGuard murni STB/TV & HP)
-3. **BGTube** — `ropick/bgtube-releases` (Pemutar video tanpa iklan & background playback)
-4. **Otomatis** — repo publik lain milik `ropick` yang menerbitkan GitHub Release ber-APK
-   akan ikut tampil otomatis sebagai kartu aplikasi tambahan.
+3. **Otomatis** — repo publik lain milik `ropick` yang menerbitkan GitHub Release ber-APK
+   akan ikut tampil otomatis sebagai kartu aplikasi tambahan (kecuali yang tercantum di `ignoreRepos`).
 
 > **Privasi source code:** Website ini hanya membaca repo rilis publik (`*-releases`) dan repo publik
 > lain yang memang menerbitkan APK. Source code aplikasi tetap berada di repositori privat

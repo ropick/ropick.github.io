@@ -1,9 +1,9 @@
 {
   "store": "BC Store",
   "url": "https://ropick.github.io/",
-  "generatedAt": "2026-12-30T22:57:43.650066+07:00",
-  "generatedLabel": "30 Desember 2026, 22.57 WIB",
-  "count": 3,
+  "generatedAt": "2026-12-30T23:12:17.116567+07:00",
+  "generatedLabel": "30 Desember 2026, 23.12 WIB",
+  "count": 2,
   "apps": [
     {
       "id": "bcbrowser",
@@ -126,76 +126,6 @@
       "releaseNotesRaw": "## BC VPN v1.0.0\n\nRilis pertama **BC VPN** — aplikasi VPN WireGuard murni (tanpa browser) untuk **HP Android, Android TV, dan STB**.\n\n- Mengarahkan **seluruh trafik semua aplikasi** di perangkat melewati VPN (VPN level sistem lewat `VpnService` / WireGuard).\n- **Server Utama sudah terpasang bawaan** (config `.conf` sudah tertanam di dalam APK) — cukup tekan **HUBUNGKAN VPN**.\n- Bisa juga **impor file `.conf` kustom** lewat menu **Pengaturan VPN**, atau kembali ke server bawaan kapan saja.\n- **Ramah STB / Android TV**: UI gelap, tombol besar dengan sorot fokus kuning terang untuk remote, support launcher Leanback/TV, bisa berjalan di background meskipun tampilan aplikasi ditutup.\n- Menampilkan **IP publik, lokasi negara, dan endpoint server** secara langsung.\n- **Donasi QRIS**: menu khusus donasi dengan gambar QRIS yang bisa di-scan maupun dibagikan (untuk pengguna satu HP).\n- **Update aplikasi tanpa uninstall**: semua rilis ditandatangani dengan keystore rilis yang sama, dilengkapi **Cek Update Aplikasi** di dalam aplikasi (unduh otomatis + verifikasi SHA-256 + timpa versi lama).\n\nMinimum Android: **Android 7.0 (API 24)** ke atas.\n",
       "releasePageUrl": "https://github.com/ropick/bc-vpn-releases/releases/tag/v1.0.0",
       "releaseRepo": "ropick/bc-vpn-releases",
-      "discoveredIcon": "",
-      "discoveredImages": []
-    },
-    {
-      "id": "bgtube",
-      "name": "BGTube",
-      "tagline": "Nonton video tanpa iklan, layar penuh & putar di latar belakang",
-      "category": "Video",
-      "accent": "#EF4444",
-      "releaseRepos": [
-        "ropick/bgtube-releases"
-      ],
-      "releasesPage": "https://github.com/ropick/bgtube-releases/releases",
-      "icon": "assets/icons/bgtube.png",
-      "screenshots": [
-        {
-          "src": "assets/screenshots/bgtube-1.png",
-          "alt": "Beranda BGTube dengan kategori video tanpa iklan"
-        },
-        {
-          "src": "assets/screenshots/bgtube-2.png",
-          "alt": "Pemutar video BGTube dengan kontrol bahasa Indonesia dan mode audio saja"
-        },
-        {
-          "src": "assets/screenshots/bgtube-banner.png",
-          "alt": "Banner resmi aplikasi TV BGTube"
-        }
-      ],
-      "packageName": "com.bgtube.app",
-      "minAndroid": "7.0 (API 24)",
-      "minAndroidShort": "Android 7.0+",
-      "devices": "HP Android & Android TV / STB",
-      "shortDesc": "Pemutar video YouTube tanpa iklan untuk HP dan TV. Nikmati layar penuh otomatis di STB, putar musik di latar belakang dengan layar mati, serta mode Audio saja hemat kuota.",
-      "description": [
-        "BGTube adalah pemutar video tanpa iklan yang menghadirkan pengalaman menonton bersih tanpa jeda iklan pre-roll maupun mid-roll. Dibangun dengan NewPipe Extractor dan Media3 (ExoPlayer), BGTube menampilkan beranda, trending, kategori, pencarian dengan saran otomatis, halaman channel, playlist, hingga komentar.",
-        "Di STB / Android TV, pemutar terbuka langsung dalam mode layar penuh yang nyaman dikendalikan dengan remote. Di HP, video terus berjalan di latar belakang saat layar dimatikan atau saat kamu membuka aplikasi lain — lengkap dengan notifikasi kontrol berbahasa Indonesia, mode Audio saja, timer tidur, dan fitur lanjutkan menonton dari posisi terakhir."
-      ],
-      "features": [
-        "Nonton video tanpa iklan: bebas iklan pre-roll, mid-roll, dan banner pengganggu.",
-        "Putar di latar belakang di HP: video/musik tetap berjalan saat layar mati atau berpindah aplikasi.",
-        "Notifikasi pemutar kustom berbahasa Indonesia lengkap dengan tombol jeda, mundur, dan maju.",
-        "Mode Audio saja untuk menghemat kuota internet tanpa menghentikan posisi pemutaran.",
-        "Layar penuh otomatis di STB / Android TV dengan navigasi remote yang responsif.",
-        "Mode lanjutkan menonton: posisi terakhir tersimpan otomatis dan dilanjutkan saat dibuka kembali.",
-        "Mode Audio/video tetap tersambung: mengambil ulang tautan stream otomatis dan melanjutkan dari posisi terakhir saat internet kembali.",
-        "Timer tidur, pengulangan (loop), pilihan resolusi, subtitle, kecepatan putar, antrean video, dan geser ke atas untuk saran video.",
-        "Video pendek tampil langsung di feed dengan pemutar standar (tanpa tab terpisah).",
-        "Tempel tautan video, bagikan dari aplikasi lain ke BGTube, atau buka tautan video langsung dengan BGTube.",
-        "Cek update otomatis tiap 12 jam dan pemeriksaan manual di Pengaturan."
-      ],
-      "donation": {
-        "type": "sociabuzz",
-        "url": "https://sociabuzz.com/rofiqrpk"
-      },
-      "updateNote": "APK ditandatangani dengan kunci yang sama pada setiap rilis. Kamu dapat memasang versi baru ini langsung di atas versi lama tanpa menghapus aplikasi dan tanpa kehilangan data tontonan.",
-      "version": "1.4.8",
-      "tag": "v1.4.8",
-      "apkName": "bgtube-v1.4.8.apk",
-      "apkUrl": "https://github.com/ropick/bgtube-releases/releases/download/v1.4.8/bgtube-v1.4.8.apk",
-      "apkSizeBytes": 11582986,
-      "sizeFormatted": "11,6 MB",
-      "sha256": "c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc",
-      "publishedIso": "2026-12-14T01:42:42Z",
-      "publishedTs": 1797212562,
-      "dateShort": "14 Des 2026",
-      "dateLong": "14 Desember 2026",
-      "releaseNotesHtml": "<h4 class=\"rn-heading\">Yang baru di 1.4.8</h4>\n<p>Perbaikan akar masalah bahasa notifikasi saat pemutaran latar belakang.</p>\n<h4 class=\"rn-heading\">Penyebab</h4>\n<p>Notifikasi pemutaran sebelumnya memakai <code>MediaSession</code> + <code>MediaStyle</code>. Dengan komponen itu, Android <strong>mengganti</strong> notifikasi buatan aplikasi dengan panel media bawaan sistem. Label panel tersebut diambil dari bahasa sistem HP, bukan dari aplikasi, sehingga teksnya berubah menjadi Inggris/terjemahan walaupun resource aplikasi sudah Indonesia.</p>\n<h4 class=\"rn-heading\">Perbaikan</h4>\n<ul class=\"rn-list\">\n<li><code>MediaSession</code> dan <code>MediaStyle</code> dihapus dari jalur pemutaran ponsel.</li>\n<li>Notifikasi sekarang <strong>digambar sepenuhnya oleh BGTube</strong> dengan teks Indonesia:</li>\n</ul>\n<p>judul, status, serta tombol <strong>Mundur 10 detik</strong>, <strong>Jeda/Putar</strong>, dan <strong>Maju 10 detik</strong>.</p>\n<ul class=\"rn-list\">\n<li>Tidak ada lagi panel media sistem yang bisa mengganti bahasa notifikasi.</li>\n<li>Dialog pilihan bahasa (Terima/Tolak) dihapus karena tidak diperlukan lagi.</li>\n<li>Pemutaran latar belakang, jeda otomatis saat layar BGTube lain dibuka, dan</li>\n</ul>\n<p>perilaku Android TV/STB tetap sama.</p>\n<h4 class=\"rn-heading\">Catatan</h4>\n<ul class=\"rn-list\">\n<li>Notifikasi tetap tampil di layar kunci dengan tombol kontrol dari BGTube.</li>\n</ul>\n<p>Panel media khusus sistem dan tombol Bluetooth/headset tidak dipakai lagi.</p>\n<ul class=\"rn-list\">\n<li>APK ditandatangani dengan kunci yang sama seperti versi sebelumnya, sehingga</li>\n</ul>\n<p>dapat memperbarui instalasi lama tanpa menghapus data.</p>\n<h4 class=\"rn-heading\">Unduhan</h4>\n<ul class=\"rn-list\">\n<li>APK: <code>bgtube-v1.4.8.apk</code></li>\n<li>Checksum: <code>bgtube-v1.4.8.apk.sha256</code></li>\n<li>SHA-256: <code>c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc</code></li>\n</ul>\n<p>---</p>\n<p><strong>Unduhan publik:</strong> <a href=\"https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8</a></p>",
-      "releaseNotesRaw": "## Yang baru di 1.4.8\n\nPerbaikan akar masalah bahasa notifikasi saat pemutaran latar belakang.\n\n### Penyebab\nNotifikasi pemutaran sebelumnya memakai `MediaSession` + `MediaStyle`. Dengan\nkomponen itu, Android **mengganti** notifikasi buatan aplikasi dengan panel\nmedia bawaan sistem. Label panel tersebut diambil dari bahasa sistem HP, bukan\ndari aplikasi, sehingga teksnya berubah menjadi Inggris/terjemahan walaupun\nresource aplikasi sudah Indonesia.\n\n### Perbaikan\n- `MediaSession` dan `MediaStyle` dihapus dari jalur pemutaran ponsel.\n- Notifikasi sekarang **digambar sepenuhnya oleh BGTube** dengan teks Indonesia:\n judul, status, serta tombol **Mundur 10 detik**, **Jeda/Putar**, dan\n **Maju 10 detik**.\n- Tidak ada lagi panel media sistem yang bisa mengganti bahasa notifikasi.\n- Dialog pilihan bahasa (Terima/Tolak) dihapus karena tidak diperlukan lagi.\n- Pemutaran latar belakang, jeda otomatis saat layar BGTube lain dibuka, dan\n perilaku Android TV/STB tetap sama.\n\n### Catatan\n- Notifikasi tetap tampil di layar kunci dengan tombol kontrol dari BGTube.\n Panel media khusus sistem dan tombol Bluetooth/headset tidak dipakai lagi.\n- APK ditandatangani dengan kunci yang sama seperti versi sebelumnya, sehingga\n dapat memperbarui instalasi lama tanpa menghapus data.\n\n### Unduhan\n- APK: `bgtube-v1.4.8.apk`\n- Checksum: `bgtube-v1.4.8.apk.sha256`\n- SHA-256: `c9aa08a680b82c179260b27ca28f520fb2023cd5e9332c8fa43d9c7b3223dadc`\n\n---\n\n**Unduhan publik:** https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8\n",
-      "releasePageUrl": "https://github.com/ropick/bgtube-releases/releases/tag/v1.4.8",
-      "releaseRepo": "ropick/bgtube-releases",
       "discoveredIcon": "",
       "discoveredImages": []
     }
