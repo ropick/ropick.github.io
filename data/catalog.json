@@ -1,9 +1,9 @@
 {
   "store": "BC Store",
   "url": "https://ropick.github.io/",
-  "generatedAt": "2026-12-31T00:15:25.036517+07:00",
-  "generatedLabel": "31 Desember 2026, 00.15 WIB",
-  "count": 3,
+  "generatedAt": "2026-12-31T01:18:40.609164+07:00",
+  "generatedLabel": "31 Desember 2026, 01.18 WIB",
+  "count": 4,
   "apps": [
     {
       "id": "bcbrowser",
@@ -233,6 +233,81 @@
       "osVerShort": "10/11 64-bit",
       "osRowLabel": "Sistem Operasi",
       "searchPlatformKw": "windows pc laptop komputer exe installer desktop"
+    },
+    {
+      "id": "bccleaner",
+      "name": "BC Cleaner",
+      "tagline": "Bersih perlahan, HP lega tanpa drama — pembersih sampah lembut & aman",
+      "category": "Alat",
+      "accent": "#5AA496",
+      "releaseRepos": [
+        "ropick/bc-cleaner-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bc-cleaner-releases/releases",
+      "icon": "assets/icons/bccleaner.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bccleaner-1.png",
+          "alt": "Tampilan utama BC Cleaner dengan indikator ruang terbebas, kategori sampah, dan tombol Pindai Sekarang"
+        },
+        {
+          "src": "assets/screenshots/bccleaner-2.png",
+          "alt": "Fitur keamanan BC Cleaner: tinjau berkas sebelum menghapus, File Besar tanpa pilih otomatis, dan Pengaturan update terverifikasi SHA-256"
+        }
+      ],
+      "packageName": "com.ropick.bccleaner",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "HP Android",
+      "shortDesc": "Pembersih sampah penyimpanan Android dengan tampilan lembut (pastel sage & langit), bahasa Indonesia yang tenang, tanpa iklan, dan tanpa klaim palsu menambah RAM.",
+      "description": [
+        "BC Cleaner membantu merapikan penyimpanan HP Android yang penuh oleh cache, berkas sementara, cache miniatur galeri, installer APK lama, folder kosong, dan sisa aplikasi yang sudah dicopot. Tampilannya dibuat lembut dengan kartu putih membulat, palet hijau sage dan biru langit pastel, serta angka yang jujur — tanpa animasi berlebihan, tanpa iklan, dan tanpa klaim palsu mempercepat RAM.",
+        "Keamanan data pribadi adalah prioritas utama: foto, video, musik, dan dokumen tidak pernah dianggap sampah. Setiap kategori menampilkan rincian ukuran dan jumlah berkas sebelum dibersihkan, dilengkapi tombol Tinjau berkas satu per satu dan dialog konfirmasi. Untuk berkas besar (20 MB ke atas), tidak ada satu pun yang dicentang otomatis sehingga kamu bebas memilih."
+      ],
+      "features": [
+        "6 kategori sampah terarah: Cache Aplikasi, Berkas Sementara (.tmp/.log lama ≥24 jam & gagal unduh ≥48 jam), Cache Miniatur, Installer APK Lama, Folder Kosong, dan Sisa Aplikasi Terhapus.",
+        "Aman untuk data pribadi — foto, video, musik, dokumen, dan file .nomedia tidak pernah masuk daftar sampah atau dihapus otomatis.",
+        "Tinjau & konfirmasi sebelum hapus: centang sendiri kategorinya, buka Tinjau berkas untuk memilih item satu per satu, lalu setujui dialog konfirmasi.",
+        "Tab File Besar (≥20 MB) di luar folder data aplikasi — tidak pernah dicentang otomatis, folder Android/ tetap dilindungi.",
+        "Cache Aplikasi Lainnya (opsional) lewat Akses Penggunaan: lihat perkiraan ukuran cache internal aplikasi dan buka halaman info resmi Android untuk Hapus cache.",
+        "Fleksibel soal izin: Akses Semua File untuk pemindaian menyeluruh (termasuk Android/data), atau alternatif Pilih Folder (SAF). Tanpa izin SMS, kontak, telepon, kamera, maupun mikrofon.",
+        "100% diproses di perangkat tanpa iklan, tanpa akun, tanpa pelacak — angka ruang terbebas dihitung dari berkas yang benar-benar terhapus.",
+        "Update otomatis dari repositori rilis resmi dengan verifikasi SHA-256, plus pintasan langsung ke BC Store dan donasi QRIS."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "BC Cleaner memeriksa update otomatis dari repositori rilis resmi (update.json) dan memverifikasi checksum SHA-256 APK sebelum memasang. Seluruh versi rilis ditandatangani dengan satu kunci rilis yang tetap, sehingga update menimpa versi lama langsung tanpa uninstall dan pengaturan tetap aman.",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "apkName": "bccleaner.apk",
+      "apkUrl": "https://github.com/ropick/bc-cleaner-releases/releases/download/v1.0.0/bccleaner.apk",
+      "apkSizeBytes": 4895542,
+      "fileName": "bccleaner.apk",
+      "fileUrl": "https://github.com/ropick/bc-cleaner-releases/releases/download/v1.0.0/bccleaner.apk",
+      "fileSizeBytes": 4895542,
+      "fileExt": "apk",
+      "sizeFormatted": "4,9 MB",
+      "sha256": "a8c1c4afe2264366e8e35f0f58df9fb99ab767d20911611cca195b1f60d28320",
+      "publishedIso": "2026-12-30T18:12:40Z",
+      "publishedTs": 1798654360,
+      "dateShort": "31 Des 2026",
+      "dateLong": "31 Desember 2026",
+      "releaseNotesHtml": "<p>BC Store — Toko Aplikasi Resmi Ropick: <a href=\"https://ropick.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">https://ropick.github.io/</a></p>\n<h4 class=\"rn-heading\">BC Cleaner 1.0.0 (Android 7.0+)</h4>\n<p>Rilis pertama <strong>BC Cleaner</strong> — bersihkan sampah penyebab HP lemot dengan tampilan lembut dan tenang.</p>\n<ul class=\"rn-list\">\n<li><strong>6 kategori sampah</strong>: cache aplikasi, berkas sementara &amp; gagal unduh lama, cache miniatur galeri, installer APK lama, folder kosong, dan sisa folder aplikasi terhapus.</li>\n<li><strong>Aman &amp; transparan</strong>: rincian selalu ditampilkan sebelum dihapus, dengan tinjauan berkas satu per satu. Foto, video, musik, dan dokumen pribadi tidak pernah ikut terhapus.</li>\n<li><strong>File Besar (≥20 MB)</strong> di luar folder data aplikasi — tidak ada yang dipilih otomatis.</li>\n<li><strong>Cache aplikasi lainnya (opsional)</strong> lewat Akses Penggunaan, menuju tombol resmi <em>Hapus cache</em> Android.</li>\n<li><strong>Dua cara akses</strong>: Akses Semua File atau pilih folder lewat SAF.</li>\n<li><strong>Update otomatis</strong>: verifikasi <code>update.json</code> + checksum SHA-256, menimpa versi lama tanpa uninstall.</li>\n<li>Tanpa iklan, tanpa pelacak, tanpa izin SMS/kontak/telepon. Pemindaian 100% di perangkat.</li>\n</ul>\n<p>Rilis: <a href=\"https://github.com/ropick/bc-cleaner-releases/releases/latest\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/ropick/bc-cleaner-releases/releases/latest</a></p>",
+      "releaseNotesRaw": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\n\n## BC Cleaner 1.0.0 (Android 7.0+)\n\nRilis pertama **BC Cleaner** — bersihkan sampah penyebab HP lemot dengan tampilan lembut dan tenang.\n\n- **6 kategori sampah**: cache aplikasi, berkas sementara & gagal unduh lama, cache miniatur galeri, installer APK lama, folder kosong, dan sisa folder aplikasi terhapus.\n- **Aman & transparan**: rincian selalu ditampilkan sebelum dihapus, dengan tinjauan berkas satu per satu. Foto, video, musik, dan dokumen pribadi tidak pernah ikut terhapus.\n- **File Besar (≥20 MB)** di luar folder data aplikasi — tidak ada yang dipilih otomatis.\n- **Cache aplikasi lainnya (opsional)** lewat Akses Penggunaan, menuju tombol resmi *Hapus cache* Android.\n- **Dua cara akses**: Akses Semua File atau pilih folder lewat SAF.\n- **Update otomatis**: verifikasi `update.json` + checksum SHA-256, menimpa versi lama tanpa uninstall.\n- Tanpa iklan, tanpa pelacak, tanpa izin SMS/kontak/telepon. Pemindaian 100% di perangkat.\n\nRilis: https://github.com/ropick/bc-cleaner-releases/releases/latest\n",
+      "releasePageUrl": "https://github.com/ropick/bc-cleaner-releases/releases/tag/v1.0.0",
+      "releaseRepo": "ropick/bc-cleaner-releases",
+      "discoveredIcon": "",
+      "discoveredImages": [],
+      "platform": "android",
+      "fileExtLabel": "APK",
+      "downloadLabel": "Download APK",
+      "osName": "Android",
+      "osShort": "Android 7.0+",
+      "osMin": "7.0 (API 24)",
+      "osVerShort": "7.0+",
+      "osRowLabel": "Minimum Android",
+      "searchPlatformKw": "android apk hp handphone stb tv android tv"
     }
   ]
 }

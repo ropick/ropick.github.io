@@ -12,11 +12,12 @@ sekali klik, dan tombol donasi (QRIS / Sociabuzz).
 1. **BC Browser** — `ropick/bcbrowser-releases` (Browser + VPN WARP, Android)
 2. **BC VPN** — `ropick/bc-vpn-releases` (VPN WireGuard murni STB/TV & HP, Android)
 3. **OneKey Pro** — `ropick/YD1KTP-OneKey-Pro-` (Logbook QSO radio amatir, **Windows `.exe`**, aplikasi kurasi terbuka)
-4. **Otomatis (Android saja)** — repo publik lain milik `ropick` yang menerbitkan GitHub Release ber-`.apk`
+4. **BC Cleaner** — `ropick/bc-cleaner-releases` (Pembersih sampah Android bertampilan lembut, sumber tertutup, kategori `Alat`)
+5. **Otomatis (Android saja)** — repo publik lain milik `ropick` yang menerbitkan GitHub Release ber-`.apk`
    akan ikut tampil otomatis sebagai kartu aplikasi tambahan (kecuali yang tercantum di `ignoreRepos`).
 
 > **Privasi source code:** Auto-discovery hanya mencari paket `.apk` di GitHub Releases publik.
-> Untuk aplikasi Android sumber tertutup (BC Browser, BC VPN), kode sumber tetap berada di repositori privat
+> Untuk aplikasi Android sumber tertutup (BC Browser, BC VPN, BC Cleaner), kode sumber tetap berada di repositori privat
 > dan **tidak pernah** disalin atau ditautkan ke BC Store. Aplikasi terkurasi lain (mis. OneKey Pro yang
 > memang open source) cukup didaftarkan manual di `apps.json` dengan `platform` & `assetExtensions`.
 
