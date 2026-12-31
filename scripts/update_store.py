@@ -581,7 +581,6 @@ def render_card(app: dict) -> str:
     </a>
     <div class="app-card-titles">
       <h3 class="app-card-name"><a href="#app-{app_id}">{e(app['name'])} <span class="title-os">({os_label})</span></a></h3>
-      <p class="app-card-tagline">{e(app['tagline'])}</p>
       <div class="app-badges">
         <span class="badge badge-version">{version_label}</span>
         <span class="badge badge-category">{e(app['category'])}</span>
@@ -592,7 +591,6 @@ def render_card(app: dict) -> str:
     {preview_inner}
     {count_badge}
   </a>
-  <p class="app-short-desc">{e(app['shortDesc'])}</p>
   <div class="app-meta-strip">
     <span>{meta_size}</span>
     <span class="meta-sep" aria-hidden="true">&middot;</span>
@@ -605,10 +603,6 @@ def render_card(app: dict) -> str:
       {svg_icon('download')}<span>{e(app.get('downloadLabel') or 'Download APK')}</span>
     </a>
     <a class="btn btn-secondary" href="#app-{app_id}">Detail</a>
-  </div>
-  <div class="app-card-foot">
-    <a href="#app-{app_id}" class="sha-pill" title="Lihat hash SHA-256 dan info lengkap">{svg_icon('shield')}<span>{'SHA-256 terverifikasi' if app.get('sha256') else 'File rilis resmi GitHub'}</span></a>
-    <a class="foot-link" href="{e(app['releasesPage'])}" target="_blank" rel="noopener noreferrer">GitHub{svg_icon('external', 'icon icon-xs')}</a>
   </div>
 </article>"""
 
