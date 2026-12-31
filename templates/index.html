@@ -210,13 +210,19 @@
       </div>
     </div>
 
-    <!-- Panduan Memasang & Update -->
-    <section class="guide-section" id="panduan" aria-labelledby="guide-title">
-      <div class="container">
-        <div class="section-head-center">
-          <span class="section-eyebrow">MUDAH &amp; CEPAT</span>
-          <h2 id="guide-title" class="section-title">Cara Memasang &amp; Update Aplikasi</h2>
-          <p class="section-subtitle">Panduan singkat untuk HP Android, STB / Android TV, maupun PC / Laptop Windows.</p>
+    <!-- Panduan Memasang & Update (popup) -->
+    <div class="modal info-modal guide-modal" id="panduan" role="dialog" aria-modal="true" aria-labelledby="guide-title" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-card info-modal-card" role="document">
+        <div class="modal-head detail-modal-head">
+          <div>
+            <p class="modal-eyebrow">MUDAH &amp; CEPAT</p>
+            <h3 id="guide-title" class="modal-title">Cara Memasang &amp; Update Aplikasi</h3>
+            <p class="section-subtitle" style="margin-top:6px;">Panduan singkat untuk HP Android, STB / Android TV, maupun PC / Laptop Windows.</p>
+          </div>
+          <button type="button" class="modal-close" data-close-modal aria-label="Tutup panduan">
+            <svg class="icon icon-xs" aria-hidden="true"><use href="#i-close"></use></svg><span>Tutup</span>
+          </button>
         </div>
 
         <div class="steps-grid">
@@ -296,11 +302,23 @@
           </div>
         </div>
       </div>
-    </section>
+      </div>
+    </div>
 
-    <!-- Bagian Donasi -->
-    <section class="donate-section" id="donasi" aria-labelledby="donate-title">
-      <div class="container">
+    <!-- Donasi (popup) -->
+    <div class="modal info-modal donate-modal" id="donasi" role="dialog" aria-modal="true" aria-labelledby="donate-title" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-card info-modal-card" role="document">
+        <div class="modal-head detail-modal-head">
+          <div>
+            <p class="modal-eyebrow">DUKUNG PENGEMBANG INDIE</p>
+            <h3 id="donate-title" class="modal-title">Dukung BC Store</h3>
+          </div>
+          <button type="button" class="modal-close" data-close-modal aria-label="Tutup donasi">
+            <svg class="icon icon-xs" aria-hidden="true"><use href="#i-close"></use></svg><span>Tutup</span>
+          </button>
+        </div>
+        <div class="modal-body-pad">
         <div class="donate-card">
           <div class="donate-qr-side">
             <button type="button" class="qris-thumb-btn" data-open-qris="1" aria-label="Perbesar kode QRIS donasi">
@@ -332,7 +350,9 @@
           </div>
         </div>
       </div>
-    </section>
+        </div>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">

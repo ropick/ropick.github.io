@@ -2050,6 +2050,25 @@ code {
 .detail-modal .app-detail { margin: 0; }
 .detail-modal #app-details-list { display: block; }
 
+/* Info modals (panduan / donasi) */
+.info-modal-card {
+  position: relative;
+  z-index: 1;
+  width: min(1120px, 96vw);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #0f1a2f;
+  border: 1px solid var(--border-strong);
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.95);
+  text-align: left;
+}
+.info-modal-card .container { padding: 0; max-width: none; }
+.info-modal-card .donate-card { margin: 0; }
+.info-modal .section-head-center { margin-bottom: 20px; }
+.modal-body-pad { padding: 4px 0; }
+
 /* Lightbox */
 .lightbox-figure {
   position: relative;

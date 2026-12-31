@@ -198,10 +198,14 @@
     window.addEventListener('hashchange', function () {
       syncSelectedFromHash();
       applyFilters();
+      var h = (window.location.hash || '').replace(/^#/, '');
       if (selectedDetailId && detailsContainer) {
         openModal(detailsContainer);
         var el = document.getElementById('app-' + selectedDetailId);
         if (el) el.scrollIntoView({ block: 'start' });
+      } else if (h === 'panduan' || h === 'donasi') {
+        var m = document.getElementById(h);
+        if (m) openModal(m);
       }
     });
 
@@ -211,6 +215,12 @@
       openModal(detailsContainer);
       var initEl = document.getElementById('app-' + selectedDetailId);
       if (initEl) initEl.scrollIntoView({ block: 'start' });
+    } else {
+      var initHash = (window.location.hash || '').replace(/^#/, '');
+      if (initHash === 'panduan' || initHash === 'donasi') {
+        var initModal = document.getElementById(initHash);
+        if (initModal) openModal(initModal);
+      }
     }
 
     /* ---------------- Modal umum ---------------- */
@@ -219,6 +229,10 @@
 
     function openModal(modal) {
       if (!modal) return;
+      if (activeModal && activeModal !== modal) {
+        activeModal.hidden = true;
+        if (activeModal.id === 'detail-aplikasi') { selectedDetailId = null; applyFilters(); }
+      }
       lastFocused = document.activeElement;
       modal.hidden = false;
       activeModal = modal;
@@ -234,11 +248,14 @@
       document.body.classList.remove('modal-open');
       if (modal.id === 'detail-aplikasi') {
         selectedDetailId = null;
-        // bersihkan hash agar tidak langsung terbuka lagi
         if (history && history.pushState) {
           history.pushState(null, '', window.location.pathname + window.location.search);
         }
         applyFilters();
+      } else if (modal.id === 'panduan' || modal.id === 'donasi') {
+        if (history && history.pushState) {
+          history.pushState(null, '', window.location.pathname + window.location.search);
+        }
       }
       if (lastFocused && typeof lastFocused.focus === 'function') {
         try { lastFocused.focus(); } catch (e) { /* abaikan */ }
@@ -254,6 +271,20 @@
       var closeBtn = ev.target.closest('[data-close-modal]');
       if (closeBtn) {
         closeModal(closeBtn.closest('.modal'));
+      }
+    });
+
+    // Buka Panduan / Donasi sebagai popup
+    document.addEventListener('click', function (ev) {
+      var a = ev.target.closest('a[href="#panduan"], a[href="#donasi"]');
+      if (!a) return;
+      var id = a.getAttribute('href').slice(1);
+      var modal = document.getElementById(id);
+      if (!modal) return;
+      ev.preventDefault();
+      openModal(modal);
+      if (history && history.pushState) {
+        history.pushState(null, '', '#' + id);
       }
     });
 
