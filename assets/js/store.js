@@ -160,7 +160,7 @@
       });
     }
 
-    // Tampilkan detail hanya saat diminta.
+    // Tampilkan detail sebagai popup saat diminta.
     document.addEventListener('click', function (ev) {
       var link = ev.target.closest('a[href^="#app-"]');
       if (!link) return;
@@ -170,7 +170,7 @@
       if (!target) return;
 
       var needReset = false;
-      // Jika kartu/detail tersembunyi oleh filter, reset filter dulu.
+      // Jika kartu tersembunyi oleh filter, reset filter dulu.
       var card = grid ? grid.querySelector('.app-card[data-app-id="' + appId + '"]') : null;
       if (card && card.hidden) needReset = true;
       if (needReset) resetAllFilters();
@@ -179,29 +179,39 @@
       applyFilters();
 
       ev.preventDefault();
-      // update hash tanpa loncat paksa default, lalu scroll halus
       if (history && history.pushState) {
         history.pushState(null, '', '#app-' + appId);
       } else {
         window.location.hash = '#app-' + appId;
       }
+      openModal(detailsContainer);
       window.requestAnimationFrame(function () {
+        if (detailsContainer) detailsContainer.scrollTop = 0;
         var el = document.getElementById(targetId);
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (el && el.scrollIntoView) {
+          // modal content is already at top; keep visible
+          el.scrollIntoView({ block: 'start' });
+        }
       });
     });
 
     window.addEventListener('hashchange', function () {
       syncSelectedFromHash();
       applyFilters();
-      if (selectedDetailId) {
+      if (selectedDetailId && detailsContainer) {
+        openModal(detailsContainer);
         var el = document.getElementById('app-' + selectedDetailId);
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (el) el.scrollIntoView({ block: 'start' });
       }
     });
 
     syncSelectedFromHash();
     applyFilters();
+    if (selectedDetailId && detailsContainer) {
+      openModal(detailsContainer);
+      var initEl = document.getElementById('app-' + selectedDetailId);
+      if (initEl) initEl.scrollIntoView({ block: 'start' });
+    }
 
     /* ---------------- Modal umum ---------------- */
     var activeModal = null;
@@ -222,6 +232,14 @@
       modal.hidden = true;
       if (activeModal === modal) activeModal = null;
       document.body.classList.remove('modal-open');
+      if (modal.id === 'detail-aplikasi') {
+        selectedDetailId = null;
+        // bersihkan hash agar tidak langsung terbuka lagi
+        if (history && history.pushState) {
+          history.pushState(null, '', window.location.pathname + window.location.search);
+        }
+        applyFilters();
+      }
       if (lastFocused && typeof lastFocused.focus === 'function') {
         try { lastFocused.focus(); } catch (e) { /* abaikan */ }
       }

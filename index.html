@@ -356,12 +356,18 @@
       </div>
     </section>
 
-    <!-- Detail Lengkap Tiap Aplikasi (muncul hanya saat tombol Detail diklik) -->
-    <div class="details-wrapper" id="detail-aplikasi" hidden>
-      <div class="container">
-        <div class="details-intro">
-          <h2 class="section-title">Detail &amp; Pratinjau Aplikasi</h2>
-          <p class="section-subtitle">Informasi lengkap, galeri tampilan layar, fitur, dan catatan rilis setiap aplikasi.</p>
+    <!-- Detail aplikasi (popup, muncul saat tombol Detail diklik) -->
+    <div class="modal detail-modal" id="detail-aplikasi" role="dialog" aria-modal="true" aria-label="Detail aplikasi" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-card detail-modal-card" role="document">
+        <div class="modal-head detail-modal-head">
+          <div>
+            <p class="modal-eyebrow">BC Store</p>
+            <h3 class="modal-title">Detail Aplikasi</h3>
+          </div>
+          <button type="button" class="modal-close" id="detail-close-btn" data-close-modal aria-label="Tutup detail">
+            <svg class="icon icon-xs" aria-hidden="true"><use href="#i-close"></use></svg><span>Tutup</span>
+          </button>
         </div>
         <div id="app-details-list">
           
@@ -1090,7 +1096,7 @@
       <div class="footer-meta">
         <h4>Status Katalog</h4>
         <p>Sinkronisasi otomatis dengan GitHub Releases setiap 6 jam via GitHub Actions.</p>
-        <p class="sync-time">Terakhir diperbarui:<br><strong>31 Desember 2026, 12.10 WIB</strong></p>
+        <p class="sync-time">Terakhir diperbarui:<br><strong>31 Desember 2026, 12.13 WIB</strong></p>
       </div>
     </div>
     <div class="footer-bottom">

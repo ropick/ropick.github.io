@@ -1994,6 +1994,62 @@ code {
   width: 100%;
 }
 
+/* Detail modal */
+.detail-modal-card {
+  position: relative;
+  z-index: 1;
+  width: min(1120px, 96vw);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #0f1a2f;
+  border: 1px solid var(--border-strong);
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.95);
+  text-align: left;
+}
+.detail-modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  position: sticky;
+  top: 0;
+  background: #0f1a2f;
+  padding-bottom: 10px;
+  z-index: 2;
+}
+.modal-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue-light);
+  margin: 0 0 4px;
+}
+.modal-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin: 0;
+}
+.modal-close {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border-strong);
+  background: rgba(255,255,255,0.04);
+  color: var(--text-soft);
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+.modal-close:hover { background: rgba(255,255,255,0.08); color: var(--text); }
+.detail-modal .app-detail { margin: 0; }
+.detail-modal #app-details-list { display: block; }
+
 /* Lightbox */
 .lightbox-figure {
   position: relative;
