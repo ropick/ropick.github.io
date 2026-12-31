@@ -23,6 +23,17 @@
     });
 
     var state = { query: '', category: 'all', sort: 'featured' };
+    var selectedDetailId = null;
+
+    function syncSelectedFromHash() {
+      var hash = (window.location.hash || '').replace(/^#/, '');
+      if (hash.indexOf('app-') === 0) {
+        selectedDetailId = hash.slice(4);
+      } else if (hash === 'detail-aplikasi' && !selectedDetailId) {
+        // Jika pengguna membuka tautan "Detail Aplikasi", tampilkan aplikasi pertama.
+        selectedDetailId = cards.length ? cards[0].getAttribute('data-app-id') : null;
+      }
+    }
 
     function applyFilters() {
       var visibleMap = {};
@@ -40,9 +51,12 @@
         if (visible) visibleCount++;
       });
 
+      // Tampilkan detail hanya saat diminta (klik Detail / hash #app-...),
+      // bukan semua sekaligus di beranda.
+      var showDetail = !!(selectedDetailId && visibleMap[selectedDetailId]);
       detailSections.forEach(function (sec) {
         var id = sec.getAttribute('data-app-id');
-        sec.hidden = !visibleMap[id];
+        sec.hidden = !(showDetail && id === selectedDetailId);
       });
 
       // Urutkan kartu di dalam grid
@@ -75,7 +89,7 @@
 
       if (emptyState) emptyState.hidden = visibleCount > 0;
       if (grid) grid.hidden = visibleCount === 0;
-      if (detailsContainer) detailsContainer.hidden = visibleCount === 0;
+      if (detailsContainer) detailsContainer.hidden = !showDetail;
 
       if (statusEl) {
         if (!state.query && state.category === 'all') {
@@ -146,21 +160,47 @@
       });
     }
 
-    // Jika pengguna mengeklik tautan ke detail yang sedang tersembunyi oleh filter, reset filter dulu.
+    // Tampilkan detail hanya saat diminta.
     document.addEventListener('click', function (ev) {
       var link = ev.target.closest('a[href^="#app-"]');
       if (!link) return;
       var targetId = link.getAttribute('href').slice(1);
+      var appId = targetId.replace(/^app-/, '');
       var target = document.getElementById(targetId);
-      if (target && target.hidden) {
-        resetAllFilters();
-        ev.preventDefault();
-        window.requestAnimationFrame(function () {
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        });
+      if (!target) return;
+
+      var needReset = false;
+      // Jika kartu/detail tersembunyi oleh filter, reset filter dulu.
+      var card = grid ? grid.querySelector('.app-card[data-app-id="' + appId + '"]') : null;
+      if (card && card.hidden) needReset = true;
+      if (needReset) resetAllFilters();
+
+      selectedDetailId = appId;
+      applyFilters();
+
+      ev.preventDefault();
+      // update hash tanpa loncat paksa default, lalu scroll halus
+      if (history && history.pushState) {
+        history.pushState(null, '', '#app-' + appId);
+      } else {
+        window.location.hash = '#app-' + appId;
+      }
+      window.requestAnimationFrame(function () {
+        var el = document.getElementById(targetId);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    window.addEventListener('hashchange', function () {
+      syncSelectedFromHash();
+      applyFilters();
+      if (selectedDetailId) {
+        var el = document.getElementById('app-' + selectedDetailId);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     });
 
+    syncSelectedFromHash();
     applyFilters();
 
     /* ---------------- Modal umum ---------------- */
