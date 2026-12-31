@@ -1072,6 +1072,8 @@ code {
   box-shadow: var(--shadow-card);
   position: relative;
   overflow: hidden;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .app-detail::before {
@@ -1173,7 +1175,12 @@ code {
   padding: 2px 6px;
   border-radius: 6px;
   font-size: 0.78rem;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
+.detail-actions .btn { white-space: normal; text-align: center; }
+.detail-title-row h2, .detail-tagline, .file-caption, .release-notes, .about-text, .feature-list li span { overflow-wrap: anywhere; word-break: break-word; }
+.detail-hero-main, .detail-main-col, .detail-side-col, .about-block, .whatsnew-block { min-width: 0; }
 
 /* Galeri screenshot */
 .gallery {
@@ -2376,4 +2383,22 @@ code {
   .gallery-track {
     scroll-behavior: auto;
   }
+}
+
+/* Mobile modal/detail fixes */
+@media (max-width: 680px) {
+  .detail-modal-card,
+  .info-modal-card {
+    width: 96vw;
+    max-height: 94vh;
+    padding: 12px;
+    border-radius: 18px;
+  }
+  .detail-modal .app-detail {
+    padding: 16px 12px;
+  }
+  .detail-modal-head { padding-bottom: 8px; margin-bottom: 10px; }
+  .modal-title { font-size: 1.1rem; }
+  .detail-quick-meta { gap: 6px; font-size: 0.82rem; }
+  .file-caption { font-size: 0.74rem; }
 }
