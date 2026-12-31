@@ -1,9 +1,9 @@
 {
   "store": "BC Store",
   "url": "https://ropick.github.io/",
-  "generatedAt": "2026-12-31T06:36:57.275367+07:00",
-  "generatedLabel": "31 Desember 2026, 06.36 WIB",
-  "count": 4,
+  "generatedAt": "2026-12-31T11:46:55.474485+07:00",
+  "generatedLabel": "31 Desember 2026, 11.46 WIB",
+  "count": 5,
   "apps": [
     {
       "id": "bcbrowser",
@@ -297,6 +297,80 @@
       "releaseNotesRaw": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\n\n## BC Cleaner 1.0.0 (Android 7.0+)\n\nRilis pertama **BC Cleaner** — bersihkan sampah penyebab HP lemot dengan tampilan lembut dan tenang.\n\n- **6 kategori sampah**: cache aplikasi, berkas sementara & gagal unduh lama, cache miniatur galeri, installer APK lama, folder kosong, dan sisa folder aplikasi terhapus.\n- **Aman & transparan**: rincian selalu ditampilkan sebelum dihapus, dengan tinjauan berkas satu per satu. Foto, video, musik, dan dokumen pribadi tidak pernah ikut terhapus.\n- **File Besar (≥20 MB)** di luar folder data aplikasi — tidak ada yang dipilih otomatis.\n- **Cache aplikasi lainnya (opsional)** lewat Akses Penggunaan, menuju tombol resmi *Hapus cache* Android.\n- **Dua cara akses**: Akses Semua File atau pilih folder lewat SAF.\n- **Update otomatis**: verifikasi `update.json` + checksum SHA-256, menimpa versi lama tanpa uninstall.\n- Tanpa iklan, tanpa pelacak, tanpa izin SMS/kontak/telepon. Pemindaian 100% di perangkat.\n\nRilis: https://github.com/ropick/bc-cleaner-releases/releases/latest\n",
       "releasePageUrl": "https://github.com/ropick/bc-cleaner-releases/releases/tag/v1.0.0",
       "releaseRepo": "ropick/bc-cleaner-releases",
+      "discoveredIcon": "",
+      "discoveredImages": [],
+      "platform": "android",
+      "fileExtLabel": "APK",
+      "downloadLabel": "Download APK",
+      "osName": "Android",
+      "osShort": "Android 7.0+",
+      "osMin": "7.0 (API 24)",
+      "osVerShort": "7.0+",
+      "osRowLabel": "Minimum Android",
+      "searchPlatformKw": "android apk hp handphone stb tv android tv"
+    },
+    {
+      "id": "bcinfo",
+      "name": "BC Info",
+      "tagline": "Info HP lengkap, tampil tenang — bantu kelola perangkat dengan jelas",
+      "category": "Alat",
+      "accent": "#4F93B8",
+      "releaseRepos": [
+        "ropick/bc-info-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bc-info-releases/releases",
+      "icon": "assets/icons/bcinfo.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bcinfo-1.png",
+          "alt": "Tampilan utama BC Info menampilkan ringkasan perangkat, penyimpanan, dan info baterai"
+        },
+        {
+          "src": "assets/screenshots/bcinfo-2.png",
+          "alt": "Daftar aplikasi terpasang di BC Info dengan pencarian dan fitur salin/bagikan info perangkat"
+        }
+      ],
+      "packageName": "com.ropick.bcinfo",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "HP Android",
+      "shortDesc": "Aplikasi info HP lengkap untuk memantau perangkat Android: spesifikasi, RAM/penyimpanan, baterai, layar, jaringan, sensor, dan daftar aplikasi — ringan, tanpa iklan.",
+      "description": [
+        "BC Info membantu kamu melihat informasi HP secara lengkap dalam tampilan yang lembut dan mudah dibaca. Semua data penting perangkat ditampilkan di satu tempat: merek/model, versi Android, CPU, RAM dan penyimpanan, baterai, layar, jaringan, sensor, hingga kamera.",
+        "BC Info juga menampilkan daftar aplikasi terpasang (pengguna dan sistem) dengan pencarian, serta pintasan ke halaman info aplikasi resmi Android. Semua informasi dibaca secara lokal di perangkat — tanpa akun, tanpa pelacak, tanpa iklan."
+      ],
+      "features": [
+        "Info perangkat lengkap: merek/model, Android/SDK, build ID, patch keamanan, dan waktu aktif (uptime).",
+        "CPU & memori: ABI/arsitektur, jumlah inti, kecepatan CPU, RAM terpakai/sisa, serta penyimpanan terpakai/sisa.",
+        "Baterai, layar, jaringan, sensor, dan kamera ditampilkan jelas dalam kartu yang rapi.",
+        "Daftar aplikasi terpasang (user/sistem) dengan pencarian dan pintasan ke info aplikasi resmi Android.",
+        "Salin & bagikan ringkasan info perangkat untuk kebutuhan cek/dukungan.",
+        "Update otomatis dari repositori rilis resmi dengan verifikasi SHA-256, plus pintasan ke BC Store dan donasi QRIS.",
+        "100% dibaca lokal di perangkat — tanpa iklan, tanpa akun, tanpa pelacak."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "BC Info memeriksa update otomatis dari repositori rilis resmi (update.json) dan memverifikasi checksum SHA-256 APK sebelum memasang. Seluruh versi rilis ditandatangani dengan satu kunci rilis yang tetap, sehingga update menimpa versi lama langsung tanpa uninstall.",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "apkName": "bcinfo.apk",
+      "apkUrl": "https://github.com/ropick/bc-info-releases/releases/download/v1.0.0/bcinfo.apk",
+      "apkSizeBytes": 4864559,
+      "fileName": "bcinfo.apk",
+      "fileUrl": "https://github.com/ropick/bc-info-releases/releases/download/v1.0.0/bcinfo.apk",
+      "fileSizeBytes": 4864559,
+      "fileExt": "apk",
+      "sizeFormatted": "4,9 MB",
+      "sha256": "89c21e337e2da74aecbb93d1c35ea7638ab0f655948c6e0dc4780475b66acea5",
+      "publishedIso": "2026-12-31T04:43:16Z",
+      "publishedTs": 1798692196,
+      "dateShort": "31 Des 2026",
+      "dateLong": "31 Desember 2026",
+      "releaseNotesHtml": "<p>BC Store — Toko Aplikasi Resmi Ropick: <a href=\"https://ropick.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">https://ropick.github.io/</a></p>\n<h4 class=\"rn-heading\">BC Info 1.0.0 (Android 7.0+)</h4>\n<p>Rilis pertama <strong>BC Info</strong> — lihat info HP lengkap untuk memantau dan mengelola perangkat dengan tampilan lembut.</p>\n<ul class=\"rn-list\">\n<li><strong>Info lengkap perangkat</strong>: merek/model, Android &amp; SDK, patch keamanan, CPU/ABI, RAM &amp; penyimpanan (terpakai/sisa), baterai (level, status, suhu, kesehatan), layar, jaringan/IP, sensor, dan kamera.</li>\n<li><strong>Daftar aplikasi terpasang</strong> (user/sistem) dengan pencarian dan pintasan ke info aplikasi resmi Android.</li>\n<li><strong>Salin &amp; bagikan</strong> ringkasan info perangkat.</li>\n<li><strong>Update otomatis</strong>: verifikasi <code>update.json</code> + checksum SHA-256, menimpa versi lama tanpa uninstall.</li>\n<li>Tanpa akun, tanpa pelacak, tanpa iklan. Semua data dibaca lokal di perangkat.</li>\n</ul>\n<p>Rilis: <a href=\"https://github.com/ropick/bc-info-releases/releases/latest\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/ropick/bc-info-releases/releases/latest</a></p>",
+      "releaseNotesRaw": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\n\n## BC Info 1.0.0 (Android 7.0+)\n\nRilis pertama **BC Info** — lihat info HP lengkap untuk memantau dan mengelola perangkat dengan tampilan lembut.\n\n- **Info lengkap perangkat**: merek/model, Android & SDK, patch keamanan, CPU/ABI, RAM & penyimpanan (terpakai/sisa), baterai (level, status, suhu, kesehatan), layar, jaringan/IP, sensor, dan kamera.\n- **Daftar aplikasi terpasang** (user/sistem) dengan pencarian dan pintasan ke info aplikasi resmi Android.\n- **Salin & bagikan** ringkasan info perangkat.\n- **Update otomatis**: verifikasi `update.json` + checksum SHA-256, menimpa versi lama tanpa uninstall.\n- Tanpa akun, tanpa pelacak, tanpa iklan. Semua data dibaca lokal di perangkat.\n\nRilis: https://github.com/ropick/bc-info-releases/releases/latest\n",
+      "releasePageUrl": "https://github.com/ropick/bc-info-releases/releases/tag/v1.0.0",
+      "releaseRepo": "ropick/bc-info-releases",
       "discoveredIcon": "",
       "discoveredImages": [],
       "platform": "android",

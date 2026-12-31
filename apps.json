@@ -12,7 +12,9 @@
     "ropick/bcbrowser-updates",
     "ropick/bgtube-releases",
     "ropick/bc-cleaner",
-    "ropick/bc-cleaner-releases"
+    "ropick/bc-cleaner-releases",
+    "ropick/bc-info",
+    "ropick/bc-info-releases"
   ],
   "categoryOrder": [
     "Browser",
@@ -209,6 +211,50 @@
         "type": "qris"
       },
       "updateNote": "BC Cleaner memeriksa update otomatis dari repositori rilis resmi (update.json) dan memverifikasi checksum SHA-256 APK sebelum memasang. Seluruh versi rilis ditandatangani dengan satu kunci rilis yang tetap, sehingga update menimpa versi lama langsung tanpa uninstall dan pengaturan tetap aman."
+    },
+    {
+      "id": "bcinfo",
+      "name": "BC Info",
+      "tagline": "Info HP lengkap, tampil tenang — bantu kelola perangkat dengan jelas",
+      "category": "Alat",
+      "accent": "#4F93B8",
+      "releaseRepos": [
+        "ropick/bc-info-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bc-info-releases/releases",
+      "icon": "assets/icons/bcinfo.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bcinfo-1.png",
+          "alt": "Tampilan utama BC Info menampilkan ringkasan perangkat, penyimpanan, dan info baterai"
+        },
+        {
+          "src": "assets/screenshots/bcinfo-2.png",
+          "alt": "Daftar aplikasi terpasang di BC Info dengan pencarian dan fitur salin/bagikan info perangkat"
+        }
+      ],
+      "packageName": "com.ropick.bcinfo",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "HP Android",
+      "shortDesc": "Aplikasi info HP lengkap untuk memantau perangkat Android: spesifikasi, RAM/penyimpanan, baterai, layar, jaringan, sensor, dan daftar aplikasi — ringan, tanpa iklan.",
+      "description": [
+        "BC Info membantu kamu melihat informasi HP secara lengkap dalam tampilan yang lembut dan mudah dibaca. Semua data penting perangkat ditampilkan di satu tempat: merek/model, versi Android, CPU, RAM dan penyimpanan, baterai, layar, jaringan, sensor, hingga kamera.",
+        "BC Info juga menampilkan daftar aplikasi terpasang (pengguna dan sistem) dengan pencarian, serta pintasan ke halaman info aplikasi resmi Android. Semua informasi dibaca secara lokal di perangkat — tanpa akun, tanpa pelacak, tanpa iklan."
+      ],
+      "features": [
+        "Info perangkat lengkap: merek/model, Android/SDK, build ID, patch keamanan, dan waktu aktif (uptime).",
+        "CPU & memori: ABI/arsitektur, jumlah inti, kecepatan CPU, RAM terpakai/sisa, serta penyimpanan terpakai/sisa.",
+        "Baterai, layar, jaringan, sensor, dan kamera ditampilkan jelas dalam kartu yang rapi.",
+        "Daftar aplikasi terpasang (user/sistem) dengan pencarian dan pintasan ke info aplikasi resmi Android.",
+        "Salin & bagikan ringkasan info perangkat untuk kebutuhan cek/dukungan.",
+        "Update otomatis dari repositori rilis resmi dengan verifikasi SHA-256, plus pintasan ke BC Store dan donasi QRIS.",
+        "100% dibaca lokal di perangkat — tanpa iklan, tanpa akun, tanpa pelacak."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "BC Info memeriksa update otomatis dari repositori rilis resmi (update.json) dan memverifikasi checksum SHA-256 APK sebelum memasang. Seluruh versi rilis ditandatangani dengan satu kunci rilis yang tetap, sehingga update menimpa versi lama langsung tanpa uninstall."
     }
   ]
 }
