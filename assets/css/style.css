@@ -2421,25 +2421,25 @@ code {
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --bg: #f5f7fb;
-  --bg-alt: #edf1f8;
-  --surface: #ffffff;
-  --surface-2: #f2f5fb;
-  --surface-3: #e5ebf5;
-  --border: rgba(51, 65, 85, 0.12);
-  --border-strong: rgba(51, 65, 85, 0.2);
-  --text: #1e293b;
-  --text-muted: #5b6b82;
-  --text-soft: #3f4d63;
-  --blue: #4f8df5;
-  --blue-strong: #2f6fdd;
-  --blue-light: #2563eb;
-  --emerald: #0e9f6e;
-  --emerald-light: #047857;
-  --rose: #e11d48;
-  --rose-light: #be123c;
-  --amber: #b45309;
-  --shadow-card: 0 16px 36px -24px rgba(30, 41, 59, 0.35);
+  --bg: #e9e5dd;
+  --bg-alt: #e1ddd4;
+  --surface: #f4f1ea;
+  --surface-2: #ebe7df;
+  --surface-3: #dedad0;
+  --border: rgba(66, 58, 47, 0.14);
+  --border-strong: rgba(66, 58, 47, 0.24);
+  --text: #322f2a;
+  --text-muted: #67635a;
+  --text-soft: #45413a;
+  --blue: #5b93ee;
+  --blue-strong: #3b74d6;
+  --blue-light: #2d67cc;
+  --emerald: #178f68;
+  --emerald-light: #0d7a58;
+  --rose: #d92b52;
+  --rose-light: #b81c40;
+  --amber: #a85a10;
+  --shadow-card: 0 14px 32px -24px rgba(58, 48, 36, 0.35);
 }
 
 /* Switch tema di header */
@@ -2507,8 +2507,8 @@ code {
 }
 
 .theme-switch[aria-checked="true"] .theme-switch-track {
-  background: #fff7e6;
-  border-color: rgba(245, 158, 11, 0.45);
+  background: #f4ead4;
+  border-color: rgba(180, 120, 30, 0.4);
 }
 
 /* ---------- Penyesuaian permukaan & teks versi terang ---------- */
@@ -2522,7 +2522,7 @@ code {
 }
 
 [data-theme="light"] .site-header {
-  background: rgba(255, 255, 255, 0.86);
+  background: rgba(243, 240, 233, 0.92);
 }
 
 [data-theme="light"] .header-search input::placeholder {
@@ -2530,7 +2530,7 @@ code {
 }
 
 [data-theme="light"] .header-search input:focus {
-  background: #ffffff;
+  background: #f7f5ef;
   border-color: rgba(37, 99, 235, 0.55);
   box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
 }
@@ -2571,13 +2571,13 @@ code {
 }
 
 [data-theme="light"] .showcase-card {
-  background: linear-gradient(160deg, #ffffff, #f2f7ff);
+  background: linear-gradient(160deg, #f6f4ee, #eef0f0);
   border-color: rgba(59, 130, 246, 0.18);
   box-shadow: 0 24px 50px -30px rgba(30, 41, 59, 0.35), 0 0 50px -28px rgba(59, 130, 246, 0.35);
 }
 
 [data-theme="light"] .hero-app-pill {
-  background: rgba(255, 255, 255, 0.75);
+  background: rgba(247, 245, 239, 0.8);
   border-color: rgba(51, 65, 85, 0.1);
 }
 
@@ -2607,7 +2607,7 @@ code {
 }
 
 [data-theme="light"] .app-card {
-  background: linear-gradient(180deg, #ffffff 0%, #fbfcfe 100%);
+  background: linear-gradient(180deg, #f4f1ea 0%, #eeeae2 100%);
   border-color: rgba(51, 65, 85, 0.1);
 }
 
@@ -2641,7 +2641,7 @@ code {
 }
 
 [data-theme="light"] .app-detail {
-  background: linear-gradient(180deg, #ffffff 0%, #fbfcfe 100%);
+  background: linear-gradient(180deg, #f4f1ea 0%, #eeeae2 100%);
 }
 
 [data-theme="light"] .detail-icon {
@@ -2683,7 +2683,7 @@ code {
 }
 
 [data-theme="light"] .donate-card {
-  background: linear-gradient(135deg, #fff5f7 0%, #f5f7ff 60%, #eef8ff 100%);
+  background: linear-gradient(135deg, #f5edea 0%, #efeee8 60%, #eaf0ee 100%);
   border-color: rgba(244, 63, 94, 0.18);
 }
 
@@ -2705,7 +2705,7 @@ code {
 [data-theme="light"] .detail-modal-card,
 [data-theme="light"] .detail-modal-head,
 [data-theme="light"] .info-modal-card {
-  background: #ffffff;
+  background: #f2efe8;
 }
 
 [data-theme="light"] .qris-card,
@@ -2729,7 +2729,7 @@ code {
 }
 
 [data-theme="light"] .lightbox-figure img {
-  background: #ffffff;
+  background: #f2efe8;
   box-shadow: 0 30px 80px -30px rgba(30, 41, 59, 0.45);
 }
 
