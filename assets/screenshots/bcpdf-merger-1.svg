@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#F6F4FB"/>
+  <rect x="0" y="0" width="1200" height="90" fill="#5445C4"/>
+  <text x="40" y="58" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700" fill="#fff">BC PDF Merger</text>
+  <rect x="30" y="120" width="150" height="50" rx="10" fill="#7A6AE6"/><text x="105" y="153" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#fff" text-anchor="middle">Tambah PDF</text>
+  <rect x="195" y="120" width="150" height="50" rx="10" fill="#E9E7F8"/><text x="270" y="153" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#333" text-anchor="middle">Hapus Terpilih</text>
+  <rect x="360" y="120" width="140" height="50" rx="10" fill="#5445C4"/><text x="430" y="153" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#fff" text-anchor="middle">Gabung PDF</text>
+  <rect x="30" y="210" width="1140" height="470" rx="12" fill="#fff" stroke="#DCD7F0"/>
+  <text x="60" y="265" font-family="Consolas,monospace" font-size="24" fill="#333">C:\Dokumen\laporan-bab-1.pdf</text>
+  <text x="60" y="305" font-family="Consolas,monospace" font-size="24" fill="#333">C:\Dokumen\laporan-bab-2.pdf</text>
+  <text x="60" y="345" font-family="Consolas,monospace" font-size="24" fill="#333">C:\Dokumen\lampiran.pdf</text>
+  <text x="60" y="420" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#888">Pilih 2 PDF atau lebih, lalu klik Gabung PDF.</text>
+  <rect x="0" y="740" width="1200" height="60" fill="#E9E7F8"/>
+  <text x="40" y="778" font-family="Arial,Helvetica,sans-serif" font-size="22" fill="#444">3 file siap digabung.</text>
+</svg>

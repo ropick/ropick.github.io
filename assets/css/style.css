@@ -213,6 +213,14 @@ code {
   box-shadow: 0 12px 26px -10px rgba(59, 130, 246, 0.95);
 }
 
+.btn-download.is-disabled,
+.hero-mini-dl.is-disabled {
+  opacity: .55;
+  cursor: default;
+  pointer-events: none;
+  filter: grayscale(.2);
+}
+
 .btn-size {
   background: rgba(255, 255, 255, 0.18);
   padding: 3px 9px;

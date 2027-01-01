@@ -599,9 +599,11 @@ def render_card(app: dict) -> str:
     <span>{e(app['dateShort'])}</span>
   </div>
   <div class="app-card-actions">
-    <a class="btn btn-download" href="{e(app['apkUrl'])}" rel="noopener" title="Unduh {e(app['apkName'])} ({meta_size})">
-      {svg_icon('download')}<span>{e(app.get('downloadLabel') or 'Download APK')}</span>
-    </a>
+    {(
+      f'<a class="btn btn-download" href="{e(app["apkUrl"])}" rel="noopener" title="Unduh {e(app["apkName"])} ({meta_size})">{svg_icon("download")}<span>{e(app.get("downloadLabel") or "Download APK")}</span></a>'
+      if app.get("apkUrl") else
+      f'<span class="btn btn-download is-disabled" aria-disabled="true">{svg_icon("download")}<span>Segera hadir</span></span>'
+    )}
     <a class="btn btn-secondary" href="#app-{app_id}">Detail</a>
   </div>
 </article>"""
@@ -693,7 +695,8 @@ def render_detail(app: dict) -> str:
         f'<div class="update-note">{svg_icon("info")}<div><strong>Info pembaruan:</strong> {e(app["updateNote"])}</div></div>'
         if app.get("updateNote") else ""
     )
-    size_title = f"{app['apkSizeBytes']:,}".replace(",", ".") + " byte"
+    size_bytes = int(app.get('apkSizeBytes') or app.get('sizeBytes') or 0)
+    size_title = f"{size_bytes:,}".replace(",", ".") + " byte" if size_bytes else "-"
 
     return f"""
     <section class="app-detail" id="app-{app_id}" data-app-id="{app_id}" data-category="{e(app['category'])}" data-search="{e(search_blob(app))}" style="--app-accent:{accent}" aria-labelledby="title-{app_id}">
@@ -715,12 +718,14 @@ def render_detail(app: dict) -> str:
             <span><strong>Diperbarui</strong> {e(app['dateShort'])}</span>
           </div>
           <div class="detail-actions">
-            <a class="btn btn-download btn-lg" href="{e(app['apkUrl'])}" rel="noopener" title="Unduh {e(app['apkName'])}">
-              {svg_icon('download')}<span>{e(app.get('downloadLabel') or 'Download APK')}</span><span class="btn-size">{e(app['sizeFormatted'])}</span>
-            </a>
+            {(
+              f'<a class="btn btn-download btn-lg" href="{e(app["apkUrl"])}" rel="noopener" title="Unduh {e(app["apkName"])}">{svg_icon("download")}<span>{e(app.get("downloadLabel") or "Download APK")}</span><span class="btn-size">{e(app["sizeFormatted"])}</span></a>'
+              if app.get("apkUrl") else
+              f'<span class="btn btn-download btn-lg is-disabled" aria-disabled="true">{svg_icon("download")}<span>Segera hadir</span></span>'
+            )}
             {render_donation_buttons(app, large=True)}
           </div>
-          <p class="file-caption">File: <code>{e(app['apkName'])}</code> &middot; Tag {e(app['tag'])} &middot; Gratis tanpa biaya</p>
+          <p class="file-caption">{(f"File: <code>{e(app['apkName'])}</code> &middot; Tag {e(app['tag'])} &middot; Gratis tanpa biaya") if app.get('apkUrl') else "Rilis publik sedang disiapkan. Pantau halaman rilis untuk pembaruan."}</p>
         </div>
       </div>
       {gallery_html}
@@ -825,7 +830,25 @@ def main() -> int:
                 cached[key] = val
             final_apps.append(enrich_app(cached, {}))
         else:
-            print(f"[error] aplikasi {app_id} tidak bisa dimuat dan tidak ada cache!", file=sys.stderr)
+            print(f"[warn] aplikasi {app_id} belum punya rilis; ditampilkan sebagai Segera hadir.")
+            placeholder = {
+                "version": "Segera hadir",
+                "tag": "-",
+                "apkName": "-",
+                "apkUrl": "",
+                "releasePageUrl": app_cfg.get("releasesPage") or (f"https://github.com/{app_cfg.get('releaseRepos', [''])[0]}/releases" if app_cfg.get('releaseRepos') else "#"),
+                "sizeBytes": 0,
+                "sizeFormatted": "-",
+                "publishedAt": "",
+                "publishedTs": 0,
+                "dateShort": "Segera hadir",
+                "dateLong": "Segera hadir",
+                "releaseNotesMd": "Rilis belum tersedia. Pantau halaman rilis untuk pembaruan.",
+                "releaseNotesHtml": "<p>Rilis belum tersedia. Pantau halaman rilis untuk pembaruan.</p>",
+                "sha256": "",
+                "sha256File": "",
+            }
+            final_apps.append(enrich_app(app_cfg, placeholder))
 
     # Auto-discovery rilis APK lain milik owner
     ignore = set(cfg.get("ignoreRepos") or [])
@@ -869,12 +892,18 @@ def main() -> int:
         title_full = f"{a['name']} ({os_label})"
         dl_label = a.get("downloadLabel") or "Download APK"
         ext_label = a.get("fileExtLabel") or ("EXE" if os_label.lower() == "windows" else "APK")
+        dl = (
+            f'<a class="hero-mini-dl" href="{e(a["apkUrl"])}" title="Unduh {e(title_full)} &mdash; {e(dl_label)}" aria-label="Unduh {e(title_full)} ({e(dl_label)})">{svg_icon("download")}</a>'
+            if a.get("apkUrl") else
+            f'<span class="hero-mini-dl is-disabled" aria-disabled="true" title="Segera hadir">{svg_icon("download")}</span>'
+        )
+        sub = f'v{e(a["version"])} &middot; {e(a["sizeFormatted"])} &middot; {e(ext_label)}' if a.get("apkUrl") else 'Segera hadir'
         return (
             f'<div class="hero-app-pill">'
             f'<img src="{e(a["icon"])}" alt="Ikon {e(title_full)}" width="44" height="44">'
             f'<div><strong>{e(a["name"])} <span class="title-os">({e(os_label)})</span></strong>'
-            f'<span>v{e(a["version"])} &middot; {e(a["sizeFormatted"])} &middot; {e(ext_label)}</span></div>'
-            f'<a class="hero-mini-dl" href="{e(a["apkUrl"])}" title="Unduh {e(title_full)} &mdash; {e(dl_label)}" aria-label="Unduh {e(title_full)} ({e(dl_label)})">{svg_icon("download")}</a>'
+            f'<span>{sub}</span></div>'
+            f'{dl}'
             f"</div>"
         )
 

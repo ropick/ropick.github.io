@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7A6AE6"/><stop offset="100%" stop-color="#5445C4"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <rect x="120" y="120" width="130" height="170" rx="14" fill="#fff" opacity="0.9"/>
+  <rect x="160" y="160" width="130" height="170" rx="14" fill="#fff" opacity="0.95"/>
+  <rect x="200" y="200" width="130" height="170" rx="14" fill="#fff"/>
+  <text x="265" y="305" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="800" fill="#7A6AE6" text-anchor="middle">PDF</text>
+  <text x="256" y="445" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700" fill="#fff" text-anchor="middle">MERGE</text>
+</svg>

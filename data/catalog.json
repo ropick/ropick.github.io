@@ -1,9 +1,9 @@
 {
   "store": "BC Store",
   "url": "https://ropick.github.io/",
-  "generatedAt": "2027-01-01T06:34:11.403955+07:00",
-  "generatedLabel": "1 Januari 2027, 06.34 WIB",
-  "count": 5,
+  "generatedAt": "2027-01-01T09:26:01.375972+07:00",
+  "generatedLabel": "1 Januari 2027, 09.26 WIB",
+  "count": 9,
   "apps": [
     {
       "id": "bcbrowser",
@@ -382,6 +382,277 @@
       "osVerShort": "7.0+",
       "osRowLabel": "Minimum Android",
       "searchPlatformKw": "android apk hp handphone stb tv android tv"
+    },
+    {
+      "id": "bcqr",
+      "name": "BC QR Scanner",
+      "tagline": "Scan & buat QR/barcode cepat — privat, ringan, tanpa iklan",
+      "category": "Alat",
+      "accent": "#2B8AC8",
+      "releaseRepos": [
+        "ropick/bc-qr-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bc-qr-releases/releases",
+      "icon": "assets/icons/bcqr.png",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bcqr-1.svg",
+          "alt": "Tampilan BC QR Scanner dengan fitur scan dan buat QR"
+        }
+      ],
+      "packageName": "com.ropick.bcqr",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "HP Android",
+      "shortDesc": "Aplikasi scan dan buat QR/barcode yang ringan dan privat. Scan kamera, buat QR dari teks/link, salin & bagikan hasil — tanpa akun, tanpa pelacak, tanpa iklan.",
+      "description": [
+        "BC QR Scanner membantu kamu memindai QR code dan barcode dengan cepat langsung dari kamera HP Android. Hasil scan bisa langsung disalin, dibagikan, atau dibuka sebagai tautan.",
+        "Selain memindai, BC QR Scanner juga bisa membuat QR code dari teks atau link apa pun. Semua proses berjalan lokal di perangkat — tanpa akun, tanpa pelacak, dan tanpa iklan."
+      ],
+      "features": [
+        "Scan QR code dan barcode cepat lewat kamera.",
+        "Buat QR code dari teks atau link.",
+        "Salin, bagikan, atau buka hasil scan sebagai tautan.",
+        "Ringan, tanpa akun, tanpa pelacak, tanpa iklan.",
+        "100% diproses di perangkat."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "Rilis perdana BC QR Scanner. Seluruh versi rilis ditandatangani dengan satu kunci rilis yang tetap, sehingga update berikutnya dapat menimpa versi lama langsung tanpa uninstall.",
+      "version": "Segera hadir",
+      "tag": "-",
+      "apkName": "-",
+      "apkUrl": "",
+      "releasePageUrl": "https://github.com/ropick/bc-qr-releases/releases",
+      "sizeBytes": 0,
+      "sizeFormatted": "-",
+      "publishedAt": "",
+      "publishedTs": 0,
+      "dateShort": "Segera hadir",
+      "dateLong": "Segera hadir",
+      "releaseNotesMd": "Rilis belum tersedia. Pantau halaman rilis untuk pembaruan.",
+      "releaseNotesHtml": "<p>Rilis belum tersedia. Pantau halaman rilis untuk pembaruan.</p>",
+      "sha256": "",
+      "sha256File": "",
+      "platform": "android",
+      "fileExt": "apk",
+      "fileExtLabel": "APK",
+      "downloadLabel": "Download APK",
+      "osName": "Android",
+      "osShort": "Android 7.0+",
+      "osMin": "7.0 (API 24)",
+      "osVerShort": "7.0+",
+      "osRowLabel": "Minimum Android",
+      "searchPlatformKw": "android apk hp handphone stb tv android tv"
+    },
+    {
+      "id": "bcpdf",
+      "name": "BC PDF Tools",
+      "tagline": "Gabung, pisah & kompres PDF — offline, ringan, privat",
+      "category": "Alat",
+      "accent": "#D94F4F",
+      "releaseRepos": [
+        "ropick/bc-pdf-tools-releases"
+      ],
+      "releasesPage": "https://github.com/ropick/bc-pdf-tools-releases/releases",
+      "icon": "assets/icons/bcpdf.svg",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bcpdf-1.svg",
+          "alt": "Tampilan BC PDF Tools untuk gabung, pisah, dan kompres PDF"
+        }
+      ],
+      "packageName": "com.ropick.bcpdf",
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "devices": "HP Android",
+      "shortDesc": "Alat PDF offline untuk menggabungkan beberapa PDF, memisah per halaman, dan mengompres/menyimpan ulang PDF — semua diproses lokal di perangkat.",
+      "description": [
+        "BC PDF Tools membantu kamu mengolah file PDF langsung di HP Android tanpa perlu mengunggah dokumen ke internet. Cocok untuk kebutuhan cepat seperti menggabungkan beberapa PDF jadi satu atau memecah PDF per halaman.",
+        "Semua proses berjalan lokal di perangkat, sehingga dokumen tetap privat. Tanpa akun, tanpa pelacak, dan tanpa iklan."
+      ],
+      "features": [
+        "Gabung beberapa file PDF menjadi satu dokumen.",
+        "Pisah PDF per halaman ke folder pilihan.",
+        "Kompres/simpan ulang PDF secara lokal.",
+        "100% offline — file tidak diunggah ke server.",
+        "Tanpa akun, tanpa pelacak, tanpa iklan."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "Rilis perdana BC PDF Tools. Seluruh versi rilis ditandatangani dengan satu kunci rilis yang tetap, sehingga update berikutnya dapat menimpa versi lama langsung tanpa uninstall.",
+      "version": "Segera hadir",
+      "tag": "-",
+      "apkName": "-",
+      "apkUrl": "",
+      "releasePageUrl": "https://github.com/ropick/bc-pdf-tools-releases/releases",
+      "sizeBytes": 0,
+      "sizeFormatted": "-",
+      "publishedAt": "",
+      "publishedTs": 0,
+      "dateShort": "Segera hadir",
+      "dateLong": "Segera hadir",
+      "releaseNotesMd": "Rilis belum tersedia. Pantau halaman rilis untuk pembaruan.",
+      "releaseNotesHtml": "<p>Rilis belum tersedia. Pantau halaman rilis untuk pembaruan.</p>",
+      "sha256": "",
+      "sha256File": "",
+      "platform": "android",
+      "fileExt": "apk",
+      "fileExtLabel": "APK",
+      "downloadLabel": "Download APK",
+      "osName": "Android",
+      "osShort": "Android 7.0+",
+      "osMin": "7.0 (API 24)",
+      "osVerShort": "7.0+",
+      "osRowLabel": "Minimum Android",
+      "searchPlatformKw": "android apk hp handphone stb tv android tv"
+    },
+    {
+      "id": "bcfile-renamer",
+      "name": "BC File Renamer (Windows)",
+      "tagline": "Ganti nama banyak file sekaligus — cepat & ringan",
+      "category": "Alat",
+      "accent": "#3A63C7",
+      "platform": "windows",
+      "releaseRepos": [
+        "ropick/bc-file-renamer"
+      ],
+      "releasesPage": "https://github.com/ropick/bc-file-renamer/releases",
+      "assetExtensions": [
+        ".exe",
+        ".msi"
+      ],
+      "assetContains": "Setup",
+      "downloadLabel": "Download EXE",
+      "icon": "assets/icons/bcfile-renamer.svg",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bcfile-renamer-1.svg",
+          "alt": "Tampilan BC File Renamer untuk mengganti nama banyak file sekaligus"
+        }
+      ],
+      "osName": "Windows",
+      "osShort": "Windows",
+      "osMin": "Windows 10+",
+      "devices": "PC / Laptop Windows",
+      "shortDesc": "Utilitas Windows untuk mengganti nama banyak file sekaligus (batch rename) dengan cari-ganti, prefix/suffix, dan preview sebelum rename.",
+      "description": [
+        "BC File Renamer membantu mengganti nama banyak file sekaligus di Windows. Cocok untuk merapikan foto, dokumen, atau file kerja dengan pola yang konsisten.",
+        "Kamu bisa cari & ganti teks, menambah prefix/suffix, dan melihat preview sebelum rename diterapkan. Berjalan lokal di PC — tanpa unggah file."
+      ],
+      "features": [
+        "Batch rename banyak file sekaligus.",
+        "Cari & ganti teks pada nama file.",
+        "Tambah prefix/suffix.",
+        "Preview sebelum rename diterapkan.",
+        "Ringan, berjalan lokal di PC Windows."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "Rilis perdana BC File Renamer untuk Windows. Unduh file EXE dari halaman rilis resmi.",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "apkName": "BCFileRenamer-Setup.exe",
+      "apkUrl": "https://github.com/ropick/bc-file-renamer/releases/download/v1.0.0/BCFileRenamer-Setup.exe",
+      "apkSizeBytes": 11370005,
+      "fileName": "BCFileRenamer-Setup.exe",
+      "fileUrl": "https://github.com/ropick/bc-file-renamer/releases/download/v1.0.0/BCFileRenamer-Setup.exe",
+      "fileSizeBytes": 11370005,
+      "fileExt": "exe",
+      "sizeFormatted": "11,4 MB",
+      "sha256": "4ca5c5030c07323e374700f374ce485a5035ef038229fbc61a8032fe44544f34",
+      "publishedIso": "2027-01-01T02:23:42Z",
+      "publishedTs": 1798770222,
+      "dateShort": "1 Jan 2027",
+      "dateLong": "1 Januari 2027",
+      "releaseNotesHtml": "<p>BC Store — Toko Aplikasi Resmi Ropick: <a href=\"https://ropick.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">https://ropick.github.io/</a></p>\n<h4 class=\"rn-heading\">BC File Renamer 1.0.0 (Windows)</h4>\n<p>Rilis pertama <strong>BC File Renamer</strong>.</p>\n<ul class=\"rn-list\">\n<li>Ganti nama banyak file sekaligus (batch rename).</li>\n<li>Cari &amp; ganti teks, tambah prefix/suffix.</li>\n<li>Preview sebelum rename.</li>\n<li>Ringan, berjalan lokal, tanpa instalasi rumit.</li>\n</ul>",
+      "releaseNotesRaw": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\r\n\r\n## BC File Renamer 1.0.0 (Windows)\r\n\r\nRilis pertama **BC File Renamer**.\r\n\r\n- Ganti nama banyak file sekaligus (batch rename).\r\n- Cari & ganti teks, tambah prefix/suffix.\r\n- Preview sebelum rename.\r\n- Ringan, berjalan lokal, tanpa instalasi rumit.\r\n",
+      "releasePageUrl": "https://github.com/ropick/bc-file-renamer/releases/tag/v1.0.0",
+      "releaseRepo": "ropick/bc-file-renamer",
+      "discoveredIcon": "",
+      "discoveredImages": [],
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "packageName": "",
+      "fileExtLabel": "EXE",
+      "osVerShort": "Windows",
+      "osRowLabel": "Sistem Operasi",
+      "searchPlatformKw": "windows pc laptop komputer exe installer desktop"
+    },
+    {
+      "id": "bcpdf-merger",
+      "name": "BC PDF Merger (Windows)",
+      "tagline": "Gabung beberapa PDF jadi satu — mudah & offline",
+      "category": "Alat",
+      "accent": "#5445C4",
+      "platform": "windows",
+      "releaseRepos": [
+        "ropick/bc-pdf-merger"
+      ],
+      "releasesPage": "https://github.com/ropick/bc-pdf-merger/releases",
+      "assetExtensions": [
+        ".exe",
+        ".msi"
+      ],
+      "assetContains": "Setup",
+      "downloadLabel": "Download EXE",
+      "icon": "assets/icons/bcpdf-merger.svg",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/bcpdf-merger-1.svg",
+          "alt": "Tampilan BC PDF Merger untuk menggabungkan beberapa PDF"
+        }
+      ],
+      "osName": "Windows",
+      "osShort": "Windows",
+      "osMin": "Windows 10+",
+      "devices": "PC / Laptop Windows",
+      "shortDesc": "Aplikasi Windows sederhana untuk menggabungkan beberapa file PDF menjadi satu file. Berjalan lokal, tanpa unggah dokumen.",
+      "description": [
+        "BC PDF Merger membantu menggabungkan beberapa file PDF menjadi satu dokumen dengan mudah di Windows. Pilih file PDF, atur urutannya, lalu gabung jadi satu.",
+        "Semua proses berjalan lokal di PC. Dokumen PDF tidak diunggah ke server mana pun."
+      ],
+      "features": [
+        "Gabung beberapa PDF menjadi satu file.",
+        "Pilih dan kelola daftar file sebelum digabung.",
+        "Proses lokal/offline — file tidak diunggah.",
+        "Ringan dan mudah dipakai di Windows."
+      ],
+      "donation": {
+        "type": "qris"
+      },
+      "updateNote": "Rilis perdana BC PDF Merger untuk Windows. Unduh file EXE dari halaman rilis resmi.",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "apkName": "BCPDFMerger-Setup.exe",
+      "apkUrl": "https://github.com/ropick/bc-pdf-merger/releases/download/v1.0.0/BCPDFMerger-Setup.exe",
+      "apkSizeBytes": 13056828,
+      "fileName": "BCPDFMerger-Setup.exe",
+      "fileUrl": "https://github.com/ropick/bc-pdf-merger/releases/download/v1.0.0/BCPDFMerger-Setup.exe",
+      "fileSizeBytes": 13056828,
+      "fileExt": "exe",
+      "sizeFormatted": "13,1 MB",
+      "sha256": "331a4fda842298b97641f9a7049ff2889d87b6052b41233f174dc2fd93b1cc7c",
+      "publishedIso": "2027-01-01T02:24:00Z",
+      "publishedTs": 1798770240,
+      "dateShort": "1 Jan 2027",
+      "dateLong": "1 Januari 2027",
+      "releaseNotesHtml": "<p>BC Store — Toko Aplikasi Resmi Ropick: <a href=\"https://ropick.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">https://ropick.github.io/</a></p>\n<h4 class=\"rn-heading\">BC PDF Merger 1.0.0 (Windows)</h4>\n<p>Rilis pertama <strong>BC PDF Merger</strong>.</p>\n<ul class=\"rn-list\">\n<li>Gabung beberapa file PDF menjadi satu.</li>\n<li>Pilih urutan file, lalu gabung dengan sekali klik.</li>\n<li>Ringan, berjalan lokal, tanpa unggah file.</li>\n</ul>",
+      "releaseNotesRaw": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\r\n\r\n## BC PDF Merger 1.0.0 (Windows)\r\n\r\nRilis pertama **BC PDF Merger**.\r\n\r\n- Gabung beberapa file PDF menjadi satu.\r\n- Pilih urutan file, lalu gabung dengan sekali klik.\r\n- Ringan, berjalan lokal, tanpa unggah file.\r\n",
+      "releasePageUrl": "https://github.com/ropick/bc-pdf-merger/releases/tag/v1.0.0",
+      "releaseRepo": "ropick/bc-pdf-merger",
+      "discoveredIcon": "",
+      "discoveredImages": [],
+      "minAndroid": "7.0 (API 24)",
+      "minAndroidShort": "Android 7.0+",
+      "packageName": "",
+      "fileExtLabel": "EXE",
+      "osVerShort": "Windows",
+      "osRowLabel": "Sistem Operasi",
+      "searchPlatformKw": "windows pc laptop komputer exe installer desktop"
     }
   ]
 }
