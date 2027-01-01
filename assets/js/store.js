@@ -3,6 +3,39 @@
   'use strict';
 
   function init() {
+    /* ---------------- Tema terang / gelap ---------------- */
+    var themeBtn = document.getElementById('theme-toggle');
+    var themeMeta = document.getElementById('meta-theme-color');
+
+    function syncThemeUi(light) {
+      if (themeBtn) {
+        themeBtn.setAttribute('aria-checked', light ? 'true' : 'false');
+        themeBtn.setAttribute('title', light ? 'Ganti ke versi gelap' : 'Ganti ke versi terang');
+      }
+      if (themeMeta) themeMeta.setAttribute('content', light ? '#EEF2F9' : '#0B1120');
+    }
+
+    function setTheme(light, persist) {
+      if (light) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+      }
+      syncThemeUi(light);
+      if (persist) {
+        try { localStorage.setItem('bcstore-theme', light ? 'light' : 'dark'); } catch (e) { /* abaikan */ }
+      }
+    }
+
+    syncThemeUi(document.documentElement.getAttribute('data-theme') === 'light');
+
+    if (themeBtn) {
+      themeBtn.addEventListener('click', function () {
+        var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        setTheme(!isLight, true);
+      });
+    }
+
     var searchInput = document.getElementById('store-search');
     var searchClear = document.getElementById('search-clear');
     var sortSelect = document.getElementById('sort-select');
