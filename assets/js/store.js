@@ -33,31 +33,35 @@
       var track = themeBtn.querySelector('.theme-switch-track');
       var knob = themeBtn.querySelector('.theme-switch-knob');
       var drag = null;
-      var suppressClick = false;
+      var lastPointerUp = 0;
+
+      function currentIsLight() {
+        return document.documentElement.getAttribute('data-theme') === 'light';
+      }
+
+      function toggleTheme() {
+        setTheme(!currentIsLight(), true);
+      }
 
       function getTravel() {
         if (!track || !knob) return 32;
         return Math.max(0, track.clientWidth - 6 - knob.offsetWidth);
       }
 
+      // Klik dari keyboard (Enter/Spasi) atau browser tanpa pointer events.
+      // Klik dari sentuhan/mouse ditangani di pointerup agar tidak dobel.
       themeBtn.addEventListener('click', function (ev) {
-        if (suppressClick) {
-          suppressClick = false;
-          ev.preventDefault();
-          return;
-        }
-        var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-        setTheme(!isLight, true);
+        if (ev.detail !== 0 && Date.now() - lastPointerUp < 800) return;
+        toggleTheme();
       });
 
       // Dukung geser (drag) tombol, termasuk di layar sentuh.
       themeBtn.addEventListener('pointerdown', function (ev) {
         if (ev.pointerType === 'mouse' && ev.button !== 0) return;
-        var isLight = document.documentElement.getAttribute('data-theme') === 'light';
         drag = {
           id: ev.pointerId,
           startX: ev.clientX,
-          base: isLight ? getTravel() : 0,
+          base: currentIsLight() ? getTravel() : 0,
           moved: false
         };
         try { themeBtn.setPointerCapture(ev.pointerId); } catch (e) { /* abaikan */ }
@@ -81,16 +85,17 @@
         var wasMoved = drag.moved;
         var base = drag.base;
         drag = null;
+        lastPointerUp = Date.now();
         if (knob) {
           knob.style.transition = '';
           knob.style.transform = '';
         }
         if (wasMoved) {
-          suppressClick = true;
-          window.setTimeout(function () { suppressClick = false; }, 80);
           var travel = getTravel();
           var pos = Math.max(0, Math.min(travel, base + dx));
           setTheme(pos >= travel / 2, true);
+        } else {
+          toggleTheme();
         }
       }
 
@@ -98,6 +103,7 @@
       themeBtn.addEventListener('pointercancel', function (ev) {
         if (!drag || ev.pointerId !== drag.id) return;
         drag = null;
+        lastPointerUp = Date.now();
         if (knob) {
           knob.style.transition = '';
           knob.style.transform = '';
