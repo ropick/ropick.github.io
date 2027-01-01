@@ -12,7 +12,7 @@
         themeBtn.setAttribute('aria-checked', light ? 'true' : 'false');
         themeBtn.setAttribute('title', light ? 'Ganti ke versi gelap' : 'Ganti ke versi terang');
       }
-      if (themeMeta) themeMeta.setAttribute('content', light ? '#EEF2F9' : '#0B1120');
+      if (themeMeta) themeMeta.setAttribute('content', light ? '#E9E5DD' : '#0B1120');
     }
 
     function setTheme(light, persist) {
