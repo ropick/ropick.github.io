@@ -2448,8 +2448,8 @@ code {
   align-items: center;
   background: none;
   border: none;
-  padding: 10px 4px;
-  margin: -10px -4px;
+  padding: 9px 4px;
+  margin: -9px -4px;
   cursor: pointer;
   flex-shrink: 0;
   border-radius: 999px;
@@ -2461,15 +2461,15 @@ code {
 
 .theme-switch-track {
   position: relative;
-  width: 54px;
-  height: 28px;
+  width: 62px;
+  height: 32px;
   border-radius: 999px;
   background: var(--surface-2);
   border: 1px solid var(--border-strong);
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 7px;
+  padding: 0 8px;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
@@ -2478,8 +2478,8 @@ code {
 }
 
 .theme-switch .icon {
-  width: 12px;
-  height: 12px;
+  width: 13px;
+  height: 13px;
   color: var(--text-muted);
   position: relative;
   z-index: 1;
@@ -2491,8 +2491,8 @@ code {
   top: 50%;
   left: 3px;
   pointer-events: none;
-  width: 20px;
-  height: 20px;
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
   transform: translateY(-50%);
   background: linear-gradient(135deg, #475569, #1e293b);
@@ -2501,7 +2501,7 @@ code {
 }
 
 .theme-switch[aria-checked="true"] .theme-switch-knob {
-  transform: translate(26px, -50%);
+  transform: translate(30px, -50%);
   background: linear-gradient(135deg, #fbbf24, #f59e0b);
   box-shadow: 0 2px 8px rgba(245, 158, 11, 0.45);
 }
@@ -2758,6 +2758,62 @@ code {
 [data-theme="light"] .btn-donate {
   background: linear-gradient(135deg, #f4576f, #e11d48);
   box-shadow: 0 8px 18px -12px rgba(225, 29, 72, 0.6);
+}
+
+/* Ruang tombol tema di layar kecil agar mudah disentuh */
+@media (max-width: 900px) {
+  .header-nav {
+    gap: 14px;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-inner {
+    gap: 10px 12px;
+  }
+
+  .header-nav {
+    gap: 12px;
+  }
+
+  .theme-switch-track {
+    width: 66px;
+    height: 34px;
+  }
+
+  .theme-switch-knob {
+    width: 26px;
+    height: 26px;
+  }
+
+  .theme-switch[aria-checked="true"] .theme-switch-knob {
+    transform: translate(32px, -50%);
+  }
+}
+
+@media (max-width: 520px) {
+  .brand {
+    gap: 8px;
+  }
+
+  .brand-logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brand-name {
+    font-size: 1.08rem;
+  }
+
+  .header-donate-btn {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+  }
+
+  .header-donate-btn span {
+    display: none;
+  }
 }
 
 /* Fokus keyboard yang jelas */

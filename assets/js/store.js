@@ -30,10 +30,15 @@
     syncThemeUi(document.documentElement.getAttribute('data-theme') === 'light');
 
     if (themeBtn) {
+      var track = themeBtn.querySelector('.theme-switch-track');
       var knob = themeBtn.querySelector('.theme-switch-knob');
-      var MAX_TRAVEL = 26;
       var drag = null;
       var suppressClick = false;
+
+      function getTravel() {
+        if (!track || !knob) return 32;
+        return Math.max(0, track.clientWidth - 6 - knob.offsetWidth);
+      }
 
       themeBtn.addEventListener('click', function (ev) {
         if (suppressClick) {
@@ -52,7 +57,7 @@
         drag = {
           id: ev.pointerId,
           startX: ev.clientX,
-          base: isLight ? MAX_TRAVEL : 0,
+          base: isLight ? getTravel() : 0,
           moved: false
         };
         try { themeBtn.setPointerCapture(ev.pointerId); } catch (e) { /* abaikan */ }
@@ -62,8 +67,9 @@
         if (!drag || ev.pointerId !== drag.id) return;
         var dx = ev.clientX - drag.startX;
         if (Math.abs(dx) > 3) drag.moved = true;
+        var travel = getTravel();
         if (knob) {
-          var pos = Math.max(0, Math.min(MAX_TRAVEL, drag.base + dx));
+          var pos = Math.max(0, Math.min(travel, drag.base + dx));
           knob.style.transition = 'none';
           knob.style.transform = 'translate(' + pos + 'px, -50%)';
         }
@@ -82,8 +88,9 @@
         if (wasMoved) {
           suppressClick = true;
           window.setTimeout(function () { suppressClick = false; }, 80);
-          var pos = Math.max(0, Math.min(MAX_TRAVEL, base + dx));
-          setTheme(pos >= MAX_TRAVEL / 2, true);
+          var travel = getTravel();
+          var pos = Math.max(0, Math.min(travel, base + dx));
+          setTheme(pos >= travel / 2, true);
         }
       }
 
