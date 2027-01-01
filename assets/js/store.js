@@ -30,9 +30,71 @@
     syncThemeUi(document.documentElement.getAttribute('data-theme') === 'light');
 
     if (themeBtn) {
-      themeBtn.addEventListener('click', function () {
+      var knob = themeBtn.querySelector('.theme-switch-knob');
+      var MAX_TRAVEL = 26;
+      var drag = null;
+      var suppressClick = false;
+
+      themeBtn.addEventListener('click', function (ev) {
+        if (suppressClick) {
+          suppressClick = false;
+          ev.preventDefault();
+          return;
+        }
         var isLight = document.documentElement.getAttribute('data-theme') === 'light';
         setTheme(!isLight, true);
+      });
+
+      // Dukung geser (drag) tombol, termasuk di layar sentuh.
+      themeBtn.addEventListener('pointerdown', function (ev) {
+        if (ev.pointerType === 'mouse' && ev.button !== 0) return;
+        var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        drag = {
+          id: ev.pointerId,
+          startX: ev.clientX,
+          base: isLight ? MAX_TRAVEL : 0,
+          moved: false
+        };
+        try { themeBtn.setPointerCapture(ev.pointerId); } catch (e) { /* abaikan */ }
+      });
+
+      themeBtn.addEventListener('pointermove', function (ev) {
+        if (!drag || ev.pointerId !== drag.id) return;
+        var dx = ev.clientX - drag.startX;
+        if (Math.abs(dx) > 3) drag.moved = true;
+        if (knob) {
+          var pos = Math.max(0, Math.min(MAX_TRAVEL, drag.base + dx));
+          knob.style.transition = 'none';
+          knob.style.transform = 'translate(' + pos + 'px, -50%)';
+        }
+      });
+
+      function endDrag(ev) {
+        if (!drag || ev.pointerId !== drag.id) return;
+        var dx = ev.clientX - drag.startX;
+        var wasMoved = drag.moved;
+        var base = drag.base;
+        drag = null;
+        if (knob) {
+          knob.style.transition = '';
+          knob.style.transform = '';
+        }
+        if (wasMoved) {
+          suppressClick = true;
+          window.setTimeout(function () { suppressClick = false; }, 80);
+          var pos = Math.max(0, Math.min(MAX_TRAVEL, base + dx));
+          setTheme(pos >= MAX_TRAVEL / 2, true);
+        }
+      }
+
+      themeBtn.addEventListener('pointerup', endDrag);
+      themeBtn.addEventListener('pointercancel', function (ev) {
+        if (!drag || ev.pointerId !== drag.id) return;
+        drag = null;
+        if (knob) {
+          knob.style.transition = '';
+          knob.style.transform = '';
+        }
       });
     }
 
